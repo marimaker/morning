@@ -2,16 +2,16 @@
 // Verweise: "e:ID" Erklärung, "n:ID" Zahl, "t:ID" Fachbegriff, "chain:ID" Kette, "s:N" Meldung Nr. N (ab 1).
 // Tags an Aussagen: fakt | einordnung | position | unbestaetigt
 window.EDITION = {
-  date: "2026-12-06",
-  dateLabel: "Sonntag, 6. Dezember 2026",
-  updatedLabel: "Recherchestand 06.12.2026",
-  marketNote: "Diese Ausgabe entsteht am Sonntag, 6.12.2026. Die Börsen für Aktien und Anleihen sind seit Freitagabend geschlossen; DAX, Euro Stoxx 50, S&P 500, Nasdaq Composite, Dow Jones sowie die Renditen von US- und Bundesanleihen zeigen daher die Schlussstände vom Freitag, 4.12.2026. Gold, Bitcoin und Brent-Rohöl handeln auch am Wochenende (Bitcoin durchgehend, Gold und Brent eingeschränkt); die hier angegebenen Werte sind, wo verfügbar, Stände vom Samstag- oder Sonntagvormittag. Weil verschiedene Anbieter und Zeitpunkte bei Gold, Bitcoin und Brent teils deutlich abweichende Werte zeigen, sind diese Angaben unten als unbestätigter Bereich gekennzeichnet.",
+  date: "2026-12-10",
+  dateLabel: "Donnerstag, 10. Dezember 2026",
+  updatedLabel: "Recherchestand 10.12.2026",
+  marketNote: "Diese Ausgabe entsteht am Donnerstagabend, 10.12.2026. Der DAX ist mit seinem Xetra-Schlussstand vom Donnerstag angegeben. Die US-Börsen waren bei Redaktionsschluss noch geöffnet: Dow, S&P 500 und Nasdaq zeigen daher Zwischenstände (Intraday, Stand 13:52 bis 13:57 Uhr New Yorker Zeit, also etwa 19:55 Uhr MEZ) und keine Schlusskurse; die Vergleichswerte vom Mittwochsschluss sind aus diesen Quellen rechnerisch abgeleitet. Für den Euro Stoxx 50 liegt für den 10.12. kein belegter Stand vor, angegeben ist der jüngste belegte Schlussstand vom Montag, 7.12. Für die Rendite zehnjähriger Bundesanleihen fand sich kein belastbarer Wert für den 10.12. Gold, EUR/USD und Brent stammen vom Donnerstagmittag bzw. -abend und weichen je nach Anbieter und Zeitpunkt leicht ab; Bitcoin handelt durchgehend.",
 
   top: [
-    { text: "Ein Bericht des Wall Street Journal über angeblich verfehlte interne Umsatzziele von OpenAI löste am Freitag, 4.12., einen globalen Ausverkauf bei Technologie- und KI-Werten aus: Die Nasdaq Composite fiel um 2,37 %, Nvidia um 7,93 % – zusätzlich belastet durch eine von der US-Börsenaufsicht SEC gewährte Fristverlängerung für den Quartalsbericht.", ref: "s:14" },
-    { text: "Bitcoin setzte seinen am Donnerstag begonnenen Rückgang übers Wochenende fort und fiel am Samstag auf rund 40.700 bis 40.800 Dollar, den niedrigsten Stand seit Januar 2024, bevor er sich am Sonntagvormittag leicht auf rund 44.000 Dollar erholte – ein Rückgang von mehr als 25 % binnen fünf Tagen.", ref: "s:3" },
-    { text: "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am 8.12. öffnete sich der CDU-Landesvorstand am Samstag für einen eigenen Kandidaten; die von SPD und Grünen vorgeschlagene Gegenkandidatin Petra Grimm-Benne stößt auf Widerstand in Teilen der CDU-Fraktion.", ref: "s:6" },
-    { text: "Nach dem Treffer im Zentrum Riads am 3.12. tauschten die saudisch geführte Koalition und die Huthi-Rebellen übers Wochenende weitere Angriffe aus, während Irans Revolutionsgarde zusätzliche Tanker-Zwischenfälle in der Straße von Hormus meldete.", ref: "s:9" }
+    { text: "Die US-Notenbank Fed hob am Mittwoch, 9.12., den Leitzins einstimmig um 0,25 Prozentpunkte auf 4,00 bis 4,25 % an – die zweite Erhöhung in diesem Jahr. Laut den Projektionen der Mitglieder liegt der mittlere Zinspfad Ende 2027 bei 4,6 %; Notenbankchef Kevin Warsh gab keine eigene Zinsprognose ab.", ref: "s:4" },
+    { text: "Nach der Zinserhöhung und den US-Verbraucherpreisen für November (+3,7 % zum Vorjahr, Kernrate 2,9 %) gaben die Börsen am Donnerstag deutlich nach: Der DAX schloss 1,43 % tiefer bei 25.605,05 Punkten, an der Wall Street lagen Dow, S&P 500 und Nasdaq am Nachmittag (New Yorker Zeit) rund 2,6 bis 2,8 % im Minus.", ref: "s:2" },
+    { text: "In Sachsen-Anhalt wurde am Dienstag, 8.12., Ulrich Siegmund (AfD) im zweiten Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt – die AfD hat 39 Sitze, die Stimmen aus anderen Fraktionen sind wegen der geheimen Wahl nicht zuordenbar.", ref: "s:7" },
+    { text: "Im Ukraine-Krieg ist laut Kreml keine neue Verhandlungsrunde vor Neujahr vereinbart; die EU berät für ihren Gipfel am 17./18.12. einen Entwurf, der Russland einen Energie-Waffenstillstand als ersten Schritt vorschlägt.", ref: "s:9" }
   ],
 
   strip: ["dax", "eurostoxx50", "sp500", "nasdaq", "dow", "eurusd", "ust10", "bund10", "gold", "brent", "bitcoin"],
@@ -19,767 +19,795 @@ window.EDITION = {
   /* ─────────────────────────── ZAHLEN ─────────────────────────── */
   numbers: {
     "dax": {
-      label: "DAX", value: "25.917,05 Pkt.", change: "+104,37 Pkt. / +0,40 % ggü. Donnerstagsschluss (25.812,68 Pkt.)", dir: "up", asof: "Schlussstand Fr 4.12.26", story: 1,
-      means: "Der DAX bildet die 40 größten börsennotierten Unternehmen Deutschlands ab. Der Punktestand ist ein Vergleichswert ohne Einheit. Entscheidend ist die Veränderung: ein Plus heißt, die 40 Firmen wurden zusammen höher bewertet als beim letzten Stand.",
+      label: "DAX", value: "25.605,05 Pkt.", change: "-370,21 Pkt. / -1,43 % ggü. Mittwochsschluss (25.975,26 Pkt.)", dir: "down", asof: "Schlussstand Do 10.12.26", story: 1,
+      means: "Der DAX bildet die 40 größten börsennotierten Unternehmen Deutschlands ab. Der Punktestand ist ein Vergleichswert ohne Einheit. Entscheidend ist die Veränderung: ein Minus heißt, die 40 Firmen wurden zusammen niedriger bewertet als beim letzten Stand.",
       compare: [
-        { label: "Woche", text: "Der DAX legte am Freitag zu, obwohl die US-Indizes wegen eines Tech-Ausverkaufs deutlich nachgaben – gestützt vor allem von Rheinmetall." }
+        { label: "Woche", text: "Der DAX liegt damit wieder unter der 26.000-Punkte-Marke und unter dem Freitagsschluss der Vorwoche (25.917,05 Pkt.). Nur sechs der 40 Werte lagen im Plus." }
       ],
       moved: {
-        intro: "Als Hintergrund nennen Berichte:",
+        intro: "Als Hintergrund nennen Berichte (dpa-AFX, Finanzportale):",
         items: [
-          "Rheinmetall war mit einem Plus von 4,55 % stärkster DAX-Wert, nachdem ein neuer Bundeswehr-Auftrag für 30-mm-Übungsmunition im zweistelligen Millionen-Euro-Bereich bekannt wurde; der globale Ausverkauf bei Technologiewerten nach einem Bericht über verfehlte Umsatzziele von OpenAI belastete den DAX dagegen kaum (mehr in Meldung 14)."
+          "Zinssorgen: Fed-Chef Kevin Warsh hatte am Vorabend zwei weitere Zinsschritte für 2027 signalisiert; die US-Inflationszahlen für November (3,7 %) unterstrichen laut Berichten die Erwartung weiterer Zinserhöhungen (mehr in Meldung 4 und 5).",
+          "KI-Sorgen und schwache US-Börsen: Nvidia fürchtet laut dpa-AFX wegen Lieferungen nach Taiwan „erhebliche“ Strafen, zudem wurde der Bau eines US-Rechenzentrums des Anbieters Nscale gestoppt; Broadcom überzeugte dagegen mit starken Zahlen (mehr in Meldung 14).",
+          "Marktbeobachter Timo Emden (CapTrader) sagte laut dpa-AFX, der erhoffte Startschuss für eine mögliche Jahresendrally entpuppe sich als Fehlsignal (sinngemäß)."
         ]
       },
       important: [
-        { area: "Defence", text: "Mehr zu Rheinmetall, Hensoldt, RENK und TKMS in Meldung 10.", ref: "s:10" }
+        { area: "Märkte", text: "Mehr zum Handelstag in Europa in Meldung 1.", ref: "s:1" },
+        { area: "Defence", text: "Rheinmetall schloss laut einer Quelle gegen den Trend 3,09 % höher – mehr in Meldung 11.", ref: "s:11" }
       ],
-      source: { title: "finanznachrichten.de: Rheinmetall-Aktie +4% – Ist der Boden jetzt gefunden?", url: "https://www.finanznachrichten.de/nachrichten-2026-12/70308817-rheinmetall-aktie-4-ist-der-boden-jetzt-gefunden-486.htm" }
+      source: { title: "ARIVA/dpa-AFX: Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer", url: "https://www.ariva.de/news/aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-12237734" }
     },
     "eurostoxx50": {
-      label: "Euro Stoxx 50", value: "6.201,54 Pkt.", change: "-19,47 Pkt. / -0,31 % ggü. Donnerstagsschluss (6.221,01 Pkt.)", dir: "down", asof: "Schlussstand Fr 4.12.26", story: 1,
+      label: "Euro Stoxx 50", value: "6.188,39 Pkt.", change: "-0,21 % ggü. Freitagsschluss (6.201,54 Pkt.)", dir: "down", asof: "Schlussstand Mo 7.12.26 (jüngster belegter Stand)", story: 1,
       means: "Der Euro Stoxx 50 bildet 50 große Unternehmen aus dem Euroraum ab. Die Richtung der Veränderung zeigt, ob diese Unternehmen zusammen höher oder niedriger bewertet wurden als beim letzten Stand.",
       compare: [
-        { label: "Woche", text: "Trotz des Rückgangs am Freitag verbuchte der Index für die Woche laut Berichten noch ein Plus von rund 1,84 %." }
+        { label: "Hinweis", text: "Für Mittwoch und Donnerstag (9./10.12.) fand sich in den Quellen kein belegter Schlussstand; die Angabe zeigt den Montag. Der DAX verlor am Donnerstag 1,43 %." }
       ],
       moved: {
-        intro: "Berichte nennen als Hintergrund:",
+        intro: "Berichte nennen für den Montag als Hintergrund:",
         items: [
-          "Der Euro Stoxx 50 geriet unter Druck durch die schwache Vorgabe aus New York, nachdem ein Bericht über verfehlte interne Umsatzziele von OpenAI einen globalen Ausverkauf bei Technologie- und KI-Werten auslöste (mehr in Meldung 14)."
+          "Die anhaltende Schwäche der US-Technologiebörse Nasdaq und die am Mittwochabend anstehende Fed-Entscheidung belasteten laut dpa-AFX die Stimmung."
         ]
       },
       important: [
-        { area: "Technologie", text: "Mehr zum OpenAI-Bericht und dem US-Tech-Ausverkauf in Meldung 14.", ref: "s:14" }
+        { area: "Märkte", text: "Zum Europa-Handel am Donnerstag siehe Meldung 1.", ref: "s:1" }
       ],
-      source: { title: "ad-hoc-news.de: Euro Stoxx 50 schließt nach KI-Sorgen 0,32 Prozent tiefer", url: "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-nach-ki-sorgen-0-32-prozent-tiefer/70642058" }
+      source: { title: "Deutsche Börse/dpa-AFX: Aktien Europa Schluss – EuroStoxx unterbricht Erholung nach sechs Tagen", url: "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Europa-Schluss-EuroStoxx-unterbricht-Erholung-nach-sechs-Tagen-8d95e7fe-81f4-49dd-b7a0-d862c00549a8" }
     },
     "sp500": {
-      label: "S&P 500", value: "7.297,07 Pkt.", change: "-108,90 Pkt. / -1,47 % ggü. Donnerstagsschluss (7.405,97 Pkt.)", dir: "down", asof: "Schlussstand Fr 4.12.26", story: 2,
-      means: "Der S&P 500 bildet 500 große US-Unternehmen ab und gilt als wichtigster Gradmesser des US-Aktienmarkts.",
+      label: "S&P 500", value: "7.066,92 Pkt.", change: "-191,15 Pkt. / -2,63 % ggü. Mittwochsschluss (rechnerisch ca. 7.258,07 Pkt.)", dir: "down", asof: "Intraday Do 10.12.26, 13:52 Uhr New York (kein Schlusskurs)", story: 2,
+      means: "Der S&P 500 bildet 500 große US-Unternehmen ab und gilt als wichtigster Gradmesser des US-Aktienmarkts. Zwischenstände können sich bis zum Handelsschluss noch deutlich ändern.",
       compare: [
-        { label: "Woche", text: "Der Index durchbrach damit seine zuvor rund sechs Tage andauernde enge Handelsspanne nach unten." }
+        { label: "Verlauf", text: "Am frühen Handelstag lag der Index laut AP noch bei rund -0,4 bis -0,5 %; später weitete sich das Minus aus. Laut Yahoo Finance steuerte er auf den schlechtesten Tag seit dem 20. November zu." }
       ],
       moved: {
-        intro: "Als Hintergrund nennen Berichte:",
+        intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Ein Bericht über angeblich verfehlte interne Umsatzziele von OpenAI löste einen breiten Ausverkauf bei Technologie- und KI-nahen Werten aus; der IT-Sektor im Index verlor laut Berichten knapp 4 % (mehr in Meldung 14)."
+          "Die Fed hatte am Vortag die Zinsen erhöht und zwei weitere Erhöhungen für 2027 signalisiert; die Kerninflation lag im November laut Verbraucherpreisindex bei 2,9 % (mehr in Meldung 4 und 5).",
+          "Der Chipsektor und KI-Werte belasteten, allen voran Nvidia; laut Yahoo Finance stiegen nur rund 20 S&P-500-Werte, rund 95 % gaben nach (mehr in Meldung 14)."
         ]
       },
       important: [
-        { area: "Technologie", text: "Mehr zum OpenAI-Bericht und zur Nvidia-Aktie in Meldung 14.", ref: "s:14" }
+        { area: "Märkte", text: "Mehr zu den US-Indizes in Meldung 2.", ref: "s:2" },
+        { area: "Technologie", text: "Nvidia, Broadcom und Ciena: Meldung 14.", ref: "s:14" }
       ],
-      source: { title: "easternherald.com: S&P 500 Today – December 4, 2026", url: "https://easternherald.com/market/sp-500-today-december-4-2026/" }
+      source: { title: "Yahoo Finance: Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia slides", url: "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html" }
     },
     "nasdaq": {
-      label: "Nasdaq Composite", value: "24.186,78 Pkt.", change: "-586,24 Pkt. / -2,37 % ggü. Donnerstagsschluss (24.773,02 Pkt.)", dir: "down", asof: "Schlussstand Fr 4.12.26", story: 2,
-      means: "Die Nasdaq Composite umfasst alle an der Nasdaq gehandelten Aktien und wird stark von Technologiefirmen geprägt.",
+      label: "Nasdaq Composite", value: "23.394,34 Pkt.", change: "-669,04 Pkt. / -2,78 % ggü. Mittwochsschluss (rechnerisch ca. 24.063,38 Pkt.)", dir: "down", asof: "Intraday Do 10.12.26, 13:52 Uhr New York (kein Schlusskurs)", story: 2,
+      means: "Die Nasdaq Composite enthält vor allem Technologie- und Wachstumsunternehmen. Sie reagiert daher oft stärker auf Zins- und KI-Nachrichten als breite Indizes.",
       compare: [
-        { label: "Einzelwerte", text: "Nvidia gehörte mit einem Minus von 7,93 % zu den größten Verlierern im Index." }
+        { label: "Vortag", text: "Am Dienstag (8.12.) hatte die Nasdaq laut La Nacion mit +0,8 % auf 24.026,10 Punkte geschlossen." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Ein Bericht des Wall Street Journal, wonach OpenAI seine internen Umsatzziele um rund 20 % verfehle, löste einen globalen Ausverkauf bei KI-nahen Werten aus; Microsoft, CoreWeave, Nebius und Oracle gehörten neben Nvidia zu den größten Verlierern (mehr in Meldung 14)."
+          "Nvidia fiel laut Yahoo Finance zeitweise um rund 4,9 % auf rund 126 Dollar und lag damit auf einem Novembertief; Broadcom legte nach starken Zahlen zu (mehr in Meldung 14).",
+          "Höhere Zinsen belasten laut Beobachtern oft Wachstumswerte, weil ihre Gewinne weiter in der Zukunft liegen."
         ]
       },
       important: [
-        { area: "Technologie", text: "Mehr zum OpenAI-Bericht und zur Nvidia-Aktie in Meldung 14.", ref: "s:14" }
+        { area: "Technologie", text: "Details zu Nvidia, Broadcom und Nscale in Meldung 14.", ref: "s:14" }
       ],
-      source: { title: "Kiplinger: Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks", url: "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today" }
+      whyRef: "chain:nasdaq-why",
+      source: { title: "KOAA/AP: The S&P 500 tumbles 2%, and the Dow drops 1,300 points", url: "https://www.koaa.com/us-news/the-s-p-500-tumbles-2-and-the-dow-drops-1-300-points-in-a-near-wipeout-on-wall-street" }
     },
     "dow": {
-      label: "Dow Jones", value: "50.760,79 Pkt.", change: "-396,08 Pkt. / -0,77 % ggü. Donnerstagsschluss (51.156,87 Pkt.)", dir: "down", asof: "Schlussstand Fr 4.12.26", story: 2,
-      means: "Der Dow Jones Industrial Average bildet 30 große US-Industrieunternehmen ab und reagiert wegen seiner geringeren Technologiegewichtung oft anders auf Kursbewegungen als S&P 500 oder Nasdaq.",
+      label: "Dow Jones", value: "49.309,01 Pkt.", change: "-1.426,16 Pkt. / -2,81 % ggü. Mittwochsschluss (rechnerisch ca. 50.735,17 Pkt.)", dir: "down", asof: "Intraday Do 10.12.26, 13:52 Uhr New York (kein Schlusskurs)", story: 2,
+      means: "Der Dow Jones bildet 30 große US-Unternehmen ab. Weil er kursgewichtet ist, bewegen einzelne hochpreisige Aktien ihn stark.",
       compare: [
-        { label: "Konjunktur", text: "Der offizielle US-Arbeitsmarktbericht für November fiel überraschend schwach aus, konnte den Tech-Ausverkauf aber nicht ausgleichen." }
+        { label: "Marke", text: "Zeitweise fiel der Dow laut Yahoo Finance wieder unter 50.000 Punkte." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Technologie- und Software-Werte belasteten den Dow im Sog des globalen KI-Ausverkaufs, während die Reaktion insgesamt schwächer ausfiel als bei S&P 500 und Nasdaq (mehr in Meldung 4 und 14)."
+          "Zinserhöhung der Fed und die Erwartung weiterer Schritte; US-Inflation im November bei 3,7 %.",
+          "Bauwerte gaben laut AP nach (Lennar -3,9 %, Builders FirstSource -6,5 %), weil höhere Zinsen die Hypothekenzinsen hoch halten dürften; Ciena brach nach schwächeren Gewinnen um 12,3 % ein."
         ]
       },
       important: [
-        { area: "US-Arbeitsmarkt", text: "Mehr zum US-Arbeitsmarktbericht und der Fed in Meldung 4.", ref: "s:4" }
+        { area: "Wirtschaft", text: "Die Fed-Entscheidung im Detail: Meldung 4.", ref: "s:4" }
       ],
-      source: { title: "Yahoo Finance: Major US stock indexes fared – Friday 12/4/2026", url: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html" }
+      source: { title: "Star-Advertiser: Wall Street falls as Nvidia filing, rate bets weigh", url: "https://www.staradvertiser.com/2026/12/10/breaking-news/dow-plunges-870-points-today-as-tech-industrials-slide/" }
     },
     "eurusd": {
-      label: "EUR/USD", value: "≈ 1,0820–1,0827", change: "nahezu unverändert ggü. Donnerstag (≈1,0811–1,0822), nach Wochentief bei 1,0795 am Freitag", dir: "flat", asof: "Stand So 6.12.26 Vormittag (unbestätigter Bereich)", story: 3, whyRef: "e:eurusd-meaning",
-      means: "1 Euro kostet nach den hier vorliegenden Angaben rund 1,08 US-Dollar. Steigt der Kurs, wird der Euro im Verhältnis zum Dollar stärker.",
+      label: "EUR/USD", value: "ca. 1,0864 $", change: "Euro laut Quelle zuletzt leicht schwächer (kein Vergleichswert genannt)", dir: "down", asof: "Do 10.12.26, ca. 13:50 Uhr MEZ", story: 3,
+      means: "Der Kurs sagt, wie viele US-Dollar ein Euro kostet. Fällt er, wird der Euro im Vergleich zum Dollar billiger, und Importe aus dem Dollarraum werden für Euro-Käufer teurer.",
       compare: [
-        { label: "Woche", text: "Der Euro fiel am Freitag zeitweise auf ein Tief von 1,0795 Dollar, bevor er sich übers Wochenende wieder auf rund 1,0820 bis 1,0827 Dollar erholte." }
+        { label: "Dollar", text: "Der Dollar-Index lag laut Quelle bei rund 104,8 nach einem kurzzeitigen Hoch von 105,24; der Dollar kostete rund 161 Yen." }
       ],
       moved: {
-        intro: "Berichte nennen als Hintergrund:",
+        intro: "Marktbeobachter nennen:",
         items: [
-          "Der schwächer als erwartete US-Arbeitsmarktbericht dämpfte den Dollar zunächst etwas, der aber weiterhin von der laut Berichten nahezu sicheren Fed-Zinserhöhung am 9.12. gestützt wird (mehr in Meldung 4)."
+          "Vor den US-Verbraucherpreisen (14:30 Uhr MEZ) und nach der Fed-Zinserhöhung stand der Dollar im Fokus; höhere US-Zinsen stützen den Dollar tendenziell."
         ]
       },
       important: [
-        { area: "Zentralbanken", text: "Mehr zum US-Arbeitsmarktbericht und der Fed in Meldung 4.", ref: "s:4" }
+        { area: "Wirtschaft", text: "Fed-Zinserhöhung: Meldung 4; EZB-Entscheidung am 17.12.: Meldung 6.", ref: "s:4" }
       ],
-      source: { title: "exchange-rates.org: EUR/USD Exchange Rate History 2026", url: "https://www.exchange-rates.org/exchange-rate-history/eur-usd-2026" }
+      whyRef: "e:eurusd-meaning",
+      source: { title: "aktiencheck.de: Wallstreet-Briefing – US-Dollar, Öl, Gold (10.12.2026)", url: "https://aktiencheck.de/artikel/wallstreet-briefing-us-dollar-oel-gold-10-dezember-2026" }
     },
     "ust10": {
-      label: "10Y US Treasury", value: "≈ 5,01 %", change: "leicht niedriger ggü. Donnerstag (≈5,09–5,11 %), nach schwachem Arbeitsmarktbericht", dir: "down", asof: "Schlussstand Fr 4.12.26", story: 4, whyRef: "e:yield-meaning",
-      means: "Die Rendite zehnjähriger US-Staatsanleihen liegt bei rund 5 %. Wer eine solche Anleihe zum aktuellen Kurs kauft und zehn Jahre hält, erhält im Schnitt rund diesen Zinssatz pro Jahr.",
+      label: "Rendite 10J USA", value: "ca. 4,92 %", change: "ca. unverändert ggü. Vorabend (4,92 %); zeitweise bis 4,99 %", dir: "flat", asof: "Do 10.12.26, ca. 19:55 Uhr MEZ", story: 4,
+      means: "Die Rendite zehnjähriger US-Staatsanleihen ist der Zins, den der Staat am Markt für zehn Jahre Kredit zahlt. Sie beeinflusst Hypotheken- und Unternehmenskredite und dient als Vergleichsmaßstab für viele Anlagen.",
       compare: [
-        { label: "Spanne", text: "Die Rendite schwankte am Freitag laut einer Quelle zwischenzeitlich bis rund 5,08 %, bevor sie zum Handelsschluss auf rund 5,01 % fiel." }
+        { label: "Vorwoche", text: "Am Freitag, 4.12., lag die Rendite bei rund 5,01 %; sie ist seither gesunken." }
       ],
       moved: {
-        intro: "Berichte nennen als Hintergrund:",
+        intro: "Berichte nennen:",
         items: [
-          "Die überraschend schwachen November-Beschäftigungsdaten (-6.000 Stellen) drückten die Rendite leicht, obwohl eine Fed-Zinserhöhung am 9.12. weiterhin als nahezu sicher gilt (mehr in Meldung 4)."
+          "Nach der Fed-Zinserhöhung und den Inflationsdaten stieg die Rendite zeitweise auf 4,99 %, lag laut AP zuletzt aber wieder beim Stand des Vorabends; um 11:15 Uhr New Yorker Zeit nannte ein Bericht 4,93 %."
         ]
       },
       important: [
-        { area: "Fed", text: "Mehr zum Arbeitsmarktbericht und zur Fed-Zinsentscheidung in Meldung 4.", ref: "s:4" }
+        { area: "Wirtschaft", text: "Fed-Entscheid und Zinsausblick 2027: Meldung 4.", ref: "s:4" }
       ],
-      source: { title: "CNBC: Treasury yields, bonds — Fed", url: "https://www.cnbc.com/amp/2026/12/04/treasury-yields-bonds-fed.html" }
+      whyRef: "e:yield-meaning",
+      source: { title: "KOAA/AP: Wall Street – Treasury-Rendite und Ölpreis", url: "https://www.koaa.com/us-news/the-s-p-500-tumbles-2-and-the-dow-drops-1-300-points-in-a-near-wipeout-on-wall-street" }
     },
     "bund10": {
-      label: "Bund Yield (10 J.)", value: "≈ 3,22 %", change: "≈ -5 bis -7 Basispunkte ggü. Donnerstag (≈3,27–3,29 %)", dir: "down", asof: "Schlussstand Fr 4.12.26", story: 5, whyRef: "e:yield-meaning",
-      means: "Die Rendite zehnjähriger Bundesanleihen ist der Richtwert für Zinsen in Deutschland.",
+      label: "Rendite 10J Bund", value: "kein Wert für 10.12.", change: "keine belastbare Angabe für Mittwoch/Donnerstag gefunden", dir: "flat", asof: "zuletzt belegt: ca. 3,22 % (Anfang Dez.)", story: 6,
+      means: "Die Bund-Rendite ist der Zins, den der deutsche Staat für zehn Jahre Kredit zahlt. Sie gilt als Referenz für Zinsen im Euroraum.",
       compare: [
-        { label: "EZB-Erwartung", text: "Der Markt preist für die EZB-Sitzung am 17.12. weiterhin mit hoher Wahrscheinlichkeit eine Anhebung des Einlagensatzes auf 2,75 % ein." }
+        { label: "Hinweis", text: "Eine Quelle nannte Anfang Dezember rund 3,22 %, eine andere zum Monatswechsel rund 3,3 %. Beide Angaben stammen aus der Zeit vor der Fed-Entscheidung." }
       ],
       moved: {
-        intro: "Berichte nennen als Hintergrund:",
+        intro: "Da kein aktueller Stand vorliegt, keine Ursachenangabe:",
         items: [
-          "Der schwache US-Arbeitsmarktbericht strahlte laut Berichten auch auf Bundesanleihen aus und drückte die Rendite zusätzlich zur bereits bestehenden Nachfrage nach sicheren Anlagen (mehr in Meldung 3 und 4)."
+          "Für den 10.12. fand sich weder ein Bund-Renditewert noch eine Begründung. Die EZB entscheidet am 17.12. über die Zinsen (Meldung 6)."
         ]
       },
       important: [
-        { area: "EZB", text: "Mehr zur Anhörung von Pablo Hernández de Cos am 7.12. und zur EZB-Zinsentscheidung in Meldung 5.", ref: "s:5" }
+        { area: "Wirtschaft", text: "EZB-Sitzung am 17.12.: Meldung 6.", ref: "s:6" }
       ],
-      source: { title: "aktiencheck.de: Bundesanleihen – Jobschock drückt die Zehnjährige auf 3,23 Prozent", url: "https://aktiencheck.de/artikel/bundesanleihen-jobschock-drueckt-die-zehnjaehrige-auf-323-prozent-wie-viel-ezb" }
+      whyRef: "e:yield-meaning",
+      source: { title: "aktiencheck.de: Fed und EZB vor wegweisenden Dezember-Sitzungen", url: "https://aktiencheck.de/artikel/fed-und-ezb-vor-wegweisenden-dezember-sitzungen" }
     },
     "gold": {
-      label: "Gold", value: "≈ 3.786–3.809 $", change: "≈ +1 bis +1,2 % ggü. Donnerstag (≈3.733–3.765 $)", dir: "up", asof: "Stand So 6.12.26 (unbestätigter Bereich)", story: 3, whyRef: "e:gold-why",
-      means: "Gold kostet rund 3.786 bis 3.809 US-Dollar je Feinunze (rund 31 Gramm). Gold ist ein Wertspeicher ohne Zinsen und wird oft in unsicheren Zeiten gekauft.",
+      label: "Gold", value: "ca. 3.780 $/Unze", change: "ca. -1,5 % ggü. Vortag", dir: "down", asof: "Do 10.12.26, ca. 13:50 Uhr MEZ", story: 3,
+      means: "Gold wird in Dollar je Feinunze gehandelt. Es gilt vielen Anlegern als Wertspeicher; höhere Zinsen machen es tendenziell weniger attraktiv, weil es keine Zinsen zahlt.",
       compare: [
-        { label: "Woche", text: "Gold baut seine Erholung von den Novemberverlusten weiter aus und nähert sich der Marke von 3.800 Dollar." }
+        { label: "Mittwoch", text: "Am Mittwoch erreichte Gold laut Quelle 3.853 Dollar, den höchsten Stand seit dem 18.11.; eine andere Quelle nennt ein Tief von 3.717 Dollar. Silber fiel am Donnerstag um rund 3,4 % auf etwa 45,40 Dollar." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Die anhaltende Flucht in sichere Häfen nach dem weiteren Bitcoin-Kursrückgang sowie der schwache US-Arbeitsmarktbericht stützten den Goldpreis zusätzlich (mehr in Meldung 3 und 4)."
+          "Die Zinserhöhung und die Projektionen für 2027 (laut investor-verlag.de der Hauptgrund) sowie ein stärkerer Dollar; die Inflationsdaten um 14:30 Uhr MEZ galten als nächster Impuls."
         ]
       },
       important: [
-        { area: "Krypto", text: "Mehr zum Bitcoin-Kurs ebenfalls in Meldung 3.", ref: "s:3" }
+        { area: "Wirtschaft", text: "Fed-Zinsausblick: Meldung 4; US-Inflation: Meldung 5.", ref: "s:4" }
       ],
-      source: { title: "vietnam.vn (Kitco-Daten): Goldpreis heute, 06.12. – weiter gestiegen", url: "https://www.vietnam.vn/de/gia-vang-hom-nay-06-12-da-tang-thap-lai-hy-vong-tang-gia" }
+      whyRef: "e:gold-why",
+      source: { title: "finanzen.net: Goldpreis sinkt nach Fed-Entscheid – Zinserhöhungen für 2027 in Aussicht", url: "https://www.finanzen.net/nachricht/rohstoffe/geldpolitik-goldpreis-sinkt-nach-fed-entscheid-zinserhoehungen-fuer-2027-in-aussicht-00-16111615" }
     },
     "brent": {
-      label: "Brent Oil", value: "≈ 91,6–92,1 $", change: "-1,32 $ / -1,41 % ggü. Donnerstag (≈92,94 $)", dir: "down", asof: "Schlussstand Fr 4.12.26", story: 9, whyRef: "e:why-oil-up-geo",
-      means: "Brent ist die wichtigste internationale Ölsorte.",
+      label: "Brent-Rohöl", value: "ca. 89,91 $/Barrel", change: "+0,2 % laut AP (mittags: 90,30 $, +0,7 %)", dir: "up", asof: "Do 10.12.26, ca. 19:55 Uhr MEZ", story: 10,
+      means: "Brent ist die wichtigste europäische Rohöl-Sorte und Referenz für viele Ölpreise. Steigt sie, verteuern sich Benzin, Transport und Energie, was die Inflation antreiben kann.",
       compare: [
-        { label: "Woche", text: "Brent verbuchte laut Berichten einen Wochenverlust von rund 5 %, trotz anhaltender Zwischenfälle in der Straße von Hormus und der Eskalation zwischen der saudisch geführten Koalition und den Huthi-Rebellen." }
+        { label: "Woche", text: "Auf Wochensicht ist Öl billiger: Am Montag kostete Brent laut aktiencheck.de noch über 93 Dollar. WTI lag mittags bei rund 82,60 Dollar." },
+        { label: "Oktober", text: "Am 28.10. hatte Brent laut Reuters-Bericht bei 114,87 Dollar gelegen." }
       ],
       moved: {
-        intro: "Berichte nennen als Hintergrund:",
+        intro: "Berichte nennen:",
         items: [
-          "Sorgen um die globale Öl-Nachfrage überwogen laut Berichten weiterhin die Risikoprämie aus der Golf-Region (mehr in Meldung 9)."
+          "Größer als erwartete US-Lagerbestände belasteten laut aktiencheck.de zeitweise die Preise; die Lage im Roten Meer und in der Straße von Hormus bleibt Hintergrund (Meldung 10)."
         ]
       },
       important: [
-        { area: "Geopolitik", text: "Mehr zur Eskalation zwischen der saudisch geführten Koalition und den Huthi-Rebellen in Meldung 9.", ref: "s:9" }
+        { area: "Geopolitik", text: "Öl, Huthi und Hormus: Meldung 10.", ref: "s:10" }
       ],
-      source: { title: "tradingeconomics.com: Brent Crude Oil", url: "https://tradingeconomics.com/commodity/brent-crude-oil" }
+      whyRef: "e:why-oil-up-geo",
+      source: { title: "aktiencheck.de: Wallstreet-Briefing – US-Dollar, Öl, Gold (10.12.2026)", url: "https://aktiencheck.de/artikel/wallstreet-briefing-us-dollar-oel-gold-10-dezember-2026" }
     },
     "bitcoin": {
-      label: "Bitcoin", value: "≈ 40.700–44.000 $", change: "≈ -25 % binnen fünf Tagen, Tief bei rund 40.700–40.800 $ am Samstag – niedrigster Stand seit Januar 2024", dir: "down", asof: "Stand So 6.12.26 Vormittag (unbestätigter Bereich)", story: 3, whyRef: "e:bitcoin-what",
-      means: "Ein Bitcoin kostet aktuell zwischen rund 40.700 und 44.000 US-Dollar, je nach Quelle und Zeitpunkt. Bitcoin hat keinen Gewinn und keine Zinsen. Der Preis entsteht allein aus Angebot und Nachfrage.",
+      label: "Bitcoin", value: "unter 48.000 $", change: "nach über 50.000 $ am Mittwoch; morgens ca. 48.900 $ (+3,0 % in 24 h, -17,5 % auf Wochensicht)", dir: "down", asof: "Do 10.12.26 (Morgen bis Abend, unterschiedliche Zeitpunkte)", story: 3,
+      means: "Bitcoin ist die größte Kryptowährung und handelt rund um die Uhr. Der Kurs schwankt stark und reagiert oft auf Zinserwartungen und Risikostimmung.",
       compare: [
-        { label: "Woche", text: "Bitcoin setzte seinen am Donnerstag nach der NSA-Warnung begonnenen Rückgang übers Wochenende fort und fiel auf das niedrigste Niveau seit Januar 2024, bevor sich der Kurs am Sonntagvormittag leicht erholte." }
+        { label: "Tief", text: "Das Wochenend-Tief (5.12.) lag bei knapp 41.000 Dollar; seitdem hat sich Bitcoin laut CryptoTicker um gut 20 % erholt. Das Rekordhoch stammt vom 6.10.2025 (126.080 Dollar)." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Angaben schwanken je nach Quelle und Zeitpunkt zwischen rund 40.700 und knapp 51.000 Dollar; mehrere Quellen bestätigen aber ein Tief am Samstag von rund 40.700 bis 40.800 Dollar und eine Erholung auf rund 44.000 Dollar am Sonntagvormittag."
+          "Nach der Fed-Entscheidung reagierte der Kurs laut CryptoTicker zunächst verhalten (zwischen rund 49.200 und 50.500 Dollar) und fiel erst über Nacht; der Fear-and-Greed-Index steht bei 5 (extreme Angst).",
+          "Eine Sicherheitslücke bei Binance, durch die Dritte Benachrichtigungen anderer Nutzer mitlesen konnten, wurde laut Binance geschlossen; Kundengelder seien nicht betroffen (Angabe von Binance)."
         ]
       },
       important: [
-        { area: "Technologie", text: "Mehr zum Zusammenhang mit dem Tech-Ausverkauf nach dem OpenAI-Bericht in Meldung 14.", ref: "s:14" }
+        { area: "Märkte", text: "Gold, Brent, EUR/USD und Bitcoin im Überblick: Meldung 3.", ref: "s:3" }
       ],
-      source: { title: "ariva.de: Bitcoin stoppt Talfahrt vorerst – Experte zur Gemengelage", url: "https://www.ariva.de/news/bitcoin-stoppt-talfahrt-vorerst-experte-gemengelage-12231833" }
+      whyRef: "e:bitcoin-what",
+      source: { title: "CryptoTicker: Kryptomarkt 10. Dezember 2026", url: "https://cryptoticker.io/de/kryptomarkt-10-dezember-2026/" }
     }
   },
 
   /* ─────────────────────────── MELDUNGEN ─────────────────────────── */
   stories: [
-    /* 1 MÄRKTE: DAX/EUROSTOXX50 FREITAG */
+    /* 1 MÄRKTE: DAX DONNERSTAG */
     {
-      id: "markets-dax-eurostoxx-freitag-rheinmetall-12-06", cats: ["markets"], when: "Schlussstand Fr 4.12.2026",
-      headline: "DAX schließt am Freitag im Plus, Euro Stoxx 50 gibt nach schwacher Wall-Street-Vorlage ab",
-      sec30: "Der DAX schloss am Freitag bei 25.917,05 Punkten (+0,40 % ggü. Donnerstagsschluss 25.812,68 Punkte), gestützt von einem Kurssprung bei Rheinmetall nach einem neuen Bundeswehr-Auftrag. Der Euro Stoxx 50 gab dagegen um 0,31 % auf 6.201,54 Punkte nach, belastet von einem Ausverkauf bei Technologiewerten in den USA nach einem Bericht über angeblich verfehlte Umsatzziele von OpenAI.",
+      id: "markets-dax-fed-ki-sorgen-12-10", cats: ["markets"], when: "Schlussstand Do 10.12.2026",
+      headline: "DAX schließt nach Fed-Zinserhöhung 1,43 Prozent tiefer unter der 26.000-Punkte-Marke",
+      sec30: "Der DAX schloss am Donnerstag bei 25.605,05 Punkten, ein Minus von 1,43 % gegenüber dem Mittwochsschluss (25.975,26 Punkte); nur sechs der 40 Werte lagen im Plus. Der MDax verlor 0,99 % auf 30.319,86 Punkte. Berichte nennen als Hintergründe die Zinserhöhung der Fed samt Ausblick auf zwei weitere Schritte, die US-Inflation sowie Sorgen um KI-Werte.",
       blocks: [
-        { h: "Wie entwickelten sich DAX und Euro Stoxx 50 am Freitag?", items: [
-          { tag: "fakt", text: "Der DAX schloss am Freitag bei 25.917,05 Punkten (+104,37 Punkte bzw. +0,40 % ggü. Donnerstagsschluss 25.812,68 Punkte). Der Euro Stoxx 50 schloss bei 6.201,54 Punkten (-19,47 Punkte bzw. -0,31 %).",
-            ask: [{ label: "Was bedeutet eine Indexbewegung?", ref: "n:dax" }] }
+        { h: "Wie entwickelte sich der DAX am Donnerstag?", items: [
+          { tag: "fakt", text: "Der DAX schloss laut dpa-AFX 1,43 % tiefer bei 25.605,05 Punkten und lag damit wieder deutlich unter der 26.000-Punkte-Marke sowie unter mehreren kurz- bis mittelfristigen Chartlinien. Der MDax verlor 0,99 % auf 30.319,86 Punkte. Ein weiterer Bericht nennt als Vortagesschluss 25.975,26 Punkte.",
+            ask: [{ label: "Was bedeutet eine Indexbewegung?", ref: "n:dax" }] },
+          { tag: "unbestaetigt", text: "Eine Werbeeinblendung unter dem dpa-AFX-Text zeigte abweichende Stände (DAX 25.489, -1,94 %); sie stammen vermutlich von einem späteren Zeitpunkt und sind nicht der Schlussstand." }
         ]},
-        { h: "Welche Einzelwerte bewegten den DAX?", items: [
-          { tag: "fakt", text: "Rheinmetall war mit einem Plus von 4,55 % auf 800,20 Euro stärkster DAX-Wert, nachdem ein neuer Bundeswehr-Auftrag für 30-mm-Übungsmunition im zweistelligen Millionen-Euro-Bereich bekannt wurde; die Wochenbilanz blieb mit +1,2 % nach vorherigen Verlusttagen dennoch verhalten.",
-            ask: [{ label: "Mehr zu Rheinmetall, Hensoldt, RENK und TKMS", ref: "s:10" }] }
+        { h: "Was nennen Berichte als Gründe?", items: [
+          { tag: "fakt", text: "Fed-Chef Kevin Warsh hatte die Anleger am Vorabend laut dpa-AFX auf zwei weitere Zinsschritte im neuen Jahr eingestimmt. Die US-Inflation lag im November bei 3,7 % und stützte laut Berichten die Erwartung weiterer Zinsschritte. Zusätzlich belasteten deutliche Kursverluste an den US-Börsen und Zweifel an der Rentabilität künstlicher Intelligenz.",
+            ask: [{ label: "Wie wirken Zinsen auf Aktien?", ref: "e:rates-stocks" }, { label: "Fed-Entscheid im Detail", ref: "s:4" }] },
+          { tag: "position", text: "Marktbeobachter Timo Emden (CapTrader) sagte laut dpa-AFX sinngemäß, der erhoffte Startschuss für eine mögliche Jahresendrally entpuppe sich als Fehlsignal; Anleger seien zwischen neuen Hoffnungen und alten Sorgen gefangen." }
         ]},
-        { h: "Warum gab der Euro Stoxx 50 nach?", items: [
-          { tag: "fakt", text: "Der Index geriet unter Druck durch die schwache Vorgabe aus New York: Ein Bericht des Wall Street Journal, wonach OpenAI seine internen Umsatzziele um rund 20 % verfehle, löste einen globalen Ausverkauf bei Technologie- und KI-Werten aus; die Nasdaq Composite fiel um 2,37 %, Nvidia um 7,93 %.",
-            ask: [{ label: "Mehr zum OpenAI-Bericht und Nvidia", ref: "s:14" }] }
+        { h: "Gab es Gegenbewegungen?", items: [
+          { tag: "fakt", text: "Rheinmetall schloss laut aktiencheck.de am Donnerstag 3,09 % höher bei 814,00 Euro. Ein belegter Zusammenhang mit der Gesamtmarktentwicklung besteht laut dieser Quelle nicht.",
+            ask: [{ label: "Mehr zu Rüstungswerten", ref: "s:11" }] },
+          { tag: "unbestaetigt", text: "Zum Euro Stoxx 50 fand sich für den 10.12. kein belegter Schlussstand; der jüngste belegte Stand ist der Montag (6.188,39 Punkte, -0,21 %)." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass Rheinmetall von einem konkreten neuen Auftrag profitierte, während der breitere europäische Markt unter dem globalen Tech-Ausverkauf litt, zeigt laut Beobachtern, dass einzelne Rüstungsaufträge den DAX zuletzt stärker bewegen konnten als die Technologieschwäche. Dies ist keine Anlageberatung." }
+          { tag: "einordnung", text: "Dass der DAX nur einen Tag nach der Fed-Entscheidung deutlich nachgab, deutet laut Beobachtern darauf hin, dass Anleger den Zinsausblick und die Inflationszahlen erst am Donnerstag in die Kurse einrechneten. Dies ist keine Anlageberatung." }
         ]}
       ],
-      reaction: "US-Indizes in Meldung 2, Gold/Bitcoin/EUR-USD/Brent in Meldung 3, der OpenAI-Bericht und der Tech-Ausverkauf in Meldung 14, Rheinmetall/RENK/Hensoldt/TKMS in Meldung 10.",
-      terms: ["rendite"],
-      followups: ["e:index-move", "e:why-markets-move"],
+      reaction: "US-Indizes in Meldung 2, Gold/Brent/EUR-USD/Bitcoin in Meldung 3, Fed-Entscheidung in Meldung 4, US-Inflation in Meldung 5, Rheinmetall in Meldung 11, KI-Werte in Meldung 14.",
+      terms: ["rendite", "leitzins"],
+      followups: ["e:index-move", "e:why-markets-move", "e:rates-stocks"],
       sources: [
-        { title: "finanznachrichten.de: Rheinmetall-Aktie +4% – Ist der Boden jetzt gefunden?", url: "https://www.finanznachrichten.de/nachrichten-2026-12/70308817-rheinmetall-aktie-4-ist-der-boden-jetzt-gefunden-486.htm" },
-        { title: "aktiencheck.de: Rheinmetall-Aktienanalyse der Woche KW49 – Hensoldt, RENK, Boxer/Arminius", url: "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele" },
-        { title: "ad-hoc-news.de: Euro Stoxx 50 schließt nach KI-Sorgen 0,32 Prozent tiefer", url: "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-nach-ki-sorgen-0-32-prozent-tiefer/70642058" },
-        { title: "finanzen.net: Aktien Europa Schluss – Eurostoxx unterbricht sechstägige Erholung", url: "https://www.finanzen.net/nachricht/aktien/aktien-europa-schluss-eurostoxx-unterbricht-sechstaegige-erholung-16103260" }
+        { title: "ARIVA/dpa-AFX: Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer", url: "https://www.ariva.de/news/aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-12237734" },
+        { title: "finanzen.net: Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer", url: "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-16112525" },
+        { title: "aktiencheck.de: Fed-Zinsausblick 2027 – zwei weitere Zinserhöhungen im Blick", url: "https://aktiencheck.de/artikel/fed-zinsausblick-2027-zwei-weitere-zinserhoehungen-im-blick-37-prozent-inflation" },
+        { title: "aktiencheck.de: Energie-Waffenstillstand – EU-Gipfel, Rheinmetall-Aktie", url: "https://aktiencheck.de/artikel/energie-waffenstillstand-eu-gipfel-russland-ukraine-rheinmetall-aktie" }
       ]
     },
-    /* 2 MÄRKTE: US-INDIZES FREITAG */
+    /* 2 MÄRKTE: US-INDIZES */
     {
-      id: "markets-us-indizes-freitag-openai-selloff-12-06", cats: ["markets"], when: "Schlussstand Fr 4.12.2026",
-      headline: "Dow und S&P 500 geben nach Tech-Ausverkauf nach, US-Zehnjahresrendite fällt auf rund 5,01 Prozent",
-      sec30: "Der Dow Jones schloss am Freitag bei 50.760,79 Punkten (-0,77 %), der S&P 500 bei 7.297,07 Punkten (-1,47 %) und die Nasdaq Composite bei 24.186,78 Punkten (-2,37 %) – belastet von einem Ausverkauf bei Technologiewerten nach einem Bericht über angeblich verfehlte Umsatzziele von OpenAI (mehr in Meldung 14). Die Rendite zehnjähriger US-Staatsanleihen fiel nach einem überraschend schwachen Arbeitsmarktbericht auf rund 5,01 %.",
+      id: "markets-us-indizes-inflation-nvidia-12-10", cats: ["markets"], when: "Intraday Do 10.12.2026, ca. 19:55 Uhr MEZ (kein Schlusskurs)",
+      headline: "Wall Street gibt am Donnerstagnachmittag deutlich nach – Dow zeitweise rund 1.400 Punkte im Minus",
+      sec30: "Bei Redaktionsschluss lagen die US-Indizes im Minus: Dow Jones 49.309,01 Punkte (-2,81 %), S&P 500 7.066,92 Punkte (-2,63 %) und Nasdaq Composite 23.394,34 Punkte (-2,78 %) – Zwischenstände von 13:52 Uhr New Yorker Zeit, keine Schlusskurse. Berichte nennen die Fed-Zinserhöhung mit Ausblick auf weitere Schritte, die US-Inflation und Kursverluste bei Nvidia als Hintergründe.",
       blocks: [
-        { h: "Wie schlossen die US-Indizes am Freitag?", items: [
-          { tag: "fakt", text: "Dow Jones: 50.760,79 Punkte (-396,08 Punkte bzw. -0,77 %). S&P 500: 7.297,07 Punkte (-108,90 Punkte bzw. -1,47 %). Nasdaq Composite: 24.186,78 Punkte (-586,24 Punkte bzw. -2,37 %).",
-            ask: [{ label: "Warum bewegen sich Börsen überhaupt?", ref: "e:why-markets-move" }] }
+        { h: "Wie standen die US-Indizes am Donnerstagnachmittag?", items: [
+          { tag: "fakt", text: "Laut Yahoo Finance (13:52 Uhr New Yorker Zeit, „U.S. markets close in 59m“): S&P 500 7.066,92 Punkte (-191,15 bzw. -2,63 %), Dow Jones 49.309,01 Punkte (-1.426,16 bzw. -2,81 %), Nasdaq Composite 23.394,34 Punkte (-669,04 bzw. -2,78 %). Der S&P 500 steuerte laut Yahoo auf den schlechtesten Tag seit dem 20. November zu.",
+            ask: [{ label: "Warum bewegen sich Börsen überhaupt?", ref: "e:why-markets-move" }] },
+          { tag: "unbestaetigt", text: "Die Angaben unterscheiden sich je nach Zeitpunkt der Berichte: Am frühen Handelstag meldete AP den S&P 500 noch bei rund -0,4 bis -0,5 %, später lagen Berichte bei rund -2,6 %. Endgültige Schlussstände lagen nicht vor." }
         ]},
-        { h: "Warum fiel insbesondere die Nasdaq deutlich?", items: [
-          { tag: "fakt", text: "Der IT-Sektor im S&P 500 verlor laut Berichten knapp 4 %; Nvidia fiel um 7,93 % auf 138,63 Dollar, zusätzlich belastet durch eine von der SEC gewährte Fristverlängerung für den Quartalsbericht wegen Schwächen in der internen Kontrolle.",
-            ask: [{ label: "Mehr zum OpenAI-Bericht und Nvidia", ref: "s:14" }] }
+        { h: "Was nennen Berichte als Gründe?", items: [
+          { tag: "fakt", text: "Die Fed hatte am Mittwoch die Zinsen erhöht und laut AP zwei weitere Erhöhungen im nächsten Jahr signalisiert; die US-Verbraucherpreise lagen im November 3,7 % über dem Vorjahr (Kernrate 2,9 %). Rund 95 % der S&P-500-Werte gaben nach, der Volatilitätsindex VIX stieg um mehr als 3 Punkte.",
+            ask: [{ label: "US-Inflation im Detail", ref: "s:5" }, { label: "Fed-Entscheid im Detail", ref: "s:4" }] },
+          { tag: "fakt", text: "Nvidia fiel laut Yahoo Finance um rund 4,9 % auf etwa 126 Dollar (Novembertief) und verlor allein mehr als 150 Mrd. Dollar Börsenwert; Bauwerte (Lennar -3,9 %, Builders FirstSource -6,5 %) und Ciena (-12,3 %) gaben ebenfalls nach, Broadcom stieg nach starken Zahlen.",
+            ask: [{ label: "Mehr zu Nvidia und Broadcom", ref: "s:14" }] }
         ]},
-        { h: "Wie reagierte die US-Zehnjahresrendite auf den Arbeitsmarktbericht?", items: [
-          { tag: "fakt", text: "Die Zehnjahresrendite fiel von rund 5,09 bis 5,11 % (Donnerstag) auf rund 5,01 % (Freitag), nachdem der offizielle US-Arbeitsmarktbericht für November überraschend schwach ausfiel.",
-            ask: [{ label: "Mehr zum Arbeitsmarktbericht und zur Fed", ref: "s:4" }] }
+        { h: "Wie war der Verlauf in den Tagen davor?", items: [
+          { tag: "fakt", text: "Laut Berichten schloss die Nasdaq am Montag (7.12.) bei 23.826,04 Punkten (-1,49 %), am Dienstag (8.12.) bei 24.026,10 Punkten (+0,8 %). Für den Montag weichen Quellen ab: Anadolu nennt -1,69 % (23.777,27), NBC Palm Springs -1,49 %. Der Mittwochsschluss ist in den Quellen nicht ausgewiesen; aus den Donnerstagswerten ergibt sich rechnerisch ein S&P-500-Stand von rund 7.258 Punkten.",
+            ask: [{ label: "Warum fällt die Nasdaq oft stärker?", ref: "chain:nasdaq-why" }] }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass die Zinsmärkte auf die schwachen Beschäftigungsdaten reagierten, während die Aktienmärkte vor allem vom Tech-Ausverkauf getrieben wurden, deutet laut Beobachtern darauf hin, dass Anleger die beiden Nachrichten derzeit getrennt bewerten. Dies ist keine Anlageberatung." }
+          { tag: "einordnung", text: "Dass Zinsausblick, Inflationszahl und KI-Sorgen gleichzeitig auf die Kurse wirkten, erklärt laut Beobachtern, warum der Rückgang breit war. Zwischenstände sind vorläufig. Dies ist keine Anlageberatung." }
         ]}
       ],
-      reaction: "DAX/Euro Stoxx 50 in Meldung 1, Gold/Bitcoin/EUR-USD/Brent in Meldung 3, der US-Arbeitsmarktbericht und die Fed in Meldung 4, der OpenAI-Bericht und Nvidia in Meldung 14.",
-      terms: ["rendite"],
-      followups: ["e:yield-meaning", "chain:nasdaq-why"],
+      reaction: "DAX in Meldung 1, Gold/Brent/Bitcoin in Meldung 3, Fed in Meldung 4, US-Inflation in Meldung 5, Nvidia und Broadcom in Meldung 14.",
+      terms: ["rendite", "leitzins"],
+      followups: ["e:why-markets-move", "e:rates-stocks", "chain:nasdaq-why"],
       sources: [
-        { title: "Kiplinger: Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks", url: "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today" },
-        { title: "Yahoo Finance: Major US stock indexes fared – Friday 12/4/2026", url: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html" },
-        { title: "CNBC: Treasury yields, bonds — Fed", url: "https://www.cnbc.com/amp/2026/12/04/treasury-yields-bonds-fed.html" },
-        { title: "StockAnalysis: Nvidia Delays 10-Q Citing Material Weaknesses", url: "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/" }
+        { title: "Yahoo Finance: Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia slides", url: "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html" },
+        { title: "KOAA/AP: The S&P 500 tumbles 2%, and the Dow drops 1,300 points", url: "https://www.koaa.com/us-news/the-s-p-500-tumbles-2-and-the-dow-drops-1-300-points-in-a-near-wipeout-on-wall-street" },
+        { title: "Star-Advertiser: Wall Street falls as Nvidia filing, rate bets weigh", url: "https://www.staradvertiser.com/2026/12/10/breaking-news/dow-plunges-870-points-today-as-tech-industrials-slide/" },
+        { title: "La Nacion/AP: How major US stock indexes fared Tuesday, 12/8/2026", url: "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1282026-nid08122026/" },
+        { title: "Anadolu Agency: US stocks close lower on Tesla-SpaceX fallout, Nvidia delay", url: "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203" }
       ]
     },
-    /* 3 MÄRKTE: BITCOIN/GOLD/EUR-USD/BRENT WOCHENENDE */
+    /* 3 MÄRKTE: GOLD/BRENT/EURUSD/BITCOIN */
     {
-      id: "markets-bitcoin-crash-gold-eurusd-brent-wochenende-12-06", cats: ["markets"], when: "Stand Fr 4./So 6.12.2026, unterschiedliche Zeitpunkte",
-      headline: "Bitcoin fällt übers Wochenende auf tiefsten Stand seit Januar 2024, Gold nähert sich 3.800 Dollar",
-      sec30: "Bitcoin setzte seinen Rückgang vom Donnerstag fort und fiel am Samstag auf rund 40.700 bis 40.800 Dollar, den niedrigsten Stand seit Januar 2024, bevor er sich am Sonntagvormittag auf rund 44.000 Dollar erholte – ein Rückgang von mehr als 25 % binnen fünf Tagen. Gold stieg im Gegenzug auf rund 3.786 bis 3.809 Dollar, der Euro erholte sich nach einem Wochentief von 1,0795 Dollar leicht auf rund 1,0820 bis 1,0827 Dollar. Brent-Rohöl schloss am Freitag bei rund 91,6 bis 92,1 Dollar und verbuchte laut Berichten einen Wochenverlust von rund 5 %.",
+      id: "markets-gold-brent-eurusd-bitcoin-12-10", cats: ["markets"], when: "Do 10.12.2026, unterschiedliche Zeitpunkte",
+      headline: "Gold fällt unter 3.800 Dollar, Brent bleibt bei rund 90 Dollar, Bitcoin gibt nach Erholung wieder nach",
+      sec30: "Gold kostete am Donnerstagmittag rund 3.780 Dollar je Unze (etwa -1,5 %), nachdem es am Mittwoch zeitweise 3.853 Dollar erreicht hatte. Brent lag bei rund 90 Dollar je Barrel, der Euro bei rund 1,0864 Dollar. Bitcoin fiel am Abend unter 48.000 Dollar, nachdem er am Mittwoch über 50.000 Dollar notiert hatte.",
       blocks: [
-        { h: "Wie entwickelte sich der Bitcoin-Kurs übers Wochenende?", items: [
-          { tag: "unbestaetigt", text: "Angaben schwanken stark je nach Quelle und Zeitpunkt (zwischen rund 40.700 und knapp 51.000 Dollar); mehrere Quellen bestätigen aber ein Tief am Samstag, 5.12., von rund 40.700 bis 40.800 Dollar – den niedrigsten Stand seit Januar 2024 – und eine Erholung auf rund 44.000 Dollar am Sonntagvormittag. Der Rückgang seit Donnerstag beläuft sich damit auf mehr als 25 % binnen fünf Tagen.",
-            ask: [{ label: "Wie hoch ist der Bitcoin-Kurs genau?", ref: "n:bitcoin" }] }
+        { h: "Wie entwickelten sich Gold und der Dollar?", items: [
+          { tag: "fakt", text: "Gold lag am Donnerstagmittag bei rund 3.780 Dollar je Unze, etwa 1,5 % unter dem Vortag; Silber fiel um rund 3,4 % auf etwa 45,40 Dollar. Der Dollar-Index stand bei rund 104,8, der Euro bei rund 1,0864 Dollar.",
+            ask: [{ label: "Warum bewegt sich Gold?", ref: "n:gold" }, { label: "Was sagt EUR/USD aus?", ref: "n:eurusd" }] },
+          { tag: "position", text: "Investor-Verlag führt den Rückgang vor allem auf die Zinsprojektionen der Fed für 2027 zurück; Goldreporter schreibt, Warsh habe sich vergleichsweise zuversichtlich über die Inflationsentwicklung gezeigt." },
+          { tag: "unbestaetigt", text: "Zum Mittwoch weichen die Angaben ab: Eine Quelle nennt ein Hoch von 3.853 Dollar (höchster Stand seit 18.11.), eine andere ein Tief von 3.717 Dollar." }
         ]},
-        { h: "Wie reagierten Gold, Euro und Dollar?", items: [
-          { tag: "fakt", text: "Gold stieg auf rund 3.786 bis 3.809 Dollar je Feinunze, ein weiteres Plus von rund 1 bis 1,2 % ggü. Donnerstag (rund 3.733 bis 3.765 Dollar). Der Euro fiel am Freitag zeitweise auf ein Tief von 1,0795 Dollar, erholte sich übers Wochenende aber wieder auf rund 1,0820 bis 1,0827 Dollar.",
-            ask: [{ label: "Was bedeutet ein EUR/USD-Kurs?", ref: "e:eurusd-meaning" }] }
+        { h: "Wie stand es um Öl und Anleiherenditen?", items: [
+          { tag: "fakt", text: "Brent lag laut AP am Abend bei 89,91 Dollar je Barrel (+0,2 %), mittags bei 90,30 Dollar (+0,7 %), WTI bei rund 82,60 Dollar. Auf Wochensicht ist Öl billiger: Am Montag kostete Brent über 93 Dollar. Die Rendite zehnjähriger US-Staatsanleihen stieg zeitweise auf 4,99 % und lag zuletzt bei 4,92 %.",
+            ask: [{ label: "Warum steigt Öl bei Krisen?", ref: "e:why-oil-up-geo" }, { label: "Was ist die Rendite?", ref: "n:ust10" }] },
+          { tag: "unbestaetigt", text: "Für die Rendite zehnjähriger Bundesanleihen fand sich kein belastbarer Wert für den 10.12.; zuletzt belegt waren rund 3,22 % (Anfang Dezember)." }
         ]},
-        { h: "Wie entwickelte sich Brent-Rohöl?", items: [
-          { tag: "fakt", text: "Brent schloss am Freitag bei rund 91,6 bis 92,1 Dollar (-1,41 % ggü. Donnerstag), ein Wochenverlust von rund 5 % trotz anhaltender Spannungen in der Golfregion.",
-            ask: [{ label: "Mehr zur Eskalation am Golf", ref: "s:9" }] }
+        { h: "Was machte Bitcoin?", items: [
+          { tag: "fakt", text: "Bitcoin notierte am Donnerstagmorgen laut CryptoTicker bei rund 48.900 Dollar (+3,0 % in 24 Stunden, -17,5 % auf Wochensicht); am Abend fiel er laut AP unter 48.000 Dollar, nachdem er am Vortag über 50.000 Dollar gelegen hatte. Das Tief vom 5.12. lag bei knapp 41.000 Dollar. Der Fear-and-Greed-Index steht bei 5 (extreme Angst).",
+            ask: [{ label: "Was ist Bitcoin?", ref: "n:bitcoin" }] }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass Bitcoin trotz einer zwischenzeitlichen Erholung weiterhin deutlich unter seinem Niveau von vor der NSA-Warnung liegt, während Gold von der anhaltenden Unsicherheit profitiert, deutet laut Beobachtern darauf hin, dass sich die unterschiedliche Risikobewertung von Krypto- und klassischen sicheren Anlagen fortsetzt. Dies ist keine Anlageberatung." }
+          { tag: "einordnung", text: "Dass Gold, Dollar und Renditen auf denselben Zinsausblick reagieren, zeigt laut Beobachtern, wie stark die Fed-Erwartungen derzeit viele Märkte gleichzeitig prägen. Dies ist keine Anlageberatung." }
         ]}
       ],
-      reaction: "DAX/Euro Stoxx 50 in Meldung 1, US-Indizes in Meldung 2, der OpenAI-Bericht und der Tech-Ausverkauf in Meldung 14, die Eskalation am Golf in Meldung 9.",
-      terms: ["rendite"],
-      followups: ["e:gold-why", "e:bitcoin-what", "e:eurusd-meaning", "chain:nasdaq-why"],
+      reaction: "Fed-Entscheidung in Meldung 4, US-Inflation in Meldung 5, Öl-Hintergrund in Meldung 10.",
+      terms: ["brent", "wti", "rendite"],
+      followups: ["e:gold-why", "e:eurusd-meaning", "e:bitcoin-what"],
       sources: [
-        { title: "ariva.de: Bitcoin stoppt Talfahrt vorerst – Experte zur Gemengelage", url: "https://www.ariva.de/news/bitcoin-stoppt-talfahrt-vorerst-experte-gemengelage-12231833" },
-        { title: "cryptoticker.io: Kryptomarkt am 5. Dezember 2026", url: "https://cryptoticker.io/de/kryptomarkt-5-dezember-2026/" },
-        { title: "vietnam.vn (Kitco-Daten): Goldpreis heute, 06.12. – weiter gestiegen", url: "https://www.vietnam.vn/de/gia-vang-hom-nay-06-12-da-tang-thap-lai-hy-vong-tang-gia" },
-        { title: "exchange-rates.org: EUR/USD Exchange Rate History 2026", url: "https://www.exchange-rates.org/exchange-rate-history/eur-usd-2026" },
-        { title: "tradingeconomics.com: Brent Crude Oil", url: "https://tradingeconomics.com/commodity/brent-crude-oil" }
+        { title: "aktiencheck.de: Wallstreet-Briefing – US-Dollar, Öl, Gold (10.12.2026)", url: "https://aktiencheck.de/artikel/wallstreet-briefing-us-dollar-oel-gold-10-dezember-2026" },
+        { title: "finanzen.net: Goldpreis sinkt nach Fed-Entscheid – Zinserhöhungen für 2027 in Aussicht", url: "https://www.finanzen.net/nachricht/rohstoffe/geldpolitik-goldpreis-sinkt-nach-fed-entscheid-zinserhoehungen-fuer-2027-in-aussicht-00-16111615" },
+        { title: "CryptoTicker: Kryptomarkt 10. Dezember 2026", url: "https://cryptoticker.io/de/kryptomarkt-10-dezember-2026/" },
+        { title: "KOAA/AP: The S&P 500 tumbles 2%, and the Dow drops 1,300 points", url: "https://www.koaa.com/us-news/the-s-p-500-tumbles-2-and-the-dow-drops-1-300-points-in-a-near-wipeout-on-wall-street" }
       ]
     },
-    /* 4 WIRTSCHAFT: US-ARBEITSMARKT/FED/WARSH */
+    /* 4 WIRTSCHAFT: FED */
     {
-      id: "wirtschaft-us-arbeitsmarkt-fed-warsh-12-06", cats: ["economy"], when: "Arbeitsmarktbericht veröffentlicht 4.12.2026 · Fed-Entscheidung 9.12.2026",
-      headline: "US-Arbeitsmarkt schrumpft im November überraschend, Fed-Zinserhöhung gilt trotzdem als nahezu sicher",
-      sec30: "Die US-Wirtschaft verlor im November laut dem am Freitag veröffentlichten offiziellen Arbeitsmarktbericht überraschend 6.000 Stellen, während Ökonomen ein Plus von rund 80.000 bis 90.000 erwartet hatten. Die Arbeitslosenquote fiel dennoch auf 4,0 %, weil die Erwerbsbevölkerung schrumpfte. Trotz der schwachen Daten preist der Markt laut CME FedWatch weiterhin mit rund 93 bis 95 % Wahrscheinlichkeit eine Fed-Zinserhöhung am 9.12. ein; US-Präsident Trump bekräftigte übers Wochenende seine Kritik an einer möglichen Erhöhung.",
+      id: "wirtschaft-fed-zinserhoehung-warsh-12-10", cats: ["economy"], when: "Fed-Entscheidung Mi 9.12.2026 · nächste Sitzung laut Termin 27.1.2027",
+      headline: "Fed erhöht den Leitzins einstimmig auf 4,00 bis 4,25 Prozent und signalisiert weitere Schritte für 2027",
+      sec30: "Die US-Notenbank hob den Leitzins am Mittwoch, 9.12., um 0,25 Prozentpunkte auf 4,00 bis 4,25 % an; die Entscheidung fiel einstimmig (12 zu 0). Der mittlere Zinspfad der Mitglieder liegt Ende 2027 bei 4,6 %. Fed-Chef Kevin Warsh gab keine eigene Zinsprognose ab und kündigte „eine andere Praxis“ für 2027 an.",
       blocks: [
-        { h: "Wie fiel der US-Arbeitsmarktbericht für November aus?", items: [
-          { tag: "fakt", text: "Die Nonfarm Payrolls fielen im November um 6.000 Stellen (Konsens: +80.000 bis +90.000). Die Arbeitslosenquote sank auf 4,0 % – allerdings wegen einer schrumpfenden Erwerbsbevölkerung, nicht wegen Jobwachstums. Die Stundenlöhne stiegen nur 0,2 % m/m bzw. 3,0 % y/y (erwartet: 0,3 %). Der Oktoberwert wurde auf +144.000 nach unten revidiert, September und Oktober zusammen um 78.000 gesenkt. Zuwächse gab es im Gesundheitswesen (+17.000) und im verarbeitenden Gewerbe (+13.000), Rückgänge bei Transport/Logistik (-13.000), Einzelhandel (-6.000), Finanzdienstleistungen (-5.000) und beim Staat (-12.000).",
-            ask: [{ label: "Was bedeutet eine Rendite von 5 %?", ref: "n:ust10" }] }
+        { h: "Was hat die Fed beschlossen?", items: [
+          { tag: "fakt", text: "Der Offenmarktausschuss erhöhte den Leitzins einstimmig um 0,25 Prozentpunkte auf 4,00 bis 4,25 % (zuvor 3,75 bis 4,00 %). Es ist die zweite Erhöhung in diesem Jahr nach der ersten seit Juli 2023 im September. Das Statement nennt die Inflation weiterhin erhöht und die Wirtschaftsaktivität kräftig wachsend; die Erhöhung solle eine zeitnahe Rückkehr der Inflation zum 2-%-Ziel unterstützen.",
+            ask: [{ label: "Was ist der Leitzins?", ref: "t:leitzins" }, { label: "Warum erhöht eine Zentralbank Zinsen?", ref: "e:fed-hike" }] }
         ]},
-        { h: "Wie reagierten die Fed-Erwartungen?", items: [
-          { tag: "fakt", text: "Laut CME FedWatch blieb die Wahrscheinlichkeit einer Zinserhöhung um 25 Basispunkte am 9.12. trotz der schwachen Novemberdaten bei rund 93 bis 95 %, da die Fed laut Ökonomen stärker auf die Inflation als auf die schwachen Beschäftigungsdaten blickt. Die Fed befindet sich seit dem 28.11. in der Blackout-Periode vor der Sitzung am 8./9.12.; es gab daher keine neuen öffentlichen Aussagen von Fed-Chef Kevin Warsh oder anderen FOMC-Mitgliedern übers Wochenende. Beim Dezember-Dot-Plot erwarten Ökonomen einen Median von zwei bis drei weiteren Zinserhöhungen für 2027.",
-            ask: [{ label: "Was ist der Dot-Plot?", ref: "t:dot-plot" }] }
+        { h: "Was zeigen die neuen Projektionen?", items: [
+          { tag: "fakt", text: "Laut CNBC liegt der mittlere Zinspfad Ende 2027 bei 4,6 %: Neun Mitglieder sehen zwei Erhöhungen, acht drei, eines zwei Senkungen; Warsh gab keinen Punkt ab. Für 2028 erwartet der Ausschuss zwei Senkungen, der langfristige Zins liegt bei 3,4 % (+0,2 Punkte ggü. September). Prognostiziert werden Kerninflation 2,7 % und Gesamtinflation 2,4 % für 2027, BIP-Wachstum 2,9 % (2026) und 2,5 % (2027), Arbeitslosigkeit 4,2 % (2027).",
+            ask: [{ label: "Was ist der Dot Plot?", ref: "t:dot-plot" }] },
+          { tag: "unbestaetigt", text: "Berichte weichen ab: Mehrere nennen „zwei weitere Erhöhungen“ im Jahr 2027, finanzen.ch spricht von acht der 18 Mitglieder mit insgesamt 75 Basispunkten. Die genaue Zahl ist nicht einheitlich belegt." }
         ]},
-        { h: "Was sagte Trump zum Telefonat mit Fed-Chef Warsh?", items: [
-          { tag: "fakt", text: "Trump wiederholte übers Wochenende, Warsh habe ihn vor der Zinssitzung angerufen und von einer besonders starken Wirtschaft gesprochen – mit Verweis auf Beschäftigung und schnelle Fabrikneugründungen (sinngemäße Übersetzung)." },
-          { tag: "position", text: "Trump bekräftigte seine Forderung, die Zinsen zu senken statt zu erhöhen, und sagte sinngemäß, die USA sollten „den niedrigsten Zinssatz der Welt“ zahlen, weil das Land stark sei und über eine bessere Bonität verfüge. Die Fed äußerte sich nicht zu dem Telefonat.",
-            ask: [{ label: "Warum erhöhen Notenbanken die Zinsen?", ref: "e:central-banks-why" }] }
+        { h: "Was sagte Warsh auf der Pressekonferenz?", items: [
+          { tag: "position", text: "Warsh sagte laut CNBC, die Inflation sei erhöht, verschlechtere sich aber nicht; der Arbeitsmarkt sei „ziemlich ausgewogen“, die finanziellen Bedingungen müssten sich insbesondere für den Wohnungsmarkt verschärfen, und er achte „nicht sonderlich“ auf Aktienkurse (sinngemäß). Für den Dot Plot erwarte er 2027 eine „andere Praxis“; die Fed sei unabhängig, aber offen für die Sicht des Präsidenten. Zu einer E-Mail der Trump-Mitarbeiterin Natalie Harp an Fed-Gouverneure sagte er, er habe sie nicht persönlich erhalten." }
+        ]},
+        { h: "Wie reagierten die Märkte?", items: [
+          { tag: "fakt", text: "Der S&P 500 schwankte nach der Entscheidung binnen Minuten um rund 160 Punkte und schloss laut Bericht kaum verändert; am Donnerstag gaben Aktien deutlich nach. Laut CME stieg die Wahrscheinlichkeit für drei oder mehr Erhöhungen bis November 2027 auf 39,6 % (Vortag 32,6 %); eine weitere Erhöhung im Januar wurde laut aktiencheck.de zu rund 75 % eingepreist.",
+            ask: [{ label: "Wie reagieren Aktien auf Zinsen?", ref: "e:rates-stocks" }, { label: "US-Indizes", ref: "s:2" }] }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass die Fed trotz eines überraschend schwachen Arbeitsmarktberichts weiterhin fast sicher als auf Erhöhungskurs gilt, deutet laut Beobachtern darauf hin, dass die Inflation für die Notenbank aktuell stärker wiegt als Beschäftigungsrisiken. Dies ist keine Anlageberatung." }
+          { tag: "einordnung", text: "Dass die Fed trotz des schwachen Arbeitsmarktberichts (November: -6.000 Stellen, Arbeitslosenquote 4,0 %) erhöhte und weitere Schritte signalisiert, zeigt laut Beobachtern, dass sie die Inflation derzeit höher gewichtet als die Beschäftigung. Dies ist keine Anlageberatung.",
+            ask: [{ label: "Warum bewegen Zentralbanken Märkte?", ref: "e:central-banks-why" }] }
         ]}
       ],
-      reaction: "Mehr zu den US-Indizes in Meldung 2, zur EZB in Meldung 5.",
+      reaction: "US-Inflation in Meldung 5, EZB in Meldung 6, Marktreaktion in Meldung 1 bis 3.",
       terms: ["leitzins", "basispunkt", "dot-plot"],
-      followups: ["e:fed-hike", "e:central-banks-why", "chain:rates-to-credit"],
+      followups: ["e:fed-hike", "e:central-banks-why", "e:rates-stocks"],
       sources: [
-        { title: "CNBC: November 2026 jobs report", url: "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html" },
-        { title: "US Bureau of Labor Statistics: Employment Situation", url: "https://www.bls.gov/news.release/empsit.nr0.htm" },
-        { title: "24/7 Wall St.: Trump Says Fed Chair Kevin Warsh Called Him Days Before an Expected Rate Hike", url: "https://247wallst.com/investing/2026/12/04/trump-says-fed-chair-kevin-warsh-called-him-days-before-an-expected-rate-hike/" },
-        { title: "BigGo Finance: FedWatch – Zinserhöhungswahrscheinlichkeit", url: "https://finance.biggo.com/news/b8a5a6f8-00b4-4fa1-a297-40d773cc9b83" }
+        { title: "CNBC: Fed interest rate decision December 2026 – live updates", url: "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" },
+        { title: "Federal Reserve: Transcript of Chairman Warsh’s Press Conference Opening Statement, 9.12.2026", url: "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf" },
+        { title: "Yahoo Finance: Fed raises interest rates by quarter percentage point, projects at least two more hikes next year", url: "https://finance.yahoo.com/economy/policy/article/the-fed-is-all-but-certain-to-raise-rates-today-the-bigger-questions-how-many-more-hikes-are-coming-and-what-will-warsh-say-131237317.html" },
+        { title: "aktiencheck.de: Fed-Zinsausblick 2027 – zwei weitere Zinserhöhungen im Blick", url: "https://aktiencheck.de/artikel/fed-zinsausblick-2027-zwei-weitere-zinserhoehungen-im-blick-37-prozent-inflation" }
       ]
     },
-    /* 5 WIRTSCHAFT: EZB/DE COS/BUND10 */
+    /* 5 WIRTSCHAFT: US-INFLATION */
     {
-      id: "wirtschaft-ezb-de-cos-anhoerung-12-06", cats: ["economy"], when: "Anhörung de Cos/Brunnermeier/Boone 7.12.2026 · EZB-Zinsentscheidung 17.12.2026",
-      headline: "Künftiger EZB-Präsident de Cos nennt Inflation vor Anhörung am Montag größte Herausforderung",
-      sec30: "Pablo Hernández de Cos, designierter Nachfolger von EZB-Präsidentin Christine Lagarde, stellt sich am Montag, 7.12., gemeinsam mit den künftigen Direktoriumsmitgliedern Markus Brunnermeier und Laurence Boone einer Anhörung im Europaparlament. In schriftlichen Antworten an die Abgeordneten nannte er die Inflation als größte Herausforderung, mit Risiken durch Energiepreisschocks aus dem Nahost-Konflikt. Vor der EZB-Zinsentscheidung am 17.12. erwarten laut einer Reuters-Umfrage weiterhin alle 71 befragten Ökonomen eine Anhebung des Einlagensatzes auf 2,75 %.",
+      id: "wirtschaft-us-inflation-november-12-10", cats: ["economy"], when: "Veröffentlicht Do 10.12.2026, 8:30 Uhr New York",
+      headline: "US-Verbraucherpreise stiegen im November um 3,7 Prozent zum Vorjahr, Kernrate bei 2,9 Prozent",
+      sec30: "Die US-Verbraucherpreise lagen im November 3,7 % über dem Vorjahresmonat; ohne Nahrungsmittel und Energie (Kernrate) betrug der Anstieg 2,9 %. Gegenüber dem Vormonat sanken die Preise saisonbereinigt um 0,1 %, vor allem wegen gesunkener Benzinpreise.",
       blocks: [
-        { h: "Was steht bei der Anhörung am 7.12. an?", items: [
-          { tag: "fakt", text: "Hernández de Cos stellt sich am Montag gemeinsam mit den designierten EZB-Direktoriumsmitgliedern Markus Brunnermeier und Laurence Boone einer Anhörung im Europaparlament. In schriftlichen Antworten nannte er die Inflation als größte Herausforderung und verwies auf Risiken durch Energiepreisschocks im Zusammenhang mit dem Nahost-Konflikt sowie mögliche Zweitrundeneffekte über Löhne und Preise. Die formelle Bestätigung soll beim EU-Gipfel am 17.12. erfolgen – am selben Tag wie die EZB-Zinsentscheidung.",
-            ask: [{ label: "Mehr zu den deutschen Energiepreisen", ref: "s:15" }] }
+        { h: "Was meldete das Arbeitsministerium?", items: [
+          { tag: "fakt", text: "Laut BLS-Veröffentlichung vom 10.12.: Gesamtindex -0,1 % zum Vormonat (saisonbereinigt), +3,7 % zum Vorjahr. Kernrate +0,2 % zum Vormonat, +2,9 % zum Vorjahr. Energie -4,6 % zum Vormonat (+13,9 % zum Vorjahr), Nahrungsmittel +0,5 % (+3,4 %), Wohnkosten (Shelter) +0,4 % (+3,7 %). Der Rückgang im Monatsvergleich wurde hauptsächlich durch gesunkene Benzinpreise getrieben.",
+            ask: [{ label: "Was ist Inflation?", ref: "e:inflation-what" }, { label: "Was ist Kerninflation?", ref: "t:kerninflation" }] }
         ]},
-        { h: "Wie steht es um die EZB-Zinsentscheidung am 17.12.?", items: [
-          { tag: "fakt", text: "Laut einer Reuters-Umfrage unter 71 Ökonomen erwarten weiterhin alle Befragten eine Anhebung des Einlagensatzes von 2,50 auf 2,75 %; die Geldmärkte preisen diesen Schritt mit rund 91 % Wahrscheinlichkeit ein. Die Bund-Rendite fiel zuletzt auf rund 3,22 %.",
-            ask: [{ label: "Was bedeutet eine Bund-Rendite von rund 3,2 %?", ref: "n:bund10" }] }
+        { h: "Wie wurden die Zahlen erwartet und eingeordnet?", items: [
+          { tag: "fakt", text: "Vorab wurden laut aktiencheck.de 3,7 % (Gesamtrate) und 2,9 % (Kernrate) erwartet; die Zahlen entsprachen damit den Erwartungen. Die Oktober-Zahl für die Gesamtinflation der PCE-Preise lag laut CNBC bei 3,8 % zum Vorjahr; das Fed-Ziel beträgt 2 %." },
+          { tag: "position", text: "AP schrieb, die Zahlen seien „ein weiterer Hinweis“ darauf, dass die Inflation für die meisten Menschen zu hoch bleibe (sinngemäß, Titel eines AP-Berichts)." }
         ]},
-        { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass der künftige EZB-Präsident Energiepreisschocks ausdrücklich als Inflationsrisiko benennt, während der deutsche Strompreis zuletzt einen Mehrjahreshöchststand erreichte, verdeutlicht laut Beobachtern, wie eng Energie- und Geldpolitik derzeit zusammenhängen.",
-            ask: [{ label: "Mehr zu den deutschen Energiepreisen", ref: "s:15" }] }
+        { h: "Wie reagierten die Märkte?", items: [
+          { tag: "fakt", text: "US-Aktien gaben am Donnerstag deutlich nach; die Rendite zehnjähriger US-Anleihen stieg zeitweise auf 4,99 %. Gold fiel unter 3.800 Dollar.",
+            ask: [{ label: "Wirkung auf Aktien", ref: "s:2" }, { label: "Wirkung auf Gold, Dollar", ref: "s:3" }] },
+          { tag: "einordnung", text: "Die Zahlen bestätigen laut Beobachtern die Erwartung weiterer Zinserhöhungen; eine zusätzliche Überraschung gab es bei den Zahlen selbst nicht. Dies ist keine Anlageberatung.",
+            ask: [{ label: "Wie hängen Inflation und Zinsen zusammen?", ref: "e:central-banks-why" }] }
         ]}
       ],
-      reaction: "Mehr zum US-Arbeitsmarktbericht und zur Fed in Meldung 4, zu den deutschen Energiepreisen in Meldung 15.",
-      terms: ["leitzins", "basispunkt"],
-      followups: ["e:ecb-hike", "e:central-banks-why"],
+      reaction: "Fed-Entscheidung in Meldung 4, US-Aktien in Meldung 2, Gold und Dollar in Meldung 3.",
+      terms: ["inflation", "kerninflation"],
+      followups: ["e:inflation-what", "e:oil-inflation", "e:central-banks-why"],
       sources: [
-        { title: "AOL/Reuters Factbox: Key quotes from ECB nominees", url: "https://www.aol.com/articles/factbox-key-quotes-ecb-nominees-132411000.html" },
-        { title: "piqmarkets: ECB nominees flag energy-driven inflation as top challenge", url: "https://piqmarkets.com/story/ecb-nominees-flag-energy-driven-inflation-as-top-challenge" },
-        { title: "cash-online.de: EZB-Zinsentscheid im Dezember – welche Termine für den DAX zählen", url: "https://www.cash-online.de/a/ezb-zinsentscheid-im-dezember-welche-termine-fuer-den-dax-zaehlen-732338/" }
+        { title: "BLS: Consumer Price Index – November 2026", url: "https://www.bls.gov/news.release/cpi.nr0.htm" },
+        { title: "aktiencheck.de: Wallstreet-Briefing – US-Dollar, Öl, Gold (10.12.2026)", url: "https://aktiencheck.de/artikel/wallstreet-briefing-us-dollar-oel-gold-10-dezember-2026" },
+        { title: "CNBC: Fed interest rate decision December 2026 – live updates", url: "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" },
+        { title: "Local10/AP: Most of Wall Street falls following the latest reminder that inflation remains too high", url: "https://www.local10.com/news/2026/12/10/us-stocks-fall-following-the-latest-reminder-that-inflation-remains-too-high-for-most-people/" }
       ]
     },
-    /* 6 DEUTSCHLAND: SACHSEN-ANHALT/CDU-KURSWECHSEL/UMFRAGEN */
+    /* 6 WIRTSCHAFT: EZB */
     {
-      id: "deutschland-sachsen-anhalt-cdu-kurswechsel-wahl-12-06", cats: ["germany"], when: "CDU-Landesvorstandsbeschluss 5.12.2026 · MP-Wahl 8.12.2026 · Umfragen Stand 1.–5.12.2026",
-      headline: "CDU in Sachsen-Anhalt öffnet sich für eigenen Kandidaten, Gegenkandidatin Grimm-Benne stößt auf Widerstand",
-      sec30: "Vor der Ministerpräsidentenwahl am Dienstag, 8.12., hat der CDU-Landesvorstand in Sachsen-Anhalt am Samstag seinen bisherigen Kurs geändert: Die CDU könnte nun doch mit einem eigenen Kandidaten antreten. Die von SPD und Grünen vorgeschlagene Gegenkandidatin, SPD-Arbeitsministerin Petra Grimm-Benne, lehnen mehrere CDU-Abgeordnete ab. Die Linksfraktion schickt mit Eva von Angern eine eigene Kandidatin ins Rennen, das BSW will sich im entscheidenden dritten Wahlgang enthalten. Aktuelle Umfragen sehen die AfD bundesweit weiterhin bei rund 26 bis 28 %.",
+      id: "wirtschaft-ezb-sitzung-17-dezember-12-10", cats: ["economy"], when: "EZB-Zinsentscheidung Do 17.12.2026 · Stand Erwartungen 8.–10.12.2026",
+      headline: "EZB-Sitzung am 17. Dezember: Berichte erwarten Zinserhöhung um 0,25 Prozentpunkte auf 2,75 Prozent",
+      sec30: "Die Europäische Zentralbank entscheidet am 17.12. über ihre Zinsen. Berichte erwarten nahezu einhellig eine Erhöhung des Einlagensatzes um 0,25 Prozentpunkte von 2,50 % auf 2,75 % – die dritte in diesem Jahr. Es wäre eine der letzten Sitzungen unter Präsidentin Christine Lagarde, die die EZB laut Börsen-Zeitung im Februar verlässt.",
       blocks: [
-        { h: "Was hat der CDU-Landesvorstand am Samstag beschlossen?", items: [
-          { tag: "fakt", text: "Der CDU-Landesvorstand entschied am Samstagabend, 5.12., dass die CDU wegen „veränderter Wahlmodalitäten“ (sinngemäß) doch mit einem eigenen Kandidaten antreten könnte; über die Person soll die Fraktion entscheiden.",
-            ask: [{ label: "Warum sind Landtagswahlen bundespolitisch wichtig?", ref: "e:landtagswahl-why" }] }
+        { h: "Was wird erwartet?", items: [
+          { tag: "fakt", text: "Laut CryptoTicker (8.12.) erwarten nahezu alle Beobachter eine Anhebung um 0,25 Prozentpunkte von 2,50 % auf 2,75 %, was die dritte Erhöhung in diesem Jahr wäre. Nach früheren Berichten hatte die EZB im Juni (auf 2,25 %) und im September um je 0,25 Punkte erhöht. Die Börsen-Zeitung schreibt, am Geldmarkt seien bis Mitte 2027 zwischen einer und zwei weiteren Erhöhungen eingepreist.",
+            ask: [{ label: "Warum erhöht die EZB Zinsen?", ref: "e:ecb-hike" }, { label: "Was ist ein Basispunkt?", ref: "t:basispunkt" }] },
+          { tag: "unbestaetigt", text: "Im Vorfeld nannten andere Berichte den Termin 17. oder 18.12.; die EZB-Sitzungsliste 2026 nennt laut Suchergebnissen den 17.12. Eine einzelne Gegenstimme (ING-Ökonom Carsten Brzeski) rechnete zu einem früheren, nicht datierten Zeitpunkt nicht mit einer Erhöhung." }
         ]},
-        { h: "Was ändert sich damit konkret?", items: [
-          { tag: "fakt", text: "Bislang hatte die CDU-Fraktion geplant, im ersten und zweiten Wahlgang den Plenarsaal zu verlassen, um auszuschließen, dass AfD-Kandidat Ulrich Siegmund mit CDU-Stimmen gewählt wird. Im ersten und zweiten Wahlgang ist weiterhin eine absolute Mehrheit von 42 der 83 Sitze nötig; im dritten Wahlgang reicht eine einfache Mehrheit, dieser könnte bis zum 15.12. nötig werden." }
+        { h: "Was sagten EZB-Vertreter bisher?", items: [
+          { tag: "position", text: "Nach der Septembersitzung sagte Lagarde laut Börsen-Zeitung sinngemäß, die Inflation werde länger erhöht bleiben als bislang erwartet; die Erhöhung sei ein „No-Brainer“ gewesen. Die EZB-Projektion sah damals eine Inflation von 2,5 % für das kommende Jahr (Kerninflation 2,6 %) und ein Wachstum von 0,9 %.",
+            ask: [{ label: "Wie hängen Inflation und Ölpreis zusammen?", ref: "e:oil-inflation" }] },
+          { tag: "fakt", text: "Die zehnjährige Bundesrendite stieg nach der Septembersitzung laut Börsen-Zeitung von 3,45 % auf 3,49 %, den höchsten Stand seit 15 Jahren." }
         ]},
-        { h: "Wer unterstützt welche Position und womit?", items: [
-          { tag: "position", text: "CDU-Vize Tim Teßmann erklärte, Grimm-Benne sei „als Ministerpräsidentin nicht vorstellbar“ (sinngemäß); CDU-Abgeordneter Ulrich Thomas sagte, sie sei „für uns, glaube ich, nicht wählbar“ (sinngemäß). CDU-Fraktionschef Sven Schulze erklärte, die Fraktion sei in die Nominierung nicht eingebunden gewesen und gebe bislang keine Wahlempfehlung." },
-          { tag: "position", text: "BSW-Vize-Fraktionschefin Claudia Wittig erklärte, man wolle „Ulrich Siegmund nicht wählen“, der Amtsinhaber sei aber „klar abgewählt“ (sinngemäß); BSW-Chef Thomas Schulze sucht nach eigenen Angaben weiter einen überparteilichen Kandidaten." }
+        { h: "Was bedeutet das?", items: [
+          { tag: "einordnung", text: "Dass nach der Fed auch die EZB höhere Zinsen erwartet wird, bedeutet laut Beobachtern, dass Kredite im Euroraum tendenziell teurer bleiben. Eine Entscheidung steht erst am 17.12. an. Dies ist keine Anlageberatung.",
+            ask: [{ label: "Fed-Entscheid", ref: "s:4" }, { label: "Was ist die Bund-Rendite?", ref: "n:bund10" }] }
+        ]}
+      ],
+      reaction: "Fed in Meldung 4, US-Inflation in Meldung 5, Märkte in Meldung 1 bis 3.",
+      terms: ["leitzins", "basispunkt", "inflation"],
+      followups: ["e:ecb-hike", "e:central-banks-why", "e:oil-inflation"],
+      sources: [
+        { title: "CryptoTicker: Kryptomarkt 8. Dezember 2026 (EZB-Erwartung)", url: "https://cryptoticker.io/de/kryptomarkt-8-dezember-2026/" },
+        { title: "Börsen-Zeitung: EZB zeigt sich offen für weitere Zinserhöhungen", url: "https://www.boersen-zeitung.de/konjunktur-politik/ezb-zeigt-sich-offen-fuer-weitere-zinserhoehungen" },
+        { title: "Börsen-Zeitung: Lagardes Nachfolger erbt die Frage nach dem Zinsgipfel", url: "https://www.boersen-zeitung.de/news/bz-all-rss/konjunktur-politik/lagardes-nachfolger-erbt-die-frage-nach-dem-zinsgipfel" },
+        { title: "aktiencheck.de: Fed-Zinsausblick 2027 (Termine: EZB 17.12.)", url: "https://aktiencheck.de/artikel/fed-zinsausblick-2027-zwei-weitere-zinserhoehungen-im-blick-37-prozent-inflation" }
+      ]
+    },
+    /* 7 DEUTSCHLAND: SACHSEN-ANHALT */
+    {
+      id: "deutschland-sachsen-anhalt-ministerpraesidentenwahl-12-10", cats: ["germany"], when: "Ministerpräsidentenwahl Di 8.12.2026 · Reaktionen 8./9.12.2026",
+      headline: "Ulrich Siegmund (AfD) im zweiten Wahlgang zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
+      sec30: "Der Landtag von Sachsen-Anhalt wählte am Dienstag, 8.12., Ulrich Siegmund (AfD) im zweiten Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten; nötig waren 42. Die AfD stellt 39 Abgeordnete, die zusätzlichen Stimmen stammen wegen der geheimen Wahl aus nicht bekannten Fraktionen. Es ist das erste Mal, dass ein AfD-Politiker Regierungschef eines Bundeslandes wird.",
+      blocks: [
+        { h: "Was wurde beschlossen?", items: [
+          { tag: "fakt", text: "Im ersten Wahlgang erhielt Siegmund laut Stuttgarter Zeitung 41 Stimmen (42 nötig), Tamara Zieschang (CDU, geschäftsführende Innenministerin) 26, Eva von Angern (Linke) 10, bei sechs Enthaltungen. Im zweiten Wahlgang erhielt Siegmund 44 Stimmen, Zieschang 25, von Angern 9, bei fünf Enthaltungen. Die Wahl war geheim. Zieschang wurde von SPD und Grünen unterstützt." }
         ]},
-        { h: "Was zeigen aktuelle Umfragen zur Bundestagswahl?", items: [
-          { tag: "fakt", text: "INSA/Bild (5.12.) sieht die AfD bei 28 %, die Union bei 20 %, SPD bei 15 %, Grüne bei 15 %, Linke bei 10 %, FDP bei 4 %, BSW bei 3 %. ARD-DeutschlandTrend/Infratest dimap (3.12.) sieht die AfD bei 27 %, die Union bei 20 %, Grüne bei 16 %, Linke bei 11 %, SPD bei 13 %, FDP bei 3 %. Forsa/RTL-ntv (1.12.) sieht die AfD bei 26 %, die Union bei 21 %, Grüne bei 16 %, SPD bei 13 %, Linke bei 11 %.",
+        { h: "Was ändert sich konkret?", items: [
+          { tag: "fakt", text: "Siegmund (36) folgt auf Sven Schulze (CDU), der das Amt im Januar 2026 von Reiner Haseloff übernommen hatte. Siegmund kündigte laut ZDFheute eine politische Trendwende an und will Ministerpräsident für alle rechtschaffenen Bürger sein.",
+            ask: [{ label: "Warum sind Landtagswahlen bundespolitisch wichtig?", ref: "e:landtagswahl-why" }] },
+          { tag: "unbestaetigt", text: "Zu Kabinettsbildung, Koalition oder Minderheitsregierung und zum Termin der Kabinettsernennung machen die vorliegenden Quellen keine Angaben." }
+        ]},
+        { h: "Warum war der Ausgang möglich?", items: [
+          { tag: "fakt", text: "Die Sitzverteilung (83 Sitze) nach der Landtagswahl vom 6. September: AfD 39, CDU 15, SPD 8, Grüne 8, Linke 8, BSW 5. Die AfD brauchte in den ersten beiden Wahlgängen mindestens drei Stimmen aus anderen Fraktionen. Die fünf Enthaltungen entsprechen der Sitzzahl des BSW, das eine Enthaltung angekündigt hatte.",
             ask: [{ label: "Was bedeutet „keine Mehrheit“?", ref: "e:coalition-majority" }] }
         ]},
-        { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass die CDU ihren ursprünglichen Plan, den Plenarsaal zu verlassen, kurz vor der Wahl revidiert, während die von SPD und Grünen vorgeschlagene Gegenkandidatin auf Widerstand in Teilen der eigenen CDU-Fraktion stößt, zeigt laut Beobachtern, wie offen die Ausgangslage für die Wahl am 8.12. weiterhin ist." }
+        { h: "Wer stimmte für Siegmund?", items: [
+          { tag: "unbestaetigt", text: "Wer außerhalb der AfD für Siegmund stimmte, ist wegen der geheimen Abstimmung nicht belegt. Siegmund erhielt zwei bzw. fünf Stimmen mehr als die AfD-Fraktion Sitze hat; Zieschang lag im zweiten Wahlgang sechs Stimmen unter den 31 Sitzen von CDU, SPD und Grünen. Die Stuttgarter Zeitung schreibt, Spekulationen richteten sich vor allem auf die CDU; SPD- und Grünen-Abgeordnete ließen sich nicht völlig ausschließen, für die Linke gebe es keine Hinweise." }
+        ]},
+        { h: "Wer kritisiert, wer begrüßt – und womit?", items: [
+          { tag: "position", text: "Die AfD (Alice Weidel) nannte die Wahl einen historischen Tag. Bundeskanzler Friedrich Merz (CDU) sprach laut ZDFheute von einer „Zäsur“, betonte aber, Demokratie und Institutionen seien stark. Bundespräsident Frank-Walter Steinmeier mahnte Siegmund zur Treue gegenüber Landesverfassung und Grundgesetz." },
+          { tag: "position", text: "CDU-Fraktionschef Sven Schulze zeigte sich laut ZDFheute erschüttert und kritisierte, Abgeordnete hätten sich hinter der geheimen Abstimmung versteckt. CDU-Generalsekretärin Hoppermann verlangte von möglichen Abweichlern ein Bekenntnis, CSU-Chef Markus Söder forderte sie zum Parteiaustritt auf. SPD (Katja Pähle) äußerte Sorge, die Grünen-Abgeordnete Susan Sziborra-Seidlitz sagte, sie schäme sich für die Stimmen für Siegmund (sinngemäß)." },
+          { tag: "fakt", text: "Nach dem Amtseid wurde der Plenarsaal wegen eines Feueralarms geräumt; der Alarm war laut ZDFheute bereits vor der Vereidigung ausgelöst worden. Grüne und Linke verließen laut Stuttgarter Zeitung vor der Vereidigung den Saal. Laut Polizei demonstrierten bis Mittag rund 2.000 Menschen auf dem Domplatz." }
+        ]},
+        { h: "Welche Auswirkungen werden diskutiert?", items: [
+          { tag: "position", text: "Laut ZDFheute gilt die AfD in Sachsen-Anhalt als gesichert rechtsextrem. In der CDU und SPD wird nach der Herkunft der Stimmen gefragt; ob Konsequenzen für einzelne Abgeordnete folgen, ist in den Quellen nicht belegt.",
+            ask: [{ label: "Was ist eine Koalition?", ref: "t:koalition" }] },
+          { tag: "einordnung", text: "Da die Wahl geheim war und die Stimmen nicht zuordenbar sind, bleiben die Debatten über die Herkunft der Stimmen laut Beobachtern vorerst offen." }
         ]}
       ],
-      reaction: "Mehr zum Rentenkompromiss, Haushalt 2027 und der EEG-Reform in Meldung 7.",
+      reaction: "Weitere Innenpolitik in Meldung 8.",
       terms: ["koalition"],
       followups: ["e:landtagswahl-why", "e:coalition-majority"],
       sources: [
-        { title: "Berliner Zeitung: CDU in Sachsen-Anhalt macht Weg frei für eigenen Kandidaten bei Ministerpräsidentenwahl", url: "https://www.berliner-zeitung.de/article/cdu-in-sachsen-anhalt-macht-weg-fuer-eigenen-kandidaten-bei-ministerpraesidentenwahl-frei-10672081" },
-        { title: "ZDFheute: CDU Sachsen-Anhalt – Grimm-Benne als AfD-Gegenkandidatin", url: "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html" },
-        { title: "Tagesspiegel: SPD schickt Grimm-Benne ins Rennen – mehrere CDU-Abgeordnete lehnen neue Siegmund-Gegenkandidatin ab", url: "https://www.tagesspiegel.de/politik/spd-schickt-grimm-benne-ins-rennenmehrere-cdu-abgeordnete-lehnen-neue-siegmund-gegenkandidatin-in-sachsen-anhalt-ab-16363757.html" },
-        { title: "Berliner Zeitung: Sachsen-Anhalt – BSW, Ministerpräsident, AfD, Ulrich Siegmund", url: "https://www.berliner-zeitung.de/article/sachsen-anhalt-bsw-ministerpraesident-afd-ulrich-siegmund-10649635" }
+        { title: "ZDFheute: Sachsen-Anhalt – Ulrich Siegmund zum Ministerpräsidenten gewählt", url: "https://zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html" },
+        { title: "Stuttgarter Zeitung: Wer hat außerhalb der AfD für Ulrich Siegmund gestimmt?", url: "https://www.stuttgarter-zeitung.de/politik/wahl-zum-ministerpraesidenten-wer-hat-ausserhalb-der-afd-fuer-ulrich-siegmund-gestimmt-79833086.html" },
+        { title: "Stuttgarter Zeitung: Ergebnis des 2. Wahlgangs in Sachsen-Anhalt", url: "https://www.stuttgarter-zeitung.de/politik/ergebnis-des-2-wahlganges-in-sachsen-anhalt-ulrich-siegmund-ist-ministerpraesident-79832012.html" },
+        { title: "ORF: Siegmund zu erstem AfD-Ministerpräsidenten gewählt", url: "https://orf.at/stories/3450440/" }
       ]
     },
-    /* 7 DEUTSCHLAND: RENTE/HAUSHALT/EEG */
+    /* 8 DEUTSCHLAND: RENTE */
     {
-      id: "deutschland-rente-haushalt-eeg-kritik-12-06", cats: ["germany"], when: "Rentenkompromiss-Kabinett laut Berichten 16.12.2026 · Bundesrechnungshof-Kritik Stand Anfang Dez. · EEG-Reform erneut infrage gestellt 3.–4.12.2026",
-      headline: "Junge Union bremst Zeitplan beim Rentenkompromiss, Bundesrechnungshof kritisiert Haushalt 2027, Uneinigkeit bei EEG-Reform hält an",
-      sec30: "Der für den Rentenkompromiss zwischen Union und SPD geplante Kabinettsbeschluss soll laut Berichten nun am 16.12. erfolgen, nachdem die Junge Union den Zeitplan von Kanzler Merz ausgebremst hat. Der Bundesrechnungshof kritisierte den bereits am 27.11. beschlossenen Haushalt 2027 und wirft Finanzminister Klingbeil einen Buchungstrick bei einer Rücklagenentnahme vor. Die am 1.12. verkündete Einigung auf eine EEG-Reform wurde von Wirtschaftsministerin Katherina Reiche Anfang Dezember erneut infrage gestellt.",
+      id: "deutschland-rentenkompromiss-kapitalrente-zeitplan-12-10", cats: ["germany"], when: "Rentenkompromiss 30.11./1.12.2026 · Berichte zum Zeitplan 8.12.2026 · Kabinettstermin offen",
+      headline: "Rentenkompromiss der Koalition: Zeitplan für Kabinettsbeschluss laut Berichten uneinheitlich",
+      sec30: "Eine Koalitionsarbeitsgruppe hat sich laut cash-online in der Nacht zum 1.12. im Kanzleramt auf einen Kompromiss zur Rente nach 45 Beitragsjahren geeinigt. Zum Zeitplan weichen Berichte ab: Eine Quelle nennt den 16.12. für das Kabinett, eine dpa-Meldung vom 8.12. zufolge soll die Kapitalrente Teil eines Gesamtpakets werden, das erst im nächsten Jahr im Kabinett beschlossen wird.",
       blocks: [
-        { h: "Was ändert sich beim Zeitplan für den Rentenkompromiss?", items: [
-          { tag: "unbestaetigt", text: "Der Kabinettstermin wurde laut Berichten auf den 16.12. konkretisiert, nachdem zuvor auch der 9.12. im Gespräch war; angesichts einer laut Berichten nicht gesicherten Unionsmehrheit bleibt der Termin unsicher.",
-            ask: [{ label: "Mehr zur Rentenreform", ref: "e:rente-basics" }] }
+        { h: "Was wurde vorgeschlagen bzw. beschlossen?", items: [
+          { tag: "fakt", text: "Laut cash-online erzielte eine Koalitionsarbeitsgruppe einen grundsätzlichen Kompromiss zur Rente nach 45 Beitragsjahren; die Gespräche im Kanzleramt dauerten bis in die Nacht zum 1.12. Als vorgesehene Termine nennt die Quelle das Kabinett am 16.12. und den Bundestag im ersten Quartal 2027.",
+            ask: [{ label: "Wie funktioniert das Rentensystem?", ref: "e:rente-basics" }] },
+          { tag: "unbestaetigt", text: "Der Kabinettstermin ist nicht eindeutig: Laut dpa vom 8.12. soll die Kapitalrente Teil eines Gesamtpakets werden, das erst im nächsten Jahr vom Kabinett beschlossen wird; der Start der Kapitalrente zum 1.1.2028 solle dennoch gesichert werden. Merz hatte zuvor laut dieser Meldung einen Beschluss vor Weihnachten gewollt." }
         ]},
-        { h: "Wer unterstützt den Rentenkompromiss und womit, wer kritisiert ihn und womit?", items: [
-          { tag: "position", text: "Junge-Union-Chef Johannes Winkel bezeichnete den Kompromiss sinngemäß als „einen Witz“. DGB-Chefin Yasmin Fahimi nannte ihn eine „nicht überzeugende Reform“ und sinngemäß eine „Rentenkürzung für alle“. IG-Metall-Chefin Christiane Benner lehnt die geplanten Abschläge ab, bezeichnete den Erhalt der abschlagsfreien Rente aber als „Mini-Lichtblick“ (sinngemäß). BDA-Hauptgeschäftsführer Steffen Kampeter sprach von „organisierter Reformverschleppung“ (sinngemäß); das IW Köln (Ruth Maria Schüler) erklärte, der Vorschlag gehe „an der demografischen Realität vorbei“ (sinngemäß)." }
+        { h: "Was ändert sich konkret?", items: [
+          { tag: "fakt", text: "Die Quellen nennen eine lange Übergangsfrist, die laut cash-online bis 2047 reicht. Weitere Details zu Beträgen oder Altersgrenzen sind in den vorliegenden Quellen nicht belegt." }
         ]},
-        { h: "Was kritisiert der Bundesrechnungshof am Haushalt 2027?", items: [
-          { tag: "fakt", text: "Der Kernhaushalt 2027 umfasst laut Berichten rund 556 bis 561 Mrd. Euro, die Nettokreditaufnahme rund 123 Mrd. Euro, die Gesamtneuverschuldung einschließlich Sondervermögen rund 210 Mrd. Euro.",
-            ask: [{ label: "Was ist die Schuldenbremse?", ref: "t:schuldenbremse" }] },
-          { tag: "position", text: "Der Bundesrechnungshof erklärte, eine durchgreifende Konsolidierung der Bundesfinanzen finde nicht statt, und wirft Finanzminister Klingbeil sinngemäß einen Buchungstrick bei einer Rücklagenentnahme vor. Die Grünen (Andreas Audretsch/Katharina Schäfer) sprachen von einer „Bretterbude ohne Fundament“ (sinngemäß), die Linke (Dietmar Bartsch) sinngemäß von „nach uns die Sintflut“." }
+        { h: "Wer unterstützt den Kompromiss und womit?", items: [
+          { tag: "unbestaetigt", text: "Welche Akteure den Kompromiss ausdrücklich unterstützen und mit welchen Argumenten, ist in den vorliegenden Quellen nicht belegt. Die Einigung entstand in einer Koalitionsarbeitsgruppe im Kanzleramt." }
         ]},
-        { h: "Wie steht es um die EEG-Reform?", items: [
-          { tag: "unbestaetigt", text: "Die am 1.12. verkündete Einigung auf eine EEG-Reform wurde von Wirtschaftsministerin Katherina Reiche am 3./4.12. erneut infrage gestellt; ihr Ministerium nennt mögliche Mehrkosten von rund 20 Mrd. Euro. DGB-Vorstandsmitglied Stefan Körzell warf Reiche sinngemäß vor, den Wirtschaftsstandort zu „sabotieren“. Vorgesehen sind laut Berichten eine für fünf weitere Jahre feste Solar-Einspeisevergütung, eine Anhebung der Biomasse-Ausschreibung auf 7,5 Gigawatt und eine „Südquote“ für Windkraft; der Bundestag soll in der kommenden Woche entscheiden, der Bundesrat am 18.12.",
-            ask: [{ label: "Mehr zu den deutschen Energiepreisen", ref: "s:15" }] }
+        { h: "Wer kritisiert ihn und womit?", items: [
+          { tag: "position", text: "Arbeitgeberverbände und die Junge Union kritisieren laut cash-online die lange Übergangsfrist; ein Wirtschaftsweiser widerspricht ebenfalls (sinngemäß)." }
         ]},
-        { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass Rentenkompromiss, Haushaltskritik und EEG-Reform zeitgleich diskutiert werden, zeigt laut Beobachtern, wie viele fiskal- und energiepolitische Fragen die Koalition derzeit parallel bearbeitet.",
-            ask: [{ label: "Mehr zur Ministerpräsidentenwahl in Sachsen-Anhalt", ref: "s:6" }] }
+        { h: "Welche Auswirkungen werden diskutiert?", items: [
+          { tag: "einordnung", text: "Dass sich der Kabinettstermin laut Berichten verschieben könnte, bedeutet, dass die Entscheidung über die Rente nach 45 Beitragsjahren und die Kapitalrente erst später im Gesetzgebungsverfahren fällt. Dies ist eine Einordnung auf Basis uneinheitlicher Berichte." }
         ]}
       ],
-      reaction: "Mehr zur Ministerpräsidentenwahl in Sachsen-Anhalt in Meldung 6, zu den deutschen Energiepreisen in Meldung 15.",
-      terms: ["schuldenbremse", "koalition"],
-      followups: ["e:rente-basics", "e:haushalt-basics", "e:debt-brake"],
+      reaction: "Zur Wahl in Sachsen-Anhalt Meldung 7.",
+      terms: ["koalition"],
+      followups: ["e:rente-basics", "e:haushalt-basics"],
       sources: [
-        { title: "t-online: Rentenkompromiss – Junge Union bremst Zeitplan", url: "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101563694" },
-        { title: "t-online: Bundesrechnungshof kritisiert Haushalt 2027", url: "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101420390" },
-        { title: "WirtschaftsWoche: Bundeshaushalt 2027 steht – Neuverschuldung steigt auf 210 Milliarden Euro", url: "https://www.wiwo.de/politik/deutschland/bundeshaushalt-2027-steht-neuverschuldung-steigt-auf-210-milliarden-euro/100269598.html" },
-        { title: "t-online: EEG-Reform – Reiche stellt Einigung erneut infrage", url: "https://www.t-online.de/nachrichten/deutschland/id_101561178" },
-        { title: "DGB: Pressemitteilung zum Rentenkompromiss", url: "https://www.dgb.de/presse/pressemitteilungen/agenturzitat" }
+        { title: "cash-online: Warum Arbeitgeber und Junge Union den neuen Rentenkompromiss scharf kritisieren", url: "https://www.cash-online.de/a/warum-arbeitgeber-und-junge-union-den-neuen-rentenkompromiss-scharf-kritisieren-732405/" },
+        { title: "infranken: Rentenpaket wird verschoben – erst nächstes Jahr im Kabinett", url: "https://www.infranken.de/deutschland/rentenpaket-wird-verschoben-erst-naechstes-jahr-im-kabinett-art-6416827,PRINT" }
       ]
     },
-    /* 8 INTERNATIONAL: UKRAINE/WITKOFF-KUSHNER/G20 */
+    /* 9 INTERNATIONAL: UKRAINE */
     {
-      id: "international-ukraine-grossangriff-witkoff-kushner-g20-12-06", cats: ["world", "geo"], when: "Großangriff auf Kyjiw Nacht 4./5.12.2026 · erweitertes Koordinationstreffen Washington 5.12.2026 · G20 Miami 14./15.12.2026",
-      headline: "Russland greift Kyjiw mit mehr als 140 Flugkörpern an, USA und Europäer sprechen von voller Abstimmung für Friedensgespräche",
-      sec30: "Russland griff in der Nacht zum 5.12. Kyjiw laut Präsident Selenskyj mit 123 Angriffsdrohnen und 25 Marschflugkörpern an; mindestens zwei Menschen starben, 17 wurden verletzt. Am selben Tag trafen sich in Washington die US-Sondergesandten Jared Kushner und Steve Witkoff mit Sicherheitsberatern aus Frankreich, Deutschland, Italien, Polen und Großbritannien sowie ukrainischen Vertretern; in einer gemeinsamen Erklärung bezeichneten sich die Teilnehmer als vollständig abgestimmt und bereit für Friedensgespräche mit Russland. Ein G20-Gipfel in Miami am 14./15.12. soll laut Berichten vor allem Wachstum, Energie und Handel behandeln.",
+      id: "international-ukraine-kreml-eu-gipfel-energie-waffenstillstand-12-10", cats: ["world", "geo"], when: "Kreml-Aussage 7.12.2026 · EU-Aufruf 4.12.2026 · EU-Gipfel 17./18.12.2026",
+      headline: "Ukraine-Krieg: Kreml sieht keine neue Verhandlungsrunde vor Neujahr, EU berät Energie-Waffenstillstand",
+      sec30: "Kremlsprecher Dmitri Peskow sagte am 7.12., Russland habe einer neuen trilateralen Gesprächsrunde vor Neujahr „offiziell nichts zugestimmt“, es sei aber zu früh, den Prozess für gescheitert zu erklären. Die EU berät für ihren Gipfel am 17./18.12. einen Entwurf, der Russland einen Energie-Waffenstillstand als ersten Schritt vorschlägt; eine Zusage Moskaus gibt es bisher nicht.",
       blocks: [
         { h: "30 Sekunden", items: [
-          { tag: "fakt", text: "Russland griff in der Nacht zum 5.12. Kyjiw laut Präsident Wolodymyr Selenskyj mit 123 Angriffsdrohnen und 25 Marschflugkörpern an; mindestens zwei Menschen starben, 17 wurden verletzt, eine Drohne schlug nahe dem Gebäude der Hilfsorganisation FRIDA in der Nähe der deutschen Botschaft ein. Der ukrainische Generalstab meldete am 3.12. 119 Gefechte binnen 24 Stunden in den Räumen Pokrowsk/Kostjantyniwka und Kupjansk." }
+          { tag: "fakt", text: "Die letzte Runde zwischen den USA, Russland und der Ukraine fand am 10./11.11. in Abu Dhabi statt; Ergebnis war laut Bericht ein größerer Gefangenenaustausch, ohne Fortschritte bei Waffenruhe, Gebietsfragen oder Sicherheitsgarantien. Am 4.12. baten EU, NATO, Ukraine sowie Frankreich, Deutschland, Italien, Polen und Großbritannien Russland um einen Termin für Gespräche auf Gesandtenebene." }
         ]},
         { h: "Warum ist das wichtig?", items: [
-          { tag: "fakt", text: "Der Angriff erfolgte, während die US-Sondergesandten Jared Kushner und Steve Witkoff am 5.12. in Washington mit Sicherheitsberatern aus Frankreich, Deutschland, Italien, Polen und Großbritannien, ukrainischen Verhandlern sowie EU- und Nato-Vertretern über Friedenskonzepte berieten. In einer gemeinsamen Erklärung hieß es sinngemäß, man sei „vollständig abgestimmt und bereit für Friedensgespräche mit Russland, um den Krieg zu beenden“. Kushner erklärte, man habe die jüngsten Kontakte mit Russland besprochen und sich auf nächste Schritte zu Sicherheitsgarantien und einem Wiederaufbauplan verständigt (sinngemäß); Russland wurde aufgefordert, einem Verhandlungstermin zuzustimmen.",
-            ask: [{ label: "Mehr zur Eskalation am Golf", ref: "s:9" }] }
+          { tag: "einordnung", text: "Ein Waffenstillstand bei Energieanlagen würde Angriffe auf Kraftwerke und Infrastruktur betreffen und könnte damit Energiepreise und Versorgungssicherheit berühren; belegt ist bislang nur der Entwurf, keine Vereinbarung.",
+            ask: [{ label: "Wie wirkt Energie auf Märkte?", ref: "chain:oil-to-markets" }] }
         ]},
         { h: "Wer ist beteiligt?", items: [
-          { tag: "fakt", text: "Beteiligt sind Russland, die Ukraine (Präsident Selenskyj), die USA (Sondergesandte Kushner und Witkoff, General Alexus Grynkewich vom US-Europakommando) sowie Sicherheitsberater aus Frankreich, Deutschland, Italien, Polen und Großbritannien." },
-          { tag: "position", text: "Selenskyj forderte in einem am 6.12. veröffentlichten Newsmax-Interview, Trump solle seinen Kurs gegenüber Putin ändern, und kritisierte dessen versöhnlichen Ton, den er sinngemäß mit dem Jalta-Abkommen von 1945 verglich; Russland verliere monatlich 50.000 bis 60.000 Soldaten, ein weicher Ton funktioniere nicht (sinngemäß)." }
+          { tag: "fakt", text: "Beteiligt sind Russland (Putin, Kremlsprecher Peskow), die Ukraine (Präsident Selenskyj; laut Bericht schlug er am 29.11. in einem Al-Jazeera-Interview eine Waffenruhe entlang der aktuellen Frontlinie vor), die USA als Vermittler sowie EU, NATO und mehrere europäische Staaten." },
+          { tag: "position", text: "Putin sagte laut Berichten, Moskau sei zu Verhandlungen bereit, sehe aber keinen guten Willen in Kiew. Der ukrainische Oberbefehlshaber erklärte am 6.12. laut Bericht, die Front habe sich „stabilisiert“ und Kiew solle am Verhandlungstisch keine Zugeständnisse machen (sinngemäß)." }
         ]},
         { h: "Historischer Hintergrund", items: [
-          { tag: "fakt", text: "Russland führt seit der Vollinvasion am 24.2.2022 Krieg gegen die Ukraine. Das Institute for the Study of War bewertete die russischen Geländegewinne im November als operativ nicht bedeutsam, bei gleichzeitig laut dieser Quelle höchster monatlicher Verlustrate des Krieges auf russischer Seite." }
+          { tag: "fakt", text: "Russland führt seit Februar 2022 eine Vollinvasion; laut ukrainischem Generalstab war der 7.12.2026 der 1.749. Tag. Frühere Feuerpausen in diesem Jahr (eine Osterwaffenruhe im April und eine dreitägige im Mai) hielten laut Berichten nicht an." }
         ]},
         { h: "Wirtschaftliche Auswirkungen", items: [
-          { tag: "fakt", text: "Der G20-Gipfel in Miami am 14./15.12. findet im Trump National Doral statt – die erste US-Ausrichtung seit 2008; die Agenda konzentriert sich laut Berichten auf Wachstum, Energie, Handel und Technologie-Deregulierung. Südafrika wurde von den Ministertreffen ausgeschlossen und nicht zum Gipfel eingeladen. Das Thema eines möglichen Ukraine-Friedensabschlusses steht nicht explizit auf der offiziellen Agenda. Eine direkte Markt- oder Preisreaktion auf den jüngsten Angriff lässt sich aus den vorliegenden Quellen nicht belegen." }
+          { tag: "unbestaetigt", text: "Wie stark Öl- und Gaspreise auf mögliche Waffenstillstände reagieren würden, ist laut aktiencheck.de nicht belegt. Zu Sanktionen berichtete Politico von einem Rahmen mit schrittweiser Lockerung und automatischer Wiedereinführung bei Verstößen; die EU-Kommission bestreitet laut Bericht, dass davon die Rede war. Putins Fragestunde war für den 10.12. angesetzt; zu den Aussagen fand sich keine Meldung.",
+            ask: [{ label: "Rüstungsaktien und Waffenstillstand", ref: "e:defence-stocks" }] }
         ]}
       ],
-      reaction: "Mehr zur Eskalation zwischen der saudisch geführten Koalition und den Huthi-Rebellen sowie zum Ölpreis in Meldung 9.",
-      terms: [],
-      followups: ["chain:oil-to-markets"],
-      sources: [
-        { title: "Tagesspiegel: Liveblog – Mehrere Explosionswellen, Tote und Verletzte bei neuen russischen Angriffen auf Kyjiw", url: "https://www.tagesspiegel.de/internationales/liveblog/mehrere-explosionswellen-tote-und-verletzte-bei-neuen-russischen-angriffen-auf-kyjiw-16206302.html" },
-        { title: "Ukrinform: War update – 119 clashes over past day, Pokrovsk, Kostiantynivka sectors hottest", url: "https://www.ukrinform.net/rubric-ato/4191597-war-update-119-clashes-over-past-day-pokrovsk-kostiantynivka-sectors-hottest.html" },
-        { title: "Pravda: Joint position – fully aligned and prepared for peace talks", url: "https://pravda.com.ua/eng/news/2026/12/05/8066144" },
-        { title: "Kyiv Post: Zelensky urges Trump to change course on Putin", url: "https://www.kyivpost.com/post/92187" },
-        { title: "Global Affairs: G20 leaders are headed to Miami – what to expect from the 2026 summit", url: "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit" }
-      ]
-    },
-    /* 9 GEOPOLITIK: HORMUZ/HUTHI-SAUDI-ESKALATION */
-    {
-      id: "geopolitik-hormuz-huthi-saudi-eskalation-oelpreis-12-06", cats: ["geo", "world"], when: "IRGC-Tankermeldung 5.12.2026 · CENTCOM-Mienendrohne 3.12.2026 · Huthi-Koalition-Angriffe 5./6.12.2026",
-      headline: "Saudisch geführte Koalition und Huthi-Rebellen tauschen übers Wochenende weitere Angriffe aus, Iran meldet neue Tanker-Zwischenfälle in der Straße von Hormus",
-      sec30: "Nach dem Treffer im Zentrum Riads am 3.12. eskalierte die Lage am Golf übers Wochenende weiter: Die saudisch geführte Koalition flog laut Huthi-Angaben binnen 24 Stunden 91 Luft- und Raketenangriffe auf mehrere jemenitische Provinzen, bei denen nach Huthi-Angaben mindestens acht Menschen starben. Die Koalition bezeichnete ihr Vorgehen als militärische Antwort auf die Huthi-Angriffe. Parallel meldete Irans Revolutionsgarde am 5.12. fünf weitere brennende Öltanker in der Straße von Hormus; das US-Zentralkommando bestätigte dagegen nur die Zerstörung einer weiteren iranischen Seemine vom 3.12. und wies eine frühere iranische Darstellung als unwahr zurück. Brent-Rohöl gab dennoch nach, auf rund 91,6 bis 92,1 Dollar.",
-      blocks: [
-        { h: "30 Sekunden", items: [
-          { tag: "unbestaetigt", text: "Irans Revolutionsgarde meldete am 5.12., dass fünf Öltanker im östlichen Teil der Straße von Hormus in Brand geraten seien, nachdem sie angeblich bei Schiff-zu-Schiff-Transfers „nicht autorisierte“ Routen genutzt und ihre Ortungssysteme abgeschaltet hätten; eine unabhängige Bestätigung durch eine Seeschifffahrtsbehörde liegt nicht vor." },
-          { tag: "fakt", text: "Huthi-Sprecher Yahya Saree meldete am 6.12., die saudisch geführte Koalition habe binnen 24 Stunden 91 Luft- und Raketenangriffe auf Sanaa und zehn weitere Provinzen geflogen; laut Huthi-Fernsehsender al-Masirah starben dabei mindestens acht Menschen (darunter vier Kinder, zwei Frauen) in Saada, zehn weitere wurden verletzt." }
-        ]},
-        { h: "Warum ist das wichtig?", items: [
-          { tag: "fakt", text: "Die Straße von Hormus ist die wichtigste Öltransportroute der Welt; rund ein Fünftel der weltweiten Ölexporte läuft laut mehreren Quellen durch sie.",
-            ask: [{ label: "Warum kann ein Konflikt den Ölpreis erhöhen?", ref: "e:why-oil-up-geo" }] },
-          { tag: "position", text: "Die saudisch geführte Koalition bezeichnete ihr Vorgehen als „entscheidende militärische Antwort“ (sinngemäß) und erklärte, zwei Abschussrampen für Ballistik-Raketen in Sanaa und Dhamar sowie ein Treibstofflager in Sanaa getroffen zu haben; die Huthis drohten im Gegenzug mit Angriffen auf einen Hochhausturm in Riad und die Zentrale des Ölkonzerns Aramco (sinngemäß)." }
-        ]},
-        { h: "Wer ist beteiligt?", items: [
-          { tag: "fakt", text: "Beteiligt sind Irans Revolutionsgarde, die Huthi-Rebellen, die von Saudi-Arabien geführte Militärkoalition sowie das US-Zentralkommando (CENTCOM). CENTCOM meldete am 3.12. die Zerstörung einer zweiten iranischen minenlegenden Seedrohne binnen einer Woche (nach einer ersten am 29.11.) und erklärte, die Hauptschifffahrtsrouten seien minenfrei; die USA hätten mehr als 4.000 Handelsschiffe eskortiert und 163 Schiffe zur Umkehr bewegt. Eine frühere iranische Darstellung eines Tankervorfalls vom 1.12. wies CENTCOM als unwahr zurück." }
-        ]},
-        { h: "Historischer Hintergrund", items: [
-          { tag: "fakt", text: "Die Huthi-Rebellen sind seit 2015 in einen von Saudi-Arabien unterstützten Bürgerkrieg im Jemen verwickelt. Seit dem 28.2.2026 befinden sich die USA und Israel in einem offenen militärischen Konflikt mit Iran.",
-            ask: [{ label: "Was ist die Straße von Hormus?", ref: "e:hormuz" }] }
-        ]},
-        { h: "Wirtschaftliche Auswirkungen", items: [
-          { tag: "fakt", text: "Brent-Rohöl schloss am Freitag bei rund 91,6 bis 92,1 Dollar (-1,41 % ggü. Donnerstag), ein Wochenverlust von rund 5 % trotz der anhaltenden Zwischenfälle; Sorgen um die globale Öl-Nachfrage überwogen laut Berichten weiterhin die Risikoprämie aus der Golf-Region.",
-            ask: [{ label: "Wie entwickelte sich der Ölpreis?", ref: "n:brent" }] }
-        ]}
-      ],
-      reaction: "Mehr zu Gold/Bitcoin/EUR-USD in Meldung 3, zum Ukraine-Krieg und den Witkoff/Kushner-Gesprächen in Meldung 8.",
+      reaction: "Rüstung in Meldung 11, Energie in Meldung 15.",
       terms: ["brent"],
-      followups: ["e:why-oil-up-geo", "e:hormuz", "chain:oil-to-markets"],
+      followups: ["e:nato-target", "chain:oil-to-markets"],
       sources: [
-        { title: "Al Jazeera: Five oil tankers catch fire in Strait of Hormuz, IRGC navy says", url: "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says" },
-        { title: "CENTCOM: CENTCOM forces destroy 2nd IRGC mine-laying sea drone", url: "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669009/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone/" },
-        { title: "Al Jazeera: Red Sea port targeted by Houthis as fighting continues with Saudi coalition", url: "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition" },
-        { title: "CGTN: Saudi-led coalition, Houthis exchange strikes amid rising tensions", url: "https://news.cgtn.com/news/2026-12-06/Saudi-led-coalition-Houthis-exchange-strikes-amid-rising-tensions-1SEatNY4Dvy/p.html" },
-        { title: "tradingeconomics.com: Brent Crude Oil", url: "https://tradingeconomics.com/commodity/brent-crude-oil" }
+        { title: "aktiencheck.de: Ukraine-Gespräche – Kreml sieht vor Neujahr keine neue Runde", url: "https://aktiencheck.de/artikel/ukraine-gespraeche-kreml-sieht-vor-neujahr-keine-neue-runde-putin-stellt-sich-am" },
+        { title: "aktiencheck.de: Energie-Waffenstillstand – was die EU vor dem Gipfel Russland anbieten will", url: "https://aktiencheck.de/artikel/energie-waffenstillstand-eu-gipfel-russland-ukraine-rheinmetall-aktie" },
+        { title: "Telepolis: Europas Friedensplan – zwischen Sanktionen und Sicherheitsgarantien", url: "https://www.telepolis.de/article/Europas-Friedensplan-Zwischen-Sanktionen-und-Sicherheitsgarantien-11555600.html" },
+        { title: "ZDFheute: Selenskyj – Russland so schwach wie seit Jahren nicht", url: "https://www.zdfheute.de/politik/ausland/selenskyj-schwaeche-russland-ukraine-krieg-100.html" }
       ]
     },
-    /* 10 DEFENCE: RHEINMETALL/HENSOLDT/RENK/TKMS */
+    /* 10 GEOPOLITIK: HUTHI/HORMUS/ÖL */
     {
-      id: "defence-rheinmetall-hensoldt-renk-tkms-bundeswehrauftrag-12-06", cats: ["defence"], when: "Schlussstände Fr 4.12.2026 · TKMS-Jahresbericht erwartet Mo 7.12.2026",
-      headline: "Rheinmetall stärkster DAX-Wert nach neuem Bundeswehr-Auftrag, Hensoldt, RENK und TKMS legen ebenfalls zu",
-      sec30: "Rheinmetall war am Freitag mit einem Plus von 4,55 % auf 800,20 Euro stärkster DAX-Wert, gestützt von einem neuen Bundeswehr-Auftrag für 30-mm-Übungsmunition; die Wochenbilanz blieb mit +1,2 % aber verhalten. Hensoldt stieg um 2,2 % auf 91,94 Euro (Wochenplus +10,5 %), RENK um 2,49 % auf 37,43 Euro (Wochenplus +6,9 %, aber weiterhin rund -30 % seit Jahresbeginn). TKMS legte auf 85,30 Euro zu (Wochenplus +9,08 %, stärkster MDAX-Wert der Woche) vor dem für Montag, 7.12., erwarteten Jahresbericht.",
+      id: "geopolitik-huthi-saudi-hormus-oelpreis-12-10", cats: ["geo", "world"], when: "Brent Do 10.12.2026 · Hintergrund Juli–November 2026 (zu den letzten Tagen keine neuen Meldungen gefunden)",
+      headline: "Huthi, Saudi-Arabien und die Straße von Hormus: Brent liegt bei rund 90 Dollar, deutlich unter dem Oktoberwert",
+      sec30: "Der Konflikt um die Seewege im Nahen Osten bleibt Hintergrund für den Ölpreis: Die Huthi haben laut Berichten seit Juli eine Seeblockade gegen Saudi-Arabien verhängt, Iran beschränkt die Schifffahrt in der Straße von Hormus. Brent lag am Donnerstag bei rund 90 Dollar je Barrel, nach 114,87 Dollar am 28.10. Für den 8. bis 10.12. fanden sich keine bestätigten neuen Vorfälle.",
       blocks: [
-        { h: "Wie entwickelten sich Rheinmetall, Hensoldt, RENK und TKMS am Freitag und in der Woche?", items: [
-          { tag: "fakt", text: "Rheinmetall: 800,20 Euro (+4,55 %, Wochenplus +1,2 %). Hensoldt: 91,94 Euro (+2,2 %, Wochenplus +10,5 %, laut Berichten rund +25 bis 28 % seit Jahresbeginn). RENK: 37,43 Euro (+2,49 %, Wochenplus +6,9 %, aber weiterhin rund -30 % seit Jahresbeginn). TKMS: 85,30 Euro (Wochenplus +9,08 %, stärkster MDAX-Wert der Woche, rund +28 bis 29 % seit Jahresbeginn).",
-            ask: [{ label: "Warum reagieren Rüstungsaktien auf solche Nachrichten?", ref: "e:defence-stocks" }] }
+        { h: "30 Sekunden", items: [
+          { tag: "fakt", text: "Brent kostete am Donnerstag rund 89,91 bis 90,30 Dollar je Barrel; am Montag lag er noch über 93 Dollar, am 28.10. bei 114,87 Dollar. Größer als erwartete US-Lagerbestände belasteten laut aktiencheck.de zeitweise den Ölpreis.",
+            ask: [{ label: "Was ist Brent?", ref: "n:brent" }] },
+          { tag: "unbestaetigt", text: "Zu konkreten Angriffen oder Tankervorfällen am 8.–10.12. fanden sich keine belegten Meldungen; die jüngsten datierten Berichte stammen aus Juli bis November." }
         ]},
-        { h: "Was steckt hinter dem Kurssprung bei Rheinmetall?", items: [
-          { tag: "fakt", text: "Als Treiber nennen Berichte einen neuen Bundeswehr-Auftrag für 30-mm-Übungsmunition im zweistelligen Millionen-Euro-Bereich; eine genauere Summe wurde in den vorliegenden Quellen nicht genannt." }
+        { h: "Warum ist das wichtig?", items: [
+          { tag: "einordnung", text: "Saudi-Arabien leitet Öl laut Berichten wegen der Lage in der Straße von Hormus über eine Ost-West-Pipeline zum Rotmeer-Hafen Janbu um; eine Blockade im Roten Meer würde diese Ausweichroute treffen. Ölpreise wirken über Energiepreise auf die Inflation.",
+            ask: [{ label: "Straße von Hormus", ref: "e:hormuz" }, { label: "Öl und Inflation", ref: "e:oil-inflation" }] }
         ]},
-        { h: "Was erwartet TKMS beim Jahresbericht am Montag?", items: [
-          { tag: "fakt", text: "Der Jahresbericht (Geschäftsjahr 2025/26) ist für Montag, 7.12., 9:30 Uhr angesetzt. Das Unternehmen hatte seine Guidance bereits auf ein Umsatzwachstum von 10 bis 12 % und eine EBIT-Marge von bis zu 6,5 % angehoben; der Analystenkonsens erwartet einen Umsatz von 2,32 Mrd. Euro (+6,8 %) und ein EBIT von 149,8 Mio. Euro (+14,5 %), optimistischere Schätzungen gehen von bis zu 2,52 Mrd. Euro Umsatz aus. Der Auftragsbestand liegt laut Berichten bei einem Rekordwert von rund 30 Mrd. Euro." }
+        { h: "Wer ist beteiligt?", items: [
+          { tag: "fakt", text: "Beteiligt sind die vom Iran unterstützte Huthi-Miliz im Jemen, die von Saudi-Arabien geführte Militärkoalition, Iran, Oman (Gespräche über Schifffahrtsregeln in Hormus) und die USA (Geleitschutz). Laut ZDFheute war die Zahl der Schiffe in Hormus zuletzt gestiegen." }
         ]},
-        { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass Rheinmetall von einem relativ kleinen Einzelauftrag deutlich profitierte, während RENK trotz einer starken Wochenentwicklung seit Jahresbeginn weiterhin rund ein Drittel seines Werts verloren hat, zeigt laut Beobachtern, wie unterschiedlich Anleger einzelne Rüstungstitel aktuell bewerten. Dies ist keine Anlageberatung." }
+        { h: "Historischer Hintergrund", items: [
+          { tag: "fakt", text: "Der Konflikt zwischen Saudi-Arabien und den Huthi besteht seit über zehn Jahren; Analysten sehen laut ZDFheute eine mögliche neue Front im größeren Iran-Konflikt. Im August berichteten Medien über Fortschritte bei Gesprächen zwischen Iran und Oman über eine Wiedereröffnung der Meerenge, zugleich wurden Schiffe beschossen; ein Tanker unter saudischer Flagge wurde laut einem Bericht am 28.11. in Hormus von einem Projektil getroffen." },
+          { tag: "unbestaetigt", text: "Die Zuordnung der Vorfälle zu einzelnen Akteuren und das Datum des Tankerzwischenfalls am 28.11. sind in den vorliegenden Quellen nicht eindeutig bestätigt." }
+        ]},
+        { h: "Wirtschaftliche Auswirkungen", items: [
+          { tag: "fakt", text: "Laut dpa-AFX war Brent im Oktober seit Jahresbeginn um mehr als 70 % teurer; die US-Energiepreise trugen im November mit +13,9 % zum Vorjahr zur Inflation bei.",
+            ask: [{ label: "Wie wirkt Öl auf Märkte?", ref: "chain:oil-to-markets" }] }
         ]}
       ],
-      reaction: "Mehr zur SAFE-Finanzierung und zu Pistorius' Beschaffungsprogrammen in Meldung 11.",
-      terms: ["closing"],
-      followups: ["e:defence-stocks", "e:defence-order"],
+      reaction: "Inflation in Meldung 5, Energie in Meldung 15.",
+      terms: ["brent", "wti"],
+      followups: ["e:hormuz", "e:why-oil-up-geo", "chain:oil-to-markets"],
       sources: [
-        { title: "finanznachrichten.de: Rheinmetall-Aktie +4% – Ist der Boden jetzt gefunden?", url: "https://www.finanznachrichten.de/nachrichten-2026-12/70308817-rheinmetall-aktie-4-ist-der-boden-jetzt-gefunden-486.htm" },
-        { title: "aktiencheck.de: Rheinmetall-Aktienanalyse der Woche KW49 – Hensoldt, RENK, Boxer/Arminius", url: "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele" },
-        { title: "aktiencheck.de: TKMS-Aktie – MDAX-Gewinner der Woche KW49 2026", url: "https://aktiencheck.de/artikel/tkms-aktie-mdax-gewinner-der-woche-kw49-2026" },
-        { title: "finanzen.net: Tagesvorschau – Termine am 7. Dezember 2026", url: "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-7-dezember-2026-16103194" }
+        { title: "aktiencheck.de: Wallstreet-Briefing – US-Dollar, Öl, Gold (10.12.2026)", url: "https://aktiencheck.de/artikel/wallstreet-briefing-us-dollar-oel-gold-10-dezember-2026" },
+        { title: "ZDFheute: Nach Huthi-Angriffen in Saudi-Arabien – Sorge vor Eskalation", url: "https://www.zdfheute.de/politik/ausland/saudi-arabien-huthi-miliz-jemen-konflikt-iran-krieg-100.html" },
+        { title: "Euronews: Houthis melden Angriff auf saudischen Tanker – neue Eskalation im Roten Meer", url: "https://de.euronews.com/2026/08/24/houthis-melden-angriff-auf-saudischen-tanker-neue-eskalation-im-roten-meer" },
+        { title: "Al Jazeera: Iran, Oman, US ‘close’ to Hormuz deal – what do they all want?", url: "https://www.aljazeera.com/news/2026/8/5/iran-oman-us-close-to-hormuz-deal-what-do-they-all-want" }
       ]
     },
-    /* 11 DEFENCE: SAFE/PISTORIUS/BOXER-ARMINIUS */
+    /* 11 DEFENCE */
     {
-      id: "defence-safe-pistorius-boxer-arminius-12-06", cats: ["defence"], when: "SAFE-Zusatzanträge Stand Anfang Dez. 2026 · Pistorius-Ankündigung 4.12.2026 · Boxer/Arminius-Termin umstritten",
-      headline: "Neun EU-Länder beantragen weitere SAFE-Mittel, Pistorius kündigt IRIS-T-Lieferungen und Weltraumschutz-Paket an",
-      sec30: "Neun EU-Staaten, darunter Zypern, Tschechien, Griechenland und Ungarn, haben zusätzliche 12,1 Mrd. Euro aus dem EU-Verteidigungskreditprogramm SAFE beantragt – mehr, als von den rund 9 Mrd. Euro noch unbeanspruchten Mitteln überhaupt zur Verfügung steht. Verteidigungsminister Boris Pistorius kündigte am 4.12. zusätzliche IRIS-T-SLM-Lenkflugkörper für die Ukraine sowie ein 6,7-Mrd.-Euro-Beschaffungspaket für Weltraum- und Satellitenschutz an. Beim milliardenschweren Boxer-Großauftrag „Arminius“ widersprechen sich Berichte zum Zeitplan.",
+      id: "defence-haushaltsausschuss-vorlagen-rheinmetall-renk-12-10", cats: ["defence"], when: "Vorlagenstand 7.12.2026 · Ausschusssitzungen 10./16./17.12.2026 · Kurse 9./10.12.2026",
+      headline: "Bundeswehr: 14 Beschaffungsvorlagen vor den Ausschüssen, Rheinmetall und RENK mit Kursgewinnen",
+      sec30: "Dem Haushalts- und dem Verteidigungsausschuss des Bundestags liegen laut ESUT 14 Beschaffungsvorlagen über 25 Mio. Euro vor, darunter Munition, Lenkflugkörper und Präzisionsbomben-Umrüstsätze. Nächster regulärer Termin ist der 16.12., Reservetermine sind der 10. und 17.12. Rheinmetall schloss am Donnerstag 3,09 % höher bei 814,00 Euro, RENK stieg am Mittwoch um 4,8 %.",
       blocks: [
-        { h: "Wie steht es um die SAFE-Finanzierung?", items: [
-          { tag: "fakt", text: "Neun EU-Länder beantragten zusätzliche 12,1 Mrd. Euro aus dem SAFE-Programm; das würde die Ausschöpfung auf rund 141 von 150 Mrd. Euro (94 %) treiben, während vor diesen neuen Anträgen rund 9 Mrd. Euro unbeansprucht waren.",
-            ask: [{ label: "Was bedeutet das NATO-5-%-Ziel?", ref: "e:nato-target" }] }
+        { h: "Was steht zur Entscheidung an?", items: [
+          { tag: "fakt", text: "Laut ESUT (Stand 7.12.) stehen 14 Vorlagen über 25 Mio. Euro an: 6 im Haushaltsausschuss, 13 im Verteidigungsausschuss, 5 in beiden. Genannt werden u. a. Umrüstkits für die Präzisionsbombe GBU-31, GBU-53A/B für die F-35A, Gefechtsraketen EXTRA-S, Lenkflugkörper PATRIOT GEM-T NB, TAURUS NEO, Suchzündermunition SMart 155, Panzerabwehrverlegeminen 3, Sonarbojen sowie Ersatz von Trägerfahrzeugen für PATRIOT. Weitere Vorlagen können nachträglich auf die Tagesordnung kommen; 2026 würden dann mehr als 80 Vorlagen gebilligt.",
+            ask: [{ label: "Wie läuft ein Rüstungsauftrag ab?", ref: "e:defence-order" }] },
+          { tag: "fakt", text: "Der Großteil wird aus dem Kernhaushalt (Einzelplan 14) finanziert; die Tiger-Einbindung in das Architekturmanagement nutzt das Sondervermögen Bundeswehr, das 2027 ausläuft. Anteile der Raketen für EUROPULS und PATRIOT sollen aus Einzelplan 60 kommen, um Abgaben an die Ukraine auszugleichen." },
+          { tag: "unbestaetigt", text: "Auftragnehmer nennt der Artikel nur für den Betrieb des HERON TP (Airbus DS Airborne Solutions); zu Rheinmetall, Hensoldt oder RENK enthalten die Vorlagen-Angaben keine Namen." }
         ]},
-        { h: "Was kündigte Pistorius am 4.12. an?", items: [
-          { tag: "fakt", text: "Pistorius kündigte zusätzliche IRIS-T-SLM-Lenkflugkörper für die Ukraine sowie ein 6,7 Mrd. Euro umfassendes Beschaffungspaket für Weltraum- und Satellitenschutz an; der Bundestag soll sich damit im Dezember befassen." }
-        ]},
-        { h: "Wie ist der Stand beim Boxer-Großauftrag Arminius?", items: [
-          { tag: "unbestaetigt", text: "Berichte widersprechen sich zum Zeitplan: Ältere Meldungen von Anfang November nennen eine Verzögerung auf Februar 2027 wegen eines Preisstreits zwischen Rheinmetall und dem Bundesverteidigungsministerium; neuere Berichte vom 3.12. nennen dagegen eine für den 9.12. geplante Bundestagsabstimmung über das Arminius-Paket (rund 12,4 Mrd. Euro für Fahrzeuge plus 2 Mrd. Euro Service, mit Optionen bis zu 26 Mrd. Euro). Eine Information, die diesen Widerspruch auflöst, lag zum Redaktionsschluss nicht vor." }
+        { h: "Wie reagierten die Aktien?", items: [
+          { tag: "fakt", text: "Rheinmetall schloss am Donnerstag laut aktiencheck.de bei 814,00 Euro (+3,09 %), während der DAX 1,43 % verlor; am Montag hatte die Aktie bei 778,00 Euro (-2,58 %) geschlossen. RENK stieg am Mittwoch um 4,8 %, weil das Unternehmen laut Bericht Wachstum über 2030 hinaus erwartet.",
+            ask: [{ label: "Warum bewegen Aufträge Rüstungsaktien?", ref: "e:defence-stocks" }] },
+          { tag: "position", text: "Laut aktiencheck.de lässt sich ein belastbarer Zusammenhang zwischen Diplomatie und Rüstungskursen nicht herstellen; Waffenstillstandserwartungen könnten belasten, hohe Auftragsbestände und die europäische Aufrüstung dagegenwirken." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass mehrere EU-Länder mehr SAFE-Mittel beantragen, als überhaupt noch zur Verfügung stehen, während beim deutschen Boxer-Großauftrag weiterhin Unklarheit über den Zeitplan besteht, deutet laut Beobachtern auf eine angespannte Finanzierungslage trotz insgesamt hoher Verteidigungsausgaben hin." }
+          { tag: "einordnung", text: "Dass Beschaffungsvorlagen und Munitionsbestellungen weiter laufen, zeigt laut Beobachtern, dass der Beschaffungsprozess unabhängig von der Diplomatie vorangeht. Dies ist keine Anlageberatung.",
+            ask: [{ label: "NATO-Ausgabenziel", ref: "e:nato-target" }, { label: "Ukraine-Diplomatie", ref: "s:9" }] }
         ]}
       ],
-      reaction: "Mehr zu Rheinmetall, Hensoldt, RENK und TKMS in Meldung 10.",
+      reaction: "Ukraine-Diplomatie in Meldung 9, DAX in Meldung 1.",
       terms: [],
-      followups: ["e:nato-target", "e:defence-order"],
+      followups: ["e:defence-order", "e:defence-stocks", "e:nato-target"],
       sources: [
-        { title: "Euronews: Nine countries want another slice of the EU's €150bn defence loan programme", url: "https://www.euronews.com/2026/12/02/nine-countries-want-another-slice-of-the-eus-150bn-defence-loan-programme" },
-        { title: "euperspectives.eu: 'Total success' – Most SAFE defence loans taken, but €9bn left without home", url: "https://euperspectives.eu/2026/12/safe-defence-loans-nine-countries-e9bn-unclaimed-funds/" },
-        { title: "bundeswehr.de: IRIS-T-SLM-Lenkflugkörper für die Ukraine", url: "https://www.bundeswehr.de/de/meldungen/iris-t-slm-lenkflugkoerper-ukraine-6179972" },
-        { title: "aktiencheck.de: Rheinmetall-Aktie – Boxer-Bundestag am 9. Dezember", url: "https://aktiencheck.de/artikel/rheinmetall-aktie-boxer-bundestag-9-dezember-prognose-2026-12-03" },
-        { title: "wetterauer-zeitung.de: Rüstungsprojekte stocken – 14 Milliarden für Bundeswehr ungenutzt", url: "https://www.wetterauer-zeitung.de/politik/ruestungsprojekte-stocken-14-milliarden-fuer-bundeswehr-ungenutzt-zr-94608693.html" }
+        { title: "ESUT: Endspurt für Beschaffungen 2026", url: "https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/" },
+        { title: "aktiencheck.de: Energie-Waffenstillstand – EU-Gipfel, Rheinmetall-Aktie", url: "https://aktiencheck.de/artikel/energie-waffenstillstand-eu-gipfel-russland-ukraine-rheinmetall-aktie" },
+        { title: "aktiencheck.de: Ukraine-Gespräche – Kreml sieht vor Neujahr keine neue Runde", url: "https://aktiencheck.de/artikel/ukraine-gespraeche-kreml-sieht-vor-neujahr-keine-neue-runde-putin-stellt-sich-am" }
       ]
     },
-    /* 12 DEALS: CAPITAL POWER/F5-ZENITY/MATHOLDING-NETAFIM/HERSHEY-BUILT */
+    /* 12 DEALS */
     {
-      id: "deals-capital-power-f5-zenity-matholding-hershey-12-06", cats: ["deals"], when: "Capital Power/Apollo-CPPIB 3.12.2026 · F5/Zenity 3./4.12.2026 · MatHolding/Netafim 4.12.2026 · Hershey/BUILT Brands 3.12.2026",
-      headline: "Apollo und CPP Investments übernehmen Capital Power für rund 21 Milliarden kanadische Dollar Unternehmenswert, weitere Übernahmen bei F5, MatHolding und Hershey",
-      sec30: "Apollo Funds und der kanadische Pensionsfonds CPP Investments übernehmen den Stromerzeuger Capital Power in einer All-Cash-Transaktion mit einem Unternehmenswert von rund 21 Mrd. kanadischen Dollar (rund 14 Mrd. kanadische Dollar Eigenkapitalwert) – als Treiber nennen Berichte den steigenden Strombedarf durch KI-Rechenzentren. Zudem kündigte F5 die Übernahme des israelischen KI-Sicherheitsstartups Zenity für rund 700 Mio. Dollar an, das spanische Unternehmen MatHolding kauft 70 % von Netafim von Orbia für 1,2 Mrd. Dollar, und Hershey übernimmt den Proteinriegel-Hersteller BUILT Brands für 2,8 Mrd. Dollar plus bis zu 400 Mio. Dollar mögliche Zusatzzahlungen.",
+      id: "deals-samsung-modexus-abb-rotork-12-10", cats: ["deals"], when: "Samsung/Modexus 8./9.12.2026 · ABB/Rotork Stand 8.12.2026",
+      headline: "Samsung übernimmt Modexus für rund 14,5 Milliarden Dollar, ABB/Rotork: Genehmigungsbedingungen erfüllt",
+      sec30: "Samsung Electronics will den US-Spezialisten für Rechenzentrums-Kühlung Modexus Solutions (früher Modine Manufacturing) kaufen: 267,35 Dollar je Aktie in bar, Eigenkapitalwert rund 14,5 Mrd. Dollar – laut Berichten Samsungs größte Übernahme. Das Closing wird für Mitte 2027 erwartet. Außerdem meldete Rotork am 8.12., dass die Bedingungen für die behördlichen Genehmigungen der Übernahme durch ABB erfüllt sind.",
       blocks: [
-        { h: "Was wurde bei Capital Power/Apollo-CPPIB angekündigt?", items: [
-          { tag: "fakt", text: "Apollo Funds und CPP Investments gaben am 3.12. eine All-Cash-Übernahme des kanadischen Stromerzeugers Capital Power (Edmonton) bekannt: Eigenkapitalwert rund 14 Mrd. kanadische Dollar, Unternehmenswert (Enterprise Value) rund 21 Mrd. kanadische Dollar. Die Prämie liegt bei 23 % auf den Schlusskurs vom 2.12. bzw. 33 % auf den 30-Tage-Durchschnittskurs. CPP Investments investiert rund 5 Mrd. US-Dollar und hält damit rund 35 % an der Transaktion, weitere Co-Investoren sind OMERS und Temasek. Capital Power betreibt 34 Anlagen mit rund 12 Gigawatt Erzeugungskapazität; als Treiber nennen Berichte den steigenden Strombedarf durch KI-Rechenzentren.",
-            ask: [{ label: "Was ist der Enterprise Value?", ref: "t:enterprise-value" }] },
-          { tag: "unbestaetigt", text: "Angaben zu beteiligten Banken und einem genauen Closing-Zeitplan wurden in den vorliegenden Quellen nicht genannt." }
+        { h: "Was wurde bei Samsung/Modexus angekündigt?", items: [
+          { tag: "fakt", text: "Samsung Electronics zahlt laut Econotimes 267,35 Dollar je Aktie in bar für Modexus Solutions (NYSE: MOD, vormals Modine Manufacturing, im November umbenannt), Eigenkapitalwert rund 14,5 Mrd. Dollar; Tradersunion nannte vorab einen Unternehmenswert von rund 15 Mrd. Dollar. Der Rechenzentrumsbereich setzte im Quartal bis 30.9. 439,7 Mio. Dollar um (+95 %), die Bruttomarge sank dort auf 19,7 %. Samsung will Modexus mit der 2025 gekauften FläktGroup bündeln; Kunden sind vor allem nordamerikanische Hyperscaler.",
+            ask: [{ label: "Was ist Enterprise Value?", ref: "t:enterprise-value" }, { label: "Wie läuft eine Übernahme ab?", ref: "e:ma-steps" }] },
+          { tag: "fakt", text: "Das Closing wird laut Securities.io für Mitte 2027 erwartet; Aktionärs- und Behördenzustimmungen stehen aus." },
+          { tag: "unbestaetigt", text: "Eine Schlagzeile von Tech Times nennt ein Bewertungsvielfach von rund 31 × EBITDA; die Berechnung konnte nicht geprüft werden. Zur Finanzierung, zu beratenden Banken und zu einer Kündigungsgebühr sind in den vorliegenden Quellen keine Angaben genannt (nicht in den Quellen genannt)." }
         ]},
-        { h: "Was wurde bei den weiteren Deals bekannt?", items: [
-          { tag: "fakt", text: "F5 kündigte die Übernahme des israelischen KI-Sicherheitsstartups Zenity für rund 700 Mio. Dollar an (3./4.12.). Das spanische Unternehmen MatHolding kauft 70 % des Bewässerungstechnik-Anbieters Netafim von Orbia für 1,2 Mrd. Dollar (4.12.), wobei sich Tikehau Capital an der Transaktion beteiligt. Hershey kündigte am 3.12. die Übernahme des Proteinriegel-Herstellers BUILT Brands für 2,8 Mrd. Dollar in bar an, mit bis zu 400 Mio. Dollar möglicher Zusatzzahlung; das Closing wird für das erste Quartal 2027 erwartet.",
-            ask: [{ label: "Was ist EBITDA?", ref: "t:ebitda" }] }
+        { h: "Was gibt es bei ABB/Rotork?", items: [
+          { tag: "fakt", text: "ABB bietet im Juli angekündigt 503 Pence je Rotork-Aktie in bar (zuzüglich Dividende bis 3 Pence, insgesamt 506 Pence); der Unternehmenswert beträgt laut ABB rund 5,5 Mrd. Dollar, der Rotork-Vorstand empfiehlt die Offerte einstimmig. Laut Rotork-Mitteilung vom 8.12. sind die Bedingungen für die behördlichen Genehmigungen und die Kartellfreigabe erfüllt; die Umsetzung erfolgt über gerichtlich bestätigte Schemes of Arrangement.",
+            ask: [{ label: "Was ist ein Closing?", ref: "t:closing" }] },
+          { tag: "unbestaetigt", text: "Ein genaues Datum für den Vollzug des ABB-Kaufs ist in den vorliegenden Quellen nicht genannt." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass gleich mehrere Übernahmen in unterschiedlichen Branchen – Energie, KI-Sicherheit, Agrartechnik und Konsumgüter – binnen weniger Tage angekündigt wurden, zeigt laut Beobachtern, dass Finanzinvestoren und strategische Käufer trotz hoher Zinsen weiterhin aktiv nach Zukäufen suchen. Dies ist keine Anlageberatung.",
-            ask: [{ label: "Mehr zu Private Equity und Private Credit", ref: "s:13" }] }
+          { tag: "einordnung", text: "Dass große Käufer Spezialisten für Rechenzentrums-Kühlung und Automatisierungstechnik übernehmen, zeigt laut Beobachtern, dass die Nachfrage nach KI-Infrastruktur auch Zulieferer in den Fokus rückt. Dies ist keine Anlageberatung.",
+            ask: [{ label: "Mehr zu KI-Investitionen", ref: "e:ai-capex" }, { label: "Private Equity", ref: "s:13" }] }
         ]}
       ],
-      reaction: "Mehr zu Private Equity und Private Credit in Meldung 13.",
-      terms: ["enterprise-value", "ebitda", "closing"],
+      reaction: "KI-Investitionen und Hyperscaler in Meldung 14, Private Equity in Meldung 13.",
+      terms: ["enterprise-value", "ebitda", "closing", "hyperscaler"],
       followups: ["e:ma-steps", "e:ev-ebitda", "e:deal-risks"],
-      deal: { value: "≈21 Mrd. C$ Enterprise Value / ≈14 Mrd. C$ Eigenkapital (Capital Power) · 700 Mio. $ (F5/Zenity) · 1,2 Mrd. $ (MatHolding/Netafim) · 2,8 Mrd. $ plus bis 400 Mio. $ (Hershey/BUILT Brands)", buyer: "Apollo Funds/CPP Investments · F5 · MatHolding · Hershey", target: "Capital Power · Zenity · Netafim (70 %, von Orbia) · BUILT Brands", sector: "Energieerzeugung · KI-Sicherheit · Agrartechnik/Bewässerung · Konsumgüter/Lebensmittel", type: "Übernahme (All-Cash, angekündigt)" },
+      deal: { value: "ca. 14,5 Mrd. $ Eigenkapitalwert (267,35 $ je Aktie, bar); Berichte nennen bis ca. 15 Mrd. $ Unternehmenswert", buyer: "Samsung Electronics", target: "Modexus Solutions (vormals Modine Manufacturing, NYSE: MOD)", sector: "Rechenzentrums-Kühlung / HVAC", type: "Übernahme (Barangebot, angekündigt; Closing laut Quellen Mitte 2027)" },
       sources: [
-        { title: "GlobeNewswire: Capital Power Announces Agreement to be Acquired by Apollo Funds and CPP Investments", url: "https://www.globenewswire.com/news-release/2026/12/03/3414664/0/en/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction.html" },
-        { title: "BNN Bloomberg: CPP Investments and Apollo Funds Sign Deal to Buy Capital Power", url: "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/cpp-investments-and-apollo-funds-sign-deal-to-buy-capital-power/" },
-        { title: "SiliconANGLE: F5 to Acquire AI Agent Security Specialist Zenity for $700M", url: "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/" },
-        { title: "Investing.com: MatHolding to Buy 70% of Netafim from Orbia for $1.2B", url: "https://www.investing.com/news/company-news/matholding-to-buy-70-of-netafim-from-orbia-for-12b-93CH-5067792" },
-        { title: "CNBC: Hershey to buy protein-bar maker Built for $2.8 billion", url: "https://www.cnbc.com/2026/12/03/hershey-to-buy-protein-bar-maker-built-for-2point8-billion.html" }
+        { title: "Econotimes: Samsung Agrees to Acquire Modexus at $14.5 Billion Equity Value", url: "https://econotimes.com/Samsung-Agrees-to-Acquire-Modexus-at-14-5-Billion-Equity-Value-1784702" },
+        { title: "Securities.io: Samsung’s pending Modexus takeover targets AI data center growth", url: "https://www.securities.io/samsungs-pending-modexus-takeover-targets-ai-data-center-growth/" },
+        { title: "Tech Times: Samsung said near $15 billion Modine deal, 31 times EBITDA", url: "https://www.techtimes.com/articles/332284/20261207/samsung-said-near-15-billion-modine-deal-31-times-ebitda-nvidia-says-ai-racks-skip-chillers.htm" },
+        { title: "ABB: ABB expands automation offering with acquisition of Rotork", url: "https://new.abb.com/news/detail/137499/abb-expands-automation-offering-with-acquisition-of-rotork" }
       ]
     },
-    /* 13 PRIVATE EQUITY/CREDIT: GTCR/T.ROWE/BLACKSTONE BCRED/SOFR */
+    /* 13 PRIVATE EQUITY / PRIVATE CREDIT */
     {
-      id: "privatequity-credit-gtcr-trowe-blackstone-bcred-sofr-12-06", cats: ["pe", "credit"], when: "Fonds-Closings 1.–3.12.2026 · SOFR-Stand 1.–3.12.2026 · Blackstone-BCRED-Meldung Stand Anfang Dez. · KBRA-Bericht 3.12.2026",
-      headline: "GTCR und T. Rowe Price schließen neue Fonds, Blackstones Privatkredit-Fonds BCRED verzeichnet sinkende Mittelabflüsse",
-      sec30: "Die Private-Equity-Gesellschaft GTCR schloss ihren 15. Flaggschiff-Buyout-Fonds bei 15,7 Mrd. Dollar, T. Rowe Price seinen ersten Late-Stage-Venture-Fonds bei 880 Mio. Dollar und die Schweizer Gesellschaft Cubera einen Dachfonds bei 335 Mio. Euro. Bei Blackstones milliardenschwerem Privatkredit-Fonds BCRED sank die Rückgabequote laut Berichten zum zweiten Mal in Folge auf rund 9 % (2,0 Mrd. Dollar). Der SOFR-Referenzzins lag zuletzt bei rund 3,93 %, und laut einem UBS-Bericht will ein Drittel der befragten sehr vermögenden Kunden ihr Private-Credit-Engagement reduzieren.",
+      id: "privatequity-credit-aes-take-private-bdc-rueckgaben-12-10", cats: ["pe", "credit"], when: "AES-Closing 2.12.2026 · Dealliste 7.12.2026 · Rückgabedaten Q3 2026 · Studien 18./23.11.2026",
+      headline: "Private Equity: AES-Übernahme abgeschlossen, Privatkredit-Fonds mit weiter hohen Rückgabeanträgen",
+      sec30: "Ein Konsortium um Global Infrastructure Partners und EQT hat die Übernahme des Energieversorgers AES am 2.12. abgeschlossen. Im Privatkreditmarkt zeigen Berichte für das dritte Quartal weiter hohe Rückgabeanträge bei nicht börsennotierten Fonds: bei den Blue-Owl-Fonds rund 4,2 Mrd. Dollar, bei KBRA stieg der Median der nicht mehr bedienten Kredite auf 2,75 %.",
       blocks: [
-        { h: "Welche Fonds wurden zuletzt geschlossen?", items: [
-          { tag: "fakt", text: "GTCR schloss seinen 15. Flaggschiff-Buyout-Fonds (Fund XV) bei 15,7 Mrd. Dollar, deutlich über dem Zielvolumen von 13,5 Mrd. Dollar. T. Rowe Price schloss seinen ersten dedizierten Late-Stage-Fonds, „Private Opportunities Fund“, bei rund 880 Mio. Dollar (3.12.). Die Schweizer Gesellschaft Cubera schloss ihren Dachfonds „International PE 26“ bei 335 Mio. Euro (3.12.).",
-            ask: [{ label: "Wie verdient Private Equity Geld?", ref: "e:pe-money" }] }
+        { h: "Was geschah bei Private Equity?", items: [
+          { tag: "fakt", text: "Laut Securities.io schloss das von Global Infrastructure Partners und EQT geführte Konsortium die Übernahme von AES am 2.12. ab; der Eigenkapitalwert beträgt rund 10,7 Mrd. Dollar. Die Überschrift eines AltAssets-Berichts nennt 35,1 Mrd. Dollar.",
+            ask: [{ label: "Was ist Private Equity?", ref: "t:private-equity" }, { label: "Was ist eine Take-private-Übernahme?", ref: "t:take-private" }] },
+          { tag: "unbestaetigt", text: "Die Differenz zwischen 10,7 und 35,1 Mrd. Dollar wird in den Quellen nicht erklärt; vermutlich handelt es sich um unterschiedliche Bezugsgrößen (Eigenkapital gegenüber Unternehmenswert inkl. Schulden)." },
+          { tag: "fakt", text: "Eine Dealliste (acquisitionsnews.com) nennt für den 7.12. u. a. TPG und CPP Investments/ParetoHealth (Wert nicht angegeben), Avenrock Energy (Carlyle)/Artis Exploration (Wert nicht angegeben) sowie AIMCo und Ardian mit rund 6 % indirekt an EWE (Wert nicht angegeben)." }
         ]},
-        { h: "Wie entwickelte sich der SOFR-Referenzzins?", items: [
-          { tag: "unbestaetigt", text: "Der SOFR-Tagessatz lag laut einer Sekundärquelle am 3.12. bei rund 3,93 %, nach rund 4,02 % am 1.12.; separate Werte für das Wochenende wurden nicht veröffentlicht.",
-            ask: [{ label: "Was ist SOFR?", ref: "t:sofr" }] }
-        ]},
-        { h: "Was zeigt der aktuelle Private-Credit-Markt?", items: [
-          { tag: "fakt", text: "Bei Blackstones Privatkredit-Fonds BCRED (74,5 Mrd. Dollar Fondsvolumen) sank die Rückgabequote laut Berichten zum zweiten Mal in Folge auf rund 9 % (2,0 Mrd. Dollar). Der KBRA BDC Compendium (3.12.) zeigte einen vorsichtigen Ausblick für 2027; Goldman Sachs BDC wurde darin mit „Negativ“ eingestuft. Laut einem UBS-Bericht will rund ein Drittel der befragten sehr vermögenden Kunden ihr Private-Credit-Engagement reduzieren. Der Proskauer Private Credit Default Index hatte für das dritte Quartal 2026 zuletzt eine Ausfallrate von 2,41 % gezeigt; aktuellere Daten liegen noch nicht vor.",
-            ask: [{ label: "Was ist eine Ausfallrate?", ref: "t:default-rate" }] }
+        { h: "Was zeigen die Daten zu Private Credit?", items: [
+          { tag: "fakt", text: "Laut Berichten (Q3 2026) zogen Anleger bei Blue Owls zwei nicht börsennotierten Fonds Rückgabeanträge von rund 4,2 Mrd. Dollar ein (Q2: 4,7 Mrd., Q1: 5,4 Mrd.); beim Fonds OCIC lagen sie bei 16,8 % der Anteile, beim softwarelastigen OTIC bei rund 39 %. Üblich ist eine Auszahlungsgrenze von 5 %. Blackstones BCRED hatte im ersten Quartal Rückgabeanträge von rund 7,9 % (rund 3,8 Mrd. Dollar) vollständig bedient.",
+            ask: [{ label: "Was ist Private Credit?", ref: "e:private-credit-what" }, { label: "Warum begrenzen Fonds Rückgaben?", ref: "e:redemption-limits" }] },
+          { tag: "fakt", text: "KBRA meldete, dass der Median der Kredite ohne Zinszahlung (Non-Accruals) bei nicht dauerhaft laufenden BDCs auf 2,75 % der Anlagen zum Einstandswert stieg (zuvor 1,81 %). Eine Studie der Boston Fed (18.11.) verweist auf Belastungen im Privatkreditsektor mit möglichen Folgen für die Finanzstabilität.",
+            ask: [{ label: "Was ist Non-Accrual?", ref: "t:non-accrual" }, { label: "Was ist ein BDC?", ref: "t:bdc" }] },
+          { tag: "position", text: "Blue Owl sagte laut Bericht, keiner seiner Softwarekredite sei in Zahlungsverzug geraten (Angabe des Unternehmens); Dechert argumentiert, BDCs und Private Credit blieben eine solide Anlageoption." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass institutionelle Anleger weiterhin neue Milliarden in klassische Buyout- und Venture-Fonds stecken, während sich bei einem der größten Privatkredit-Fonds die Mittelabflüsse verlangsamen und zugleich ein Teil der sehr vermögenden Privatanleger laut UBS-Bericht Private Credit reduzieren will, deutet laut Beobachtern auf ein uneinheitliches Bild bei privaten Kapitalmärkten hin.",
-            ask: [{ label: "Vom Zins zum Kreditausfall", ref: "chain:rates-to-credit" }] }
+          { tag: "einordnung", text: "Dass Rückgabeanträge laut Berichten von Quartal zu Quartal sanken, aber hoch blieben, und Ausfälle leicht stiegen, zeigt laut Beobachtern, dass der Markt unter Beobachtung steht. Aktuelle Q4-Zahlen liegen noch nicht vor. Dies ist keine Anlageberatung.",
+            ask: [{ label: "Zinsen und Kredite", ref: "chain:rates-to-credit" }] }
         ]}
       ],
-      reaction: "Mehr zu den M&A-Deals in Meldung 12, zum US-Arbeitsmarktbericht und der Fed in Meldung 4.",
-      widget: "sofr",
-      terms: ["sofr", "credit-spread", "default-rate", "bdc", "direct-lending", "private-equity"],
-      followups: ["e:private-credit-what", "e:sofr-spread", "e:pe-money", "chain:rates-to-credit"],
+      reaction: "Weitere Übernahmen in Meldung 12, Zinsen in Meldung 4.",
+      terms: ["private-equity", "take-private", "non-accrual", "bdc", "default-rate"],
+      followups: ["e:private-credit-what", "e:nonaccrual-default", "e:redemption-limits", "chain:rates-to-credit"],
       sources: [
-        { title: "PR Newswire: GTCR Announces $15.7 Billion Fund XV", url: "https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html" },
-        { title: "TechCrunch: T. Rowe Price Raises $880M for Late-Stage Startups", url: "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/" },
-        { title: "Business Standard: Blackstone's $75bn Private Credit Fund Sees Redemptions Dip, New Sales Lag", url: "https://business-standard.com/amp/world-news/blackstone-s-75-bn-private-credit-fund-sees-redemptions-dip-new-sales-lag-126120600082_1.html" },
-        { title: "Bloomberg: Billionaire UBS Clients Are Planning to Cut Private Credit Bets", url: "https://www.bloomberg.com/news/articles/2026-12-03/billionaire-ubs-clients-are-planning-to-cut-private-credit-bets" },
-        { title: "sofrrate.com: SOFR – aktueller Stand", url: "https://www.sofrrate.com/" }
+        { title: "Securities.io: AES closes $10.7 billion all-equity take-private acquisition", url: "https://www.securities.io/aes-closes-10-7-billion-all-equity-take-private-acquisition/" },
+        { title: "AltAssets: Deal Roundup – GIP, EQT seal $35.1bn AES take-private", url: "https://www.altassets.net/private-equity-news/by-region/global-by-region/deal-roundup-gip-eqt-seal-35-1bn-aes-take-private-lone-star-completes-chf2-3bn-capsugel-carve-out.html" },
+        { title: "acquisitionsnews.com: Top mergers and acquisitions in December 2026", url: "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/december-2026" },
+        { title: "Boston Fed: Working Paper SRA 26-03 (Private Credit / BDCs)", url: "https://www.bostonfed.org/-/media/Documents/Workingpapers/PDF/2026/SRA2603.pdf" },
+        { title: "Alternative Credit Investor: Non-accruals rise as credit stress emerges across BDCs", url: "https://alternativecreditinvestor.com/2026/09/07/non-accruals-rise-as-credit-stress-emerges-across-bdcs/" }
       ]
     },
-    /* 14 TECHNOLOGIE: OPENAI-UMSATZZIELE/NVIDIA-SELLOFF */
+    /* 14 TECHNOLOGIE */
     {
-      id: "tech-openai-umsatzziele-nvidia-selloff-12-06", cats: ["tech"], when: "WSJ-Bericht 4.12.2026 · Marktreaktion Fr 4.12.2026",
-      headline: "Bericht über angeblich verfehlte OpenAI-Umsatzziele löst globalen Ausverkauf bei KI-Aktien aus, Nvidia verzögert Quartalsbericht",
-      sec30: "Laut einem Bericht des Wall Street Journal verfehlt OpenAI seine internen Umsatzziele für das laufende Quartal um rund 20 Prozent; der auf das Jahr hochgerechnete Umsatz lag Ende November bei rund 50 Mrd. Dollar. Der Bericht löste am Freitag einen globalen Ausverkauf bei Technologie- und KI-Werten aus: Die Nasdaq Composite fiel um 2,37 %, Nvidia um 7,93 % – zusätzlich belastet durch eine von der US-Börsenaufsicht SEC gewährte Fristverlängerung für den Quartalsbericht wegen Schwächen in der internen Kontrolle. OpenAI-Chef Sam Altman und Finanzchefin Sarah Friar wiesen den Bericht zurück.",
+      id: "tech-nvidia-broadcom-nscale-anthropic-12-10", cats: ["tech"], when: "Do 10.12.2026 (Intraday) · Nvidia-Meldungen 4.–10.12.2026",
+      headline: "Nvidia fällt auf Novembertief, Broadcom legt nach starken Zahlen zu, Nscale-Rechenzentrum gestoppt",
+      sec30: "Nvidia fiel am Donnerstag zeitweise um rund 4,5 bis 4,9 % auf etwa 126 Dollar, nachdem der Konzern laut Berichten wegen Lieferungen nach Taiwan „erhebliche“ Strafen fürchtet und seinen Quartalsbericht verspätet vorgelegt hat. Broadcom stieg nach besser als erwarteten Zahlen um rund 3 bis 5,5 %. Zudem wurde der Bau eines US-Rechenzentrums des Anbieters Nscale gestoppt.",
       blocks: [
-        { h: "Was wurde über OpenAIs Umsatzziele berichtet?", items: [
-          { tag: "fakt", text: "Laut einem WSJ-Bericht vom 4.12. verfehlte OpenAI sein internes Umsatzziel für das laufende Quartal um rund 20 %; der auf das Jahr hochgerechnete Umsatz lag Ende November bei rund 50 Mrd. Dollar. Als Grund nennen Berichte unter anderem eine schwache Aufnahme des Modells GPT-6.2. Das Zielvolumen der laufenden Finanzierungsrunde sei laut Berichten von 30 auf 20 Mrd. Dollar reduziert worden.",
-            ask: [{ label: "Mehr zur Marktreaktion bei den US-Indizes", ref: "s:2" }] }
+        { h: "Was ist bei Nvidia passiert?", items: [
+          { tag: "fakt", text: "Nvidia fiel laut Yahoo Finance um rund 4,9 % auf etwa 126,26 Dollar (Novembertief) und verlor allein mehr als 150 Mrd. Dollar Börsenwert; laut KOAA/AP belasteten Fragen zur nationalen Sicherheit, die Aktie fiel um 4,5 %. Nach einem Bericht von SiliconANGLE (4.12.) hatte Nvidia eine Frist für den Quartalsbericht zu verfehlen drohen. CEO Jensen Huang sagte laut Yahoo hinter verschlossenen Türen vor dem Kongress aus.",
+            ask: [{ label: "Warum ist Nvidia so wichtig für die Märkte?", ref: "chain:nasdaq-why" }] },
+          { tag: "position", text: "Laut dpa-AFX fürchtet Nvidia wegen Lieferungen nach Taiwan „erhebliche“ Strafen (Angabe laut Bericht). Ob und in welcher Höhe Strafen verhängt werden, ist in den vorliegenden Quellen nicht belegt." }
         ]},
-        { h: "Wie reagierten Altman und Friar?", items: [
-          { tag: "position", text: "OpenAI-Chef Sam Altman und Finanzchefin Sarah Friar bezeichneten den Bericht in einer gemeinsamen Stellungnahme gegenüber Reuters sinngemäß als „lächerlich“ und erklärten, man sei „vollständig abgestimmt“ bei maximalen Investitionen in Rechenleistung. Friar verwies zudem auf eine – nur auf einen Tag hochgerechnete – Werbeumsatzrate von 3 Mrd. Dollar aus dem Cyber-Monday-Geschäft." }
+        { h: "Was meldete Broadcom?", items: [
+          { tag: "fakt", text: "Broadcom übertraf laut AP die Erwartungen bei Gewinn und Umsatz; die Aktie stieg je nach Berichtszeitpunkt um rund 3 bis 5,5 %. Frühere Berichte nannten Anthropic als wichtigen neuen Kunden für KI-Chips.",
+            ask: [{ label: "Was sind eigene KI-Chips?", ref: "e:custom-chips" }] }
         ]},
-        { h: "Wie reagierten die Märkte am Freitag?", items: [
-          { tag: "fakt", text: "Die Nasdaq Composite fiel um 2,37 % auf 24.186,78 Punkte, der S&P 500 um 1,47 %, der Dow um 0,77 %; der IT-Sektor im S&P 500 verlor laut Berichten knapp 4 %. Nvidia fiel um 7,93 % auf 138,63 Dollar, Microsoft um 3,66 % auf rund 450 Dollar; CoreWeave verlor 12,2 %, Nebius 11,5 %, Oracle 9,5 %. International gaben Nasdaq-100-Futures rund 2,2 % nach, Südkoreas Kospi rund 5 % und Japans Nikkei rund 2,7 % – SoftBank drehte dabei von zuvor rund +15 % auf -7 %.",
-            ask: [{ label: "Wie schlossen DAX und Euro Stoxx 50?", ref: "n:dax" }] }
-        ]},
-        { h: "Warum musste Nvidia zusätzlich den Quartalsbericht verzögern?", items: [
-          { tag: "fakt", text: "Nvidia erhielt von der SEC eine Fristverlängerung (Formular NT 10-Q) wegen „Schwächen“ in der internen Kontrolle im Zusammenhang mit der laufenden Prüfung nach der Senatsaussage von CEO Jensen Huang; der Quartalsbericht ist nun bis zum 9.12. fällig. Der Senatsausschuss erwägt weiterhin Vorladungen für Nvidia-Vorstandsmitglieder." },
-          { tag: "position", text: "Trump äußerte sich gegenüber der New York Times uneinheitlich zu Huang und sagte sinngemäß, er könne „sehr leicht seine Meinung ändern“, verteidigte ihn aber am Freitag öffentlich mit den sinngemäßen Worten, es sei „sicher nichts Kriminelles“." }
+        { h: "Weitere Meldungen aus der Branche", items: [
+          { tag: "fakt", text: "Laut dpa-AFX wurde der Bau eines US-Rechenzentrums des Anbieters Nscale gestoppt. Ciena fiel nach schwächeren Gewinnen um 12,3 %. Nach dem Scheitern der Fusionsgespräche zwischen Tesla und SpaceX am Montag fiel die Tesla-Aktie im Dezember laut Yahoo um rund 15 %. Anthropic, dessen Aktien laut SiliconANGLE im November an die Börse kamen, hat laut Yahoo am Dienstag rund 303 Mio. Aktien handelbar (etwa 21 % des Streubesitzes); Investoren fürchten zusätzlichen Verkaufsdruck.",
+            ask: [{ label: "Was ist ein IPO?", ref: "t:ipo" }, { label: "Was sind Hyperscaler?", ref: "t:hyperscaler" }] },
+          { tag: "unbestaetigt", text: "Zu Ursachen und Umfang des Nscale-Baustopps und zum Anthropic-Börsengang nennen die Quellen keine Details; Angaben zum Anthropic-Handel stammen aus Yahoo und SiliconANGLE." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass ein einzelner Bericht über interne Umsatzziele eines nicht börsennotierten Unternehmens wie OpenAI einen derart breiten globalen Ausverkauf bei börsennotierten KI- und Technologiewerten auslösen konnte, zeigt laut Beobachtern, wie stark die Bewertungen vieler Technologiewerte inzwischen von der Erwartung hoher KI-Umsätze abhängen. Die fünf größten Hyperscaler planen laut S&P Global Market Intelligence von 2026 bis 2030 zusammen rund 5,8 Billionen Dollar an KI-Infrastruktur-Investitionen. Dies ist keine Anlageberatung." }
+          { tag: "einordnung", text: "Dass ein Chiphersteller und ein Rechenzentrumsbau belastet wurden, während Broadcom zulegte, zeigt laut Beobachtern, dass Anleger KI-Werte derzeit einzeln bewerten. Dies ist keine Anlageberatung.",
+            ask: [{ label: "KI-Investitionen", ref: "e:ai-capex" }, { label: "Wechselseitige Finanzierung", ref: "e:circular-financing" }] }
         ]}
       ],
-      reaction: "Mehr zur Marktreaktion bei DAX/Euro Stoxx 50 in Meldung 1, bei den US-Indizes in Meldung 2, bei Gold/Bitcoin in Meldung 3.",
-      terms: ["hyperscaler"],
+      reaction: "US-Indizes in Meldung 2, DAX in Meldung 1, Übernahmen in Meldung 12.",
+      terms: ["hyperscaler", "ipo"],
       followups: ["e:ai-capex", "e:custom-chips", "chain:nasdaq-why"],
       sources: [
-        { title: "CNBC: OpenAI revenue target, WSJ report", url: "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" },
-        { title: "Yahoo Finance (CA): OpenAI is falling behind internal revenue target", url: "https://ca.finance.yahoo.com/news/openai-falling-behind-internal-revenue-041201719.html" },
-        { title: "Axios: OpenAI CFO Sarah Friar", url: "https://www.axios.com/2026/12/04/openai-cfo-sarah-friar" },
-        { title: "Kiplinger: Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks", url: "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today" },
-        { title: "StockAnalysis: Nvidia Delays 10-Q Citing Material Weaknesses", url: "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/" }
+        { title: "Yahoo Finance: Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia slides", url: "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html" },
+        { title: "KOAA/AP: The S&P 500 tumbles 2%, and the Dow drops 1,300 points", url: "https://www.koaa.com/us-news/the-s-p-500-tumbles-2-and-the-dow-drops-1-300-points-in-a-near-wipeout-on-wall-street" },
+        { title: "Washington Times/AP: Most U.S. stocks drop following the latest inflation update, Broadcom helps keep losses in check", url: "https://www.washingtontimes.com/news/2026/dec/10/us-stocks-drop-following-latest-inflation-update-broadcom-helps-keep/" },
+        { title: "ARIVA/dpa-AFX: Aktien Frankfurt Schluss – Zins- und KI-Sorgen belasten den Dax schwer", url: "https://www.ariva.de/news/aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-12237734" },
+        { title: "Anadolu Agency: US stocks close lower on Tesla-SpaceX fallout, Nvidia delay", url: "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203" }
       ]
     },
-    /* 15 ENERGIE: STROMPREIS-NACHWIRKUNG/GASSPEICHER/UNIPER/ULTRANET */
+    /* 15 ENERGIE */
     {
-      id: "energie-dunkelflaute-nachwirkung-gasspeicher-uniper-ultranet-12-06", cats: ["energy"], when: "Strompreis-Stand Sa./So. 5./6.12.2026 · Gasspeicher-Stand BNetzA 4.12.2026 · Uniper-Bieterrunde Stand Anfang Dez. · Ultranet-Start 4.12.2026",
-      headline: "Deutscher Strompreis entspannt sich nach Rekordtag leicht, Gasspeicher auf niedrigstem Stand seit 2011, Stromautobahn Ultranet in Betrieb",
-      sec30: "Nach dem Rekordtag vom 3.12. (Spitzenwert 994,19 Euro pro Megawattstunde) entspannte sich der deutsche Börsenstrompreis übers Wochenende: Der Tagesdurchschnitt lag am Samstag bei 272,44 Euro, am Sonntag bei rund 259 Euro pro Megawattstunde – Wind und Sonne deckten dabei zeitweise nur rund 4 bis 8 % des Bedarfs. Die deutschen Gasspeicher fielen laut Bundesnetzagentur auf 50,4 % (4.12.), den niedrigsten Stand für dieses Kalenderdatum seit 2011. Im Uniper-Verkaufsprozess bleiben Brookfield/CPPIB, Equinor und Centrica im Rennen; am 4.12. ging zudem die Stromautobahn Ultranet offiziell in Betrieb.",
+      id: "energie-strompreis-gasspeicher-12-10", cats: ["energy"], when: "Day-ahead 3.–10.12.2026 · Gasspeicherstand 2.12.2026",
+      headline: "Börsenstrompreis sinkt von 55,8 auf 18,1 Cent je Kilowattstunde, Gasspeicher bei gut 51 Prozent",
+      sec30: "Der Day-ahead-Strompreis für Deutschland/Luxemburg lag am 3.12. im Tagesmittel bei 55,8 ct/kWh, am 8.12. bei 26,3 ct, am 9.12. bei 19,6 ct und für den 10.12. bei 18,1 ct/kWh. Die deutschen Gasspeicher waren laut Bundesnetzagentur am 2.12. zu 51,4 % gefüllt, nach rund 61 % Anfang November.",
       blocks: [
-        { h: "Wie entwickelte sich der Strompreis übers Wochenende?", items: [
-          { tag: "fakt", text: "Nach dem Rekordtag vom 3.12. mit einem Spitzenwert von 994,19 Euro pro Megawattstunde lag der Tagesdurchschnitt am Samstag, 5.12., bei 272,44 Euro (teuerste Viertelstunde 17:30 bis 17:45 Uhr: 347,95 Euro), am Sonntag, 6.12., bei rund 259 Euro pro Megawattstunde; Wind und Sonne deckten laut Berichten zeitweise nur rund 4 bis 8 % des Bedarfs.",
-            ask: [{ label: "Was bedeuten hohe Energiepreise für Deutschland?", ref: "e:energy-germany" }] }
+        { h: "Wie entwickelte sich der Strompreis?", items: [
+          { tag: "fakt", text: "Laut Baulinks (Energy-Charts/Fraunhofer ISE, SMARD): Tagesmittel am 3.12. 55,8 ct/kWh, 7.12. 35,3 ct, 8.12. 26,3 ct, 9.12. 19,6 ct (Spanne 15,9 bis 23,3 ct). Für den 10.12. liegt das Tagesmittel bei 18,1 ct/kWh (-1,5 ct ggü. Vortag), Spanne 14,0 ct (4:15 Uhr) bis 22,7 ct (9:15 Uhr). Das günstigste Dreistundenfenster liegt zwischen 2:45 und 5:45 Uhr (im Mittel 14,9 ct). Es handelt sich um Großhandelspreise; Netzentgelte, Steuern, Umlagen und Anbieterkosten kommen bei Endkundentarifen hinzu.",
+            ask: [{ label: "Wie hängen Strom und Gas zusammen?", ref: "e:energy-germany" }, { label: "Was ist die Umlage?", ref: "t:umlage" }] },
+          { tag: "unbestaetigt", text: "Ein topagrar-Artikel nennt für den 3.12. eine Spitze von 308,35 Euro je Megawattstunde (Day-ahead, 16 bis 17 Uhr) und eine kurze Dunkelflaute; unklar ist, ob er sich auf 2025 oder 2026 bezieht." }
         ]},
-        { h: "Wie steht es um TTF-Gaspreis und Gasspeicher?", items: [
-          { tag: "unbestaetigt", text: "Angaben zum TTF-Gaspreis schwanken je nach Quelle; eine Quelle nennt rund 85,4 Euro pro Megawattstunde (3.12.).",
-            ask: [{ label: "Was ist der TTF-Preis?", ref: "t:ttf" }] },
-          { tag: "fakt", text: "Die deutschen Gasspeicher fielen laut Bundesnetzagentur auf 50,4 % (124,5 Terawattstunden) am 4.12. – 16 Prozentpunkte unter dem Vorjahreswert und der niedrigste Stand für dieses Kalenderdatum seit 2011." },
-          { tag: "position", text: "Die Bundesnetzagentur bewertete das Risiko einer Versorgungskrise trotz des niedrigen Füllstands zuletzt als gering (sinngemäß)." }
-        ]},
-        { h: "Was gibt es Neues beim Uniper-Verkauf?", items: [
-          { tag: "fakt", text: "Nach dem Ausschluss von RWE und der EP Group (Křetínský) bleiben das Konsortium Brookfield/CPP Investments, Equinor und Centrica im Bieterverfahren um den Bundesanteil an Uniper; die Gebote implizieren laut Berichten eine Bewertung von über 16 Mrd. Euro. Ein zuvor geplanter Börsengang im Volumen von rund 12 Mrd. Euro wurde laut Berichten auf April 2027 verschoben, um den Bietern mehr Zeit zu geben; verbindliche Angebote für 75 % werden bis Februar 2027 erwartet, der Bund will 25 % behalten." }
-        ]},
-        { h: "Was ging mit Ultranet in Betrieb?", items: [
-          { tag: "fakt", text: "Die Stromautobahn Ultranet von Amprion und TransnetBW – eine 340 Kilometer lange Gleichstromtrasse zwischen Meerbusch-Osterath (NRW) und Philippsburg (Baden-Württemberg) mit bis zu 2 Gigawatt Kapazität und Kosten von rund 2,4 Mrd. Euro – wurde am 4.12. in Meerbusch symbolisch in Betrieb genommen; der reguläre Betrieb soll laut Berichten erst im Sommer 2027 beginnen." }
+        { h: "Wie stehen die Gasspeicher?", items: [
+          { tag: "fakt", text: "Laut ms-aktuell unter Berufung auf die Bundesnetzagentur lag der Füllstand am 2.12.2026 bei 51,4 %, nach rund 61 % Anfang November.",
+            ask: [{ label: "Was ist TTF?", ref: "t:ttf" }, { label: "Gaspreis TTF", ref: "e:gas-ttf" }] },
+          { tag: "unbestaetigt", text: "Eine Börsen-Zeitung-Meldung nennt für denselben Stichtag 50,92 %. Ein aktueller TTF-Gaspreis für Dezember 2026 fand sich in den Quellen nicht." },
+          { tag: "position", text: "Ein DIW-Aktuell-Papier sieht die niedrigen Füllstände nicht als akute Versorgungskrise, verlangt aber weiterhin Vorsorge (sinngemäß, Datum nicht eindeutig)." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Dass sich der Strompreis nach dem Rekordtag zwar deutlich abschwächte, aber weiterhin über dem langjährigen Durchschnitt liegt, während die Gasspeicher gleichzeitig einen Mehrjahrestiefstand erreichten, verstärkt laut Beobachtern den Eindruck mehrerer gleichzeitig wirkender Belastungsfaktoren für die deutschen Energiekosten vor dem Winter.",
-            ask: [{ label: "Mehr zur Eskalation am Golf und dem Ölpreis", ref: "s:9" }] }
+          { tag: "einordnung", text: "Dass die Großhandelspreise binnen einer Woche um mehr als zwei Drittel sanken, während die Gasspeicher niedrig bleiben, zeigt laut Beobachtern, wie stark das Wetter und die Erzeugung aus Wind und Sonne die kurzfristigen Preise prägen. Dies ist keine Anlageberatung.",
+            ask: [{ label: "Öl und Inflation", ref: "s:10" }] }
         ]}
       ],
-      reaction: "Mehr zur EEG-Reform in Meldung 7, zur Eskalation am Golf und dem Ölpreis in Meldung 9.",
-      terms: ["ttf"],
-      followups: ["e:gas-ttf", "e:energy-germany", "chain:oil-to-markets"],
+      reaction: "Ölpreis in Meldung 10, Inflation in Meldung 5.",
+      terms: ["ttf", "lng", "umlage"],
+      followups: ["e:energy-germany", "e:gas-ttf", "e:companies-costs"],
       sources: [
-        { title: "EIKE: Dramatische Dunkelflaute – der teuerste Stromtag des Jahres", url: "https://eike-klima-energie.eu/2026/12/05/dramatische-dunkelflaute-der-teuerste-stromtag-des-jahres/" },
-        { title: "junge Welt: Dunkelflaute", url: "https://www.jungewelt.de/artikel/534608.dunkelflaute.html" },
-        { title: "netz-trends.de: Gasspeicher-Stand Dezember 2026", url: "https://www.netz-trends.de/gasspeicher-stand-dezember-2026/" },
-        { title: "WirtschaftsWoche: Uniper-Verkauf – mehrere Bieter ziehen in nächste Runde", url: "https://www.wiwo.de/unternehmen/energie/uniper-verkauf-mehrere-bieter-ziehen-in-naechste-runde/100269873.html" },
-        { title: "ARIVA.DE: Erste Nord-Süd-Stromautobahn Ultranet geht in Betrieb", url: "https://www.ariva.de/news/erste-nord-sued-stromautobahn-ultranet-geht-in-betrieb-12230203" }
+        { title: "Baulinks: Strompreise am 10.12.2026 (Day-ahead)", url: "https://www.baulinks.de/energiesparen/strommarkt/2026-12-10" },
+        { title: "Baulinks: Strompreise am 9.12.2026 (Day-ahead)", url: "https://www.baulinks.de/energiesparen/strommarkt/2026-12-09" },
+        { title: "ms-aktuell: Deutschlands Gasspeicher leeren sich und der Gaseinkauf wird teurer", url: "https://ms-aktuell.de/welt/gasspeicher-deutschland-02-12-2026/" },
+        { title: "Börsen-Zeitung: EU-Gasspeicher leeren sich extrem schnell", url: "https://www.boersen-zeitung.de/kapitalmaerkte/eu-gasspeicher-leeren-sich-extrem-schnell" }
       ]
     }
   ],
 
   /* ─────────────────────────── AKTUELLER ZUSAMMENHANG ─────────────────────────── */
   context: {
-    "index-move": { tag: "fakt", story: 1, text: "DAX und Euro Stoxx 50 entwickelten sich am Freitag gegensätzlich: Der DAX stieg um 0,40 % auf 25.917,05 Punkte, der Euro Stoxx 50 fiel um 0,31 % auf 6.201,54 Punkte." },
-    "why-markets-move": { tag: "einordnung", story: 14, text: "Ein Bericht über angeblich verfehlte interne Umsatzziele bei OpenAI löste am Freitag einen globalen Ausverkauf bei Technologie- und KI-Werten aus." },
-    "yield-meaning": { tag: "fakt", story: 4, text: "Die US-Zehnjahresrendite fiel nach dem überraschend schwachen US-Arbeitsmarktbericht auf rund 5,01 %, die Bund-Rendite auf rund 3,22 %." },
-    "gold-why": { tag: "fakt", story: 3, text: "Der Goldpreis stieg weiter auf rund 3.786 bis 3.809 Dollar, gestützt von der anhaltenden Unsicherheit rund um den Bitcoin-Kursrückgang." },
-    "bitcoin-what": { tag: "unbestaetigt", story: 3, text: "Bitcoin fiel am Samstag auf rund 40.700 bis 40.800 Dollar, den niedrigsten Stand seit Januar 2024, bevor er sich am Sonntag leicht auf rund 44.000 Dollar erholte." },
-    "eurusd-meaning": { tag: "fakt", story: 3, text: "Der Euro fiel am Freitag zeitweise auf 1,0795 Dollar, erholte sich übers Wochenende aber wieder auf rund 1,0820 bis 1,0827 Dollar." },
-    "central-banks-why": { tag: "einordnung", story: 4, text: "Die Fed gilt trotz eines überraschend schwachen US-Arbeitsmarktberichts weiterhin als nahezu sicher auf Erhöhungskurs für den 9.12., während die EZB vor dem 17.12. ähnliche Signale sendet." },
-    "fed-hike": { tag: "fakt", story: 4, text: "Laut CME FedWatch blieb die Wahrscheinlichkeit einer Fed-Zinserhöhung um 25 Basispunkte am 9.12. trotz der schwachen Novemberdaten bei rund 93 bis 95 %." },
-    "ecb-hike": { tag: "fakt", story: 5, text: "Der künftige EZB-Präsident Pablo Hernández de Cos nannte die Inflation vor seiner Anhörung am 7.12. als größte Herausforderung; alle 71 von Reuters befragten Ökonomen erwarten am 17.12. eine Zinserhöhung auf 2,75 %." },
-    "haushalt-basics": { tag: "fakt", story: 7, text: "Der Bundesrechnungshof kritisierte den bereits beschlossenen Haushalt 2027 und wirft Finanzminister Klingbeil einen Buchungstrick bei einer Rücklagenentnahme vor." },
-    "rente-basics": { tag: "unbestaetigt", story: 7, text: "Der Kabinettsbeschluss zum Rentenkompromiss soll laut Berichten nun am 16.12. erfolgen, nachdem die Junge Union den ursprünglichen Zeitplan ausgebremst hat." },
-    "landtagswahl-why": { tag: "fakt", story: 6, text: "Der CDU-Landesvorstand in Sachsen-Anhalt öffnete sich am Samstag für einen eigenen Kandidaten bei der Ministerpräsidentenwahl am 8.12.; zuvor war geplant, den Plenarsaal zu verlassen." },
-    "coalition-majority": { tag: "fakt", story: 6, text: "Aktuelle Umfragen (Stand 1.–5.12.) sehen die AfD bundesweit weiterhin bei rund 26 bis 28 %, klar vor der Union." },
-    "why-oil-up-geo": { tag: "fakt", story: 9, text: "Trotz der Eskalation zwischen der saudisch geführten Koalition und den Huthi-Rebellen sowie neuer Tanker-Zwischenfälle gab Brent-Rohöl zuletzt nach, auf rund 91,6 bis 92,1 Dollar." },
-    "hormuz": { tag: "unbestaetigt", story: 9, text: "Irans Revolutionsgarde meldete am 5.12. fünf weitere brennende Öltanker in der Straße von Hormus; das US-Zentralkommando bestätigte dies nicht." },
-    "defence-stocks": { tag: "fakt", story: 10, text: "Rheinmetall war am Freitag mit +4,55 % stärkster DAX-Wert nach einem neuen Bundeswehr-Auftrag; Hensoldt, RENK und TKMS legten ebenfalls zu." },
-    "nato-target": { tag: "fakt", story: 11, text: "Neun EU-Länder beantragten zusätzliche 12,1 Mrd. Euro aus dem SAFE-Verteidigungskreditprogramm – mehr, als an ungenutzten Mitteln überhaupt noch zur Verfügung steht." },
-    "ma-steps": { tag: "fakt", story: 12, text: "Apollo Funds und CPP Investments kündigten die Übernahme des kanadischen Stromerzeugers Capital Power mit einem Unternehmenswert von rund 21 Mrd. kanadischen Dollar an." },
-    "pe-money": { tag: "fakt", story: 13, text: "GTCR schloss seinen 15. Flaggschiff-Buyout-Fonds bei 15,7 Mrd. Dollar." },
-    "private-credit-what": { tag: "fakt", story: 13, text: "Bei Blackstones Privatkredit-Fonds BCRED sank die Rückgabequote laut Berichten zum zweiten Mal in Folge auf rund 9 %." },
-    "ai-capex": { tag: "fakt", story: 14, text: "Ein Bericht über angeblich verfehlte interne Umsatzziele bei OpenAI löste einen globalen Ausverkauf bei Technologie- und KI-Werten aus; die fünf größten Hyperscaler planen bis 2030 zusammen rund 5,8 Billionen Dollar an KI-Infrastruktur-Investitionen." },
-    "gas-ttf": { tag: "unbestaetigt", story: 15, text: "Der TTF-Gaspreis lag zuletzt laut einer Quelle bei rund 85,4 Euro pro Megawattstunde; genaue Wochenend-Werte liegen nicht vor." },
-    "energy-germany": { tag: "fakt", story: 15, text: "Nach dem Rekordtag vom 3.12. entspannte sich der deutsche Strompreis übers Wochenende leicht auf einen Tagesdurchschnitt von rund 259 bis 272 Euro pro Megawattstunde, während die Gasspeicher auf den niedrigsten Stand für dieses Datum seit 2011 fielen." }
+    "index-move": { tag: "fakt", story: 1, text: "Der DAX verlor am Donnerstag 1,43 % auf 25.605,05 Punkte; die US-Indizes lagen am Nachmittag (New Yorker Zeit) rund 2,6 bis 2,8 % im Minus." },
+    "why-markets-move": { tag: "einordnung", story: 2, text: "Zinserhöhung der Fed samt Ausblick auf weitere Schritte, US-Inflationszahlen und Kursverluste bei Nvidia belasteten laut Berichten gleichzeitig die Börsen." },
+    "rates-stocks": { tag: "einordnung", story: 4, text: "Nach der Fed-Zinserhöhung und dem Signal weiterer Erhöhungen für 2027 gaben Aktien am Donnerstag deutlich nach; Marktbeobachter nennen höhere Zinsen als Belastung vor allem für Wachstumswerte." },
+    "yield-meaning": { tag: "fakt", story: 3, text: "Die Rendite zehnjähriger US-Staatsanleihen stieg am Donnerstag zeitweise auf 4,99 % und lag zuletzt bei rund 4,92 %." },
+    "gold-why": { tag: "fakt", story: 3, text: "Gold fiel am Donnerstagmittag auf rund 3.780 Dollar je Unze (-1,5 %); als Hintergrund nennen Berichte die Zinsprojektionen der Fed für 2027 und einen stärkeren Dollar." },
+    "eurusd-meaning": { tag: "fakt", story: 3, text: "Der Euro kostete am Donnerstagmittag rund 1,0864 Dollar; der Dollar-Index lag bei rund 104,8." },
+    "bitcoin-what": { tag: "fakt", story: 3, text: "Bitcoin fiel am Donnerstagabend unter 48.000 Dollar, nachdem er am Mittwoch über 50.000 Dollar gelegen hatte; das Tief vom 5.12. lag bei knapp 41.000 Dollar." },
+    "inflation-what": { tag: "fakt", story: 5, text: "Die US-Verbraucherpreise lagen im November 3,7 % über dem Vorjahr, die Kernrate bei 2,9 %; im Monatsvergleich sanken die Preise um 0,1 %." },
+    "central-banks-why": { tag: "einordnung", story: 4, text: "Die Fed erhöhte trotz eines schwachen Arbeitsmarktberichts (November: -6.000 Stellen) den Leitzins, weil sie die Inflation laut Statement als weiterhin erhöht einstuft." },
+    "fed-hike": { tag: "fakt", story: 4, text: "Die Fed hob den Leitzins am 9.12. einstimmig um 0,25 Prozentpunkte auf 4,00 bis 4,25 % an; der mittlere Zinspfad liegt Ende 2027 bei 4,6 %." },
+    "ecb-hike": { tag: "fakt", story: 6, text: "Berichte erwarten für die EZB-Sitzung am 17.12. eine Erhöhung des Einlagensatzes um 0,25 Punkte von 2,50 % auf 2,75 %." },
+    "oil-inflation": { tag: "fakt", story: 5, text: "In den US-Verbraucherpreisen lag die Energiekomponente im November bei +13,9 % zum Vorjahr, sank aber im Monatsvergleich um 4,6 %." },
+    "why-oil-up-geo": { tag: "fakt", story: 10, text: "Brent lag am Donnerstag bei rund 90 Dollar, deutlich unter dem Oktoberwert von 114,87 Dollar; der Konflikt um Rotes Meer und Hormus bleibt laut Berichten Hintergrund." },
+    "landtagswahl-why": { tag: "fakt", story: 7, text: "In Sachsen-Anhalt wurde am 8.12. Ulrich Siegmund (AfD) im zweiten Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt." },
+    "coalition-majority": { tag: "fakt", story: 7, text: "Die AfD hat im Landtag von Sachsen-Anhalt 39 von 83 Sitzen; für die absolute Mehrheit von 42 Stimmen waren Stimmen aus anderen Fraktionen nötig." },
+    "rente-basics": { tag: "unbestaetigt", story: 8, text: "Der Kabinettstermin zum Rentenkompromiss ist uneinheitlich berichtet: 16.12. laut cash-online, laut dpa soll die Kapitalrente erst im nächsten Jahr im Gesamtpaket ins Kabinett." },
+    "defence-order": { tag: "fakt", story: 11, text: "Dem Haushalts- und dem Verteidigungsausschuss liegen 14 Beschaffungsvorlagen über 25 Mio. Euro vor; nächster regulärer Termin ist der 16.12." },
+    "defence-stocks": { tag: "fakt", story: 11, text: "Rheinmetall schloss am Donnerstag 3,09 % höher bei 814,00 Euro, während der DAX 1,43 % verlor; RENK stieg am Mittwoch um 4,8 %." },
+    "ma-steps": { tag: "fakt", story: 12, text: "Samsung kündigte die Übernahme von Modexus Solutions für 267,35 Dollar je Aktie in bar an (Eigenkapitalwert rund 14,5 Mrd. Dollar); das Closing wird für Mitte 2027 erwartet." },
+    "private-credit-what": { tag: "fakt", story: 13, text: "Bei Blue Owls zwei nicht börsennotierten Kreditfonds lagen die Rückgabeanträge im dritten Quartal bei rund 4,2 Mrd. Dollar." },
+    "nonaccrual-default": { tag: "fakt", story: 13, text: "KBRA meldete, dass der Median der Non-Accruals bei nicht dauerhaft laufenden BDCs auf 2,75 % der Anlagen stieg (zuvor 1,81 %)." },
+    "ai-capex": { tag: "fakt", story: 14, text: "Nvidia fiel am Donnerstag zeitweise um rund 4,5 bis 4,9 %, Broadcom legte nach starken Zahlen zu und der Bau eines Nscale-Rechenzentrums in den USA wurde gestoppt." },
+    "energy-germany": { tag: "fakt", story: 15, text: "Der Day-ahead-Strompreis sank vom Tagesmittel 55,8 ct/kWh am 3.12. auf 18,1 ct/kWh am 10.12.; die Gasspeicher waren am 2.12. zu 51,4 % gefüllt." }
   },
 
   /* ─────────────── QUIZ (5 Fragen) ─────────────── */
   quiz: [
     {
-      topic: "Technologie", type: "Fakt", story: 14,
-      q: "Um wie viel Prozent soll OpenAI laut einem Bericht des Wall Street Journal vom 4.12.2026 sein internes Umsatzziel für das laufende Quartal verfehlt haben?",
-      options: ["Etwa 20 %", "Etwa 50 %", "Etwa 80 %", "Etwa 5 %"],
-      answer: 0,
-      explain: "Laut dem WSJ-Bericht verfehlte OpenAI sein internes Umsatzziel um rund 20 %; der auf das Jahr hochgerechnete Umsatz lag Ende November bei rund 50 Mrd. Dollar."
+      topic: "Wirtschaft", type: "Fakt", story: 4,
+      q: "Auf welche Spanne hob die US-Notenbank Fed den Leitzins am 9.12.2026 an?",
+      options: ["3,75 bis 4,00 %", "4,25 bis 4,50 %", "4,00 bis 4,25 %", "4,50 bis 4,75 %"],
+      answer: 2,
+      explain: "Die Fed erhöhte den Leitzins einstimmig um 0,25 Prozentpunkte von 3,75 bis 4,00 % auf 4,00 bis 4,25 %."
     },
     {
       topic: "Märkte", type: "Zusammenhang", story: 3,
-      q: "Angenommen, Bitcoin würde sich in den kommenden Tagen weiter von seinem Wochenend-Tief erholen. Was würde das laut der Logik der Berichte vom 4.–6.12.2026 am ehesten für den Goldpreis bedeuten?",
-      options: ["Einen weiteren kräftigen Anstieg, unabhängig von Bitcoin", "Eine automatische Verdopplung des Goldpreises", "Tendenziell einen etwas geringeren Zufluss durch Sichere-Hafen-Nachfrage, da ein Teil der Unsicherheit abnehmen würde", "Keinen erkennbaren Zusammenhang zwischen beiden Werten"],
-      answer: 2,
-      explain: "Berichte führen den jüngsten Goldanstieg unter anderem auf die Flucht in sichere Häfen wegen des Bitcoin-Rückgangs zurück; eine Erholung von Bitcoin würde diesen Treiber der Logik nach eher abschwächen."
-    },
-    {
-      topic: "Deutschland", type: "Fakt", story: 6,
-      q: "Wie viele Stimmen sind im ersten und zweiten Wahlgang der Ministerpräsidentenwahl in Sachsen-Anhalt am 8.12.2026 nötig?",
-      options: ["39", "42", "44", "83"],
+      q: "Angenommen, die US-Inflation käme in den kommenden Monaten deutlich niedriger als erwartet heraus. Was wird laut der Logik der Berichte unter sonst gleichen Bedingungen wahrscheinlicher?",
+      options: ["Höhere Renditen, ein stärkerer Dollar und Druck auf Gold", "Gold profitiert und der Dollar gibt tendenziell nach", "Die Fed erhöht die Zinsen schneller als bisher signalisiert", "Die Fed-Erwartung weiterer Erhöhungen steigt weiter"],
       answer: 1,
-      explain: "Im ersten und zweiten Wahlgang ist eine absolute Mehrheit von 42 der 83 Sitze nötig; im dritten Wahlgang reicht eine einfache Mehrheit."
+      explain: "Ein Bericht nennt als Logik: Heißere Inflationszahlen heben Renditen und Dollar und belasten Gold, weichere Zahlen helfen Gold und belasten den Dollar."
     },
     {
-      topic: "Wirtschaft", type: "Fakt", story: 4,
-      q: "Wie veränderten sich die US-Beschäftigtenzahlen (Nonfarm Payrolls) laut dem am 4.12.2026 veröffentlichten offiziellen Arbeitsmarktbericht für November?",
-      options: ["Sie stiegen um rund 90.000", "Sie stiegen um rund 6.000", "Sie fielen um rund 90.000", "Sie fielen um rund 6.000"],
+      topic: "Deutschland", type: "Fakt", story: 7,
+      q: "Wie viele von 83 Stimmen erhielt Ulrich Siegmund im zweiten Wahlgang der Ministerpräsidentenwahl in Sachsen-Anhalt am 8.12.2026?",
+      options: ["44", "41", "42", "39"],
+      answer: 0,
+      explain: "Siegmund erhielt im zweiten Wahlgang 44 Stimmen; nötig waren 42. Die AfD selbst hat 39 Sitze."
+    },
+    {
+      topic: "Märkte", type: "Fakt", story: 1,
+      q: "Wie veränderte sich der DAX laut dpa-AFX am Donnerstag, 10.12.2026, zum Handelsschluss?",
+      options: ["Minus 0,4 %", "Plus 1,4 %", "Minus 2,8 %", "Minus 1,43 %"],
       answer: 3,
-      explain: "Die Nonfarm Payrolls fielen überraschend um 6.000 Stellen, während Ökonomen ein Plus von rund 80.000 bis 90.000 erwartet hatten."
+      explain: "Der DAX schloss 1,43 % tiefer bei 25.605,05 Punkten und damit wieder unter der 26.000-Punkte-Marke."
     },
     {
-      topic: "Energie", type: "Zusammenhang", story: 15,
-      q: "Angenommen, Wind- und Sonnenenergie würden in den kommenden Tagen wieder einen deutlich höheren Anteil der deutschen Stromerzeugung liefern als am Wochenende. Was würde das laut der Logik der Berichte vom 3.–6.12.2026 am ehesten für den Börsenstrompreis bedeuten?",
-      options: ["Einen weiteren Anstieg auf neue Rekordwerte", "Eine automatische Erhöhung der Gasspeicher-Füllstände", "Eine weitere Entlastung gegenüber den zuletzt noch erhöhten Preisen", "Keinen Zusammenhang, da der Preis nur vom Gaspreis abhängt"],
-      answer: 2,
-      explain: "Der Rekordpreis vom 3.12. wird in den Berichten auf einen Einbruch der Windstromerzeugung zurückgeführt; ein höherer Anteil erneuerbarer Energien würde die Preise der Logik nach tendenziell weiter entlasten."
+      topic: "Wirtschaft", type: "Zusammenhang", story: 6,
+      q: "Angenommen, die EZB erhöht am 17.12. wie erwartet den Einlagensatz um 25 Basispunkte. Auf welchen Wert steigt er, wenn er zuvor bei 2,50 % lag?",
+      options: ["2,25 %", "2,75 %", "3,00 %", "2,50 % bleibt unverändert"],
+      answer: 1,
+      explain: "25 Basispunkte entsprechen 0,25 Prozentpunkten; aus 2,50 % würden damit 2,75 %."
     }
   ]
 };

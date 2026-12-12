@@ -2,16 +2,16 @@
 // Verweise: "e:ID" Erklärung, "n:ID" Zahl, "t:ID" Fachbegriff, "chain:ID" Kette, "s:N" Meldung Nr. N (ab 1).
 // Tags an Aussagen: fakt | einordnung | position | unbestaetigt
 window.EDITION = {
-  date: "2026-12-11",
-  dateLabel: "Freitag, 11. Dezember 2026",
-  updatedLabel: "Recherchestand 11.12.2026",
-  marketNote: "Diese Ausgabe entsteht am Freitagabend, 11.12.2026, nach Handelsschluss in Europa und den USA. DAX und Euro Stoxx 50 sind mit dem Xetra- bzw. Europa-Schlussstand vom Freitag angegeben, Dow, S&P 500 und Nasdaq mit den Schlussständen laut CNBC/Yahoo Finance. Bei Rendite zehnjähriger US-Staatsanleihen, Bund-Rendite, Gold, EUR/USD, Brent und Bitcoin weichen die Quellen je nach Anbieter und Zeitpunkt leicht voneinander ab; angegeben sind jeweils die am besten belegten Werte, Abweichungen sind vermerkt. Bitcoin handelt durchgehend.",
+  date: "2026-12-12",
+  dateLabel: "Samstag, 12. Dezember 2026",
+  updatedLabel: "Recherchestand 12.12.2026",
+  marketNote: "Diese Ausgabe entsteht am Samstag, 12.12.2026. Die Börsen sind am Wochenende geschlossen; alle Indexstände sind Schlussstände vom Freitag, 11.12.2026 (DAX/Xetra, Euro Stoxx 50, Dow, S&P 500, Nasdaq). Der Bitcoin-Wert vom Samstag stammt aus einer Börsenvorschau und ist nicht unabhängig bestätigt. Bei Rendite zehnjähriger US-Staatsanleihen, Bund-Rendite, Gold, EUR/USD, Brent und Bitcoin weichen die Quellen je nach Anbieter und Zeitpunkt leicht voneinander ab; angegeben sind jeweils die am besten belegten Werte, Abweichungen sind vermerkt. Bitcoin handelt durchgehend.",
 
   top: [
     { text: "Der DAX schloss am Freitag 1,13 % tiefer bei 25.315,60 Punkten und fiel zeitweise unter die 25.000-Punkte-Marke; für die Woche ergibt sich laut Handelsblatt ein Minus von rund 2,3 %. Berichte nennen Zinssorgen und Zweifel an der Finanzierung von KI-Projekten als Hintergründe.", ref: "s:1" },
     { text: "An der Wall Street erholten sich Nasdaq (+1,09 %) und S&P 500 (+0,28 %) am Freitag teilweise vom Ausverkauf des Vortags, der Dow Jones gab um 0,31 % nach; für die Woche stehen bei Dow und S&P 500 Verluste von mehr als 3 %.", ref: "s:2" },
     { text: "In Israel wählte die Knesset am Donnerstag Gadi Eisenkot mit 58 zu 50 Stimmen zum Ministerpräsidenten und löste damit Benjamin Netanjahu ab; zugleich nahm das US-Repräsentantenhaus mit 213 zu 208 eine nicht bindende Resolution zur Begrenzung des Iran-Kriegs an. Brent fiel am Freitag um rund 5 % auf etwa 85 Dollar.", ref: "s:9" },
-    { text: "Die EZB entscheidet am Donnerstag, 17.12., über die Zinsen: Alle 71 von Reuters befragten Ökonomen erwarten eine Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %.", ref: "s:6" }
+    { text: "Fed-Vertreterin Lisa Cook hält laut einem Bericht mindestens zwei bis drei weitere Zinserhöhungen für nötig; Christopher Waller hält weitere Erhöhungen für möglich. Die EZB entscheidet am Donnerstag, 17.12.; alle 71 von Reuters befragten Ökonomen erwarten eine Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %.", ref: "s:4" }
   ],
 
   strip: ["dax", "eurostoxx50", "sp500", "nasdaq", "dow", "eurusd", "ust10", "bund10", "gold", "brent", "bitcoin"],
@@ -114,7 +114,7 @@ window.EDITION = {
       source: { title: "CNBC: Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week", url: "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html" }
     },
     "eurusd": {
-      label: "EUR/USD", value: "ca. 1,082 $", change: "ca. +0,5 % ggü. Donnerstag (zuvor unter 1,08 $)", dir: "up", asof: "Fr 11.12.26, unterschiedliche Zeitpunkte", story: 3,
+      label: "EUR/USD", value: "ca. 1,079 bis 1,082 $", change: "Quellen uneinheitlich: ca. +0,5 % auf 1,082 $ (aktiencheck) bzw. 1,0791 $ am Freitagabend (severint)", dir: "up", asof: "Fr 11.12.26, unterschiedliche Zeitpunkte", story: 3,
       means: "Der Kurs sagt, wie viele US-Dollar ein Euro kostet. Steigt er, wird der Euro im Verhältnis zum Dollar mehr wert.",
       compare: [
         { label: "Quellenlage", text: "Eine Quelle nennt 1,0822 Dollar, eine andere 1,0777 Dollar; die Abweichung dürfte vom Zeitpunkt abhängen (unbestätigt)." }
@@ -132,7 +132,7 @@ window.EDITION = {
       source: { title: "aktiencheck.de: Wallstreet-Briefing – US-Dollar, Öl, Gold (11. Dezember 2026)", url: "https://aktiencheck.de/artikel/wallstreet-briefing-us-dollar-oel-gold-11-dezember-2026" }
     },
     "ust10": {
-      label: "Rendite 10J USA", value: "ca. 4,88 %", change: "ca. 4 Basispunkte niedriger als am Vortag (ca. 4,92 %)", dir: "down", asof: "Fr 11.12.26 (kein bestätigter Schlusswert)", story: 3,
+      label: "Rendite 10J USA", value: "ca. 4,88 %", change: "ca. 4 Basispunkte niedriger als am Vortag (ca. 4,92 %); Swingfolio nennt 4,883 % und im Wochenverlauf -13,9 Basispunkte (von 5,022 %)", dir: "down", asof: "Fr 11.12.26 (kein amtlich bestätigter Schlusswert)", story: 3,
       means: "Die Rendite zehnjähriger US-Staatsanleihen ist der Zins, den der Markt für zehn Jahre Leihe an den Staat verlangt. Sinkt sie, steigen die Kurse der Anleihen.",
       compare: [
         { label: "Quellenlage", text: "Yahoo Finance zeigt 4,883 %; CNBC schreibt von rund 4 Basispunkten Rückgang im frühen Handel. Ein bestätigter offizieller Schlusswert für den 11.12. lag nicht vor (unbestätigt). Am 9.12. lag die Rendite laut Treasury-Daten bei 4,92 %." }
@@ -169,7 +169,7 @@ window.EDITION = {
       source: { title: "ARIVA/dpa-AFX: Deutsche Anleihen – Kursgewinne, Aktienmarktschwäche stützt", url: "https://www.ariva.de/news/deutsche-anleihen-kursgewinne-aktienmarktschwaeche-stuetzt-12238371" }
     },
     "gold": {
-      label: "Gold", value: "ca. 3.720 bis 3.745 $/Unze", change: "Berichte uneinheitlich: ca. +1 % (aktiencheck) bzw. kaum verändert (Yahoo-Ticker)", dir: "flat", asof: "Fr 11.12.26, unterschiedliche Zeitpunkte", story: 3,
+      label: "Gold", value: "ca. 3.720 bis 3.745 $/Unze", change: "Berichte uneinheitlich: ca. +1 % (aktiencheck), kaum verändert (Yahoo-Ticker) bzw. -1,05 % beim Februar-Future (3.743,70 $, Swingfolio)", dir: "flat", asof: "Fr 11.12.26, unterschiedliche Zeitpunkte", story: 3,
       means: "Gold gilt vielen Anlegern als Wertspeicher. Der Preis in Dollar je Feinunze reagiert oft auf Zinsen, Dollar und Risikostimmung.",
       compare: [
         { label: "Quellenlage", text: "aktiencheck nennt rund 3.722 Dollar (+ rund 1 %), ein anderer Bericht 3.716 Dollar (+0,89 %), der Yahoo-Ticker 3.744,50 Dollar (-0,03 %), Eurasia Business News 3.726 Dollar. Die Angaben unterscheiden sich nach Zeitpunkt und Anbieter (unbestätigt)." }
@@ -187,7 +187,7 @@ window.EDITION = {
       source: { title: "wallstreet-online: Rohstoffpreise im Überblick – Goldpreis, Silberpreis, Ölpreis (11.12.2026)", url: "https://www.wallstreet-online.de/nachricht/21827594-rohstoffpreise-ueberblick-goldpreis-silberpreis-oelpreis-aktuell-rohstoffe-11-12-2026" }
     },
     "brent": {
-      label: "Brent", value: "ca. 85 $/Barrel", change: "ca. -5 % ggü. Donnerstagsschluss (90,18 $)", dir: "down", asof: "Fr 11.12.26, Nachmittag", story: 3,
+      label: "Brent", value: "ca. 84,77 $/Barrel", change: "ca. -5 bis -6 % ggü. Donnerstagsschluss (90,18 $); Woche laut Swingfolio -7,49 %", dir: "down", asof: "Fr 11.12.26, Handelsende (Februar-Kontrakt)", story: 3,
       means: "Brent ist die wichtigste europäische Rohöl-Sorte. Ihr Preis beeinflusst Benzin, Heizöl, Transportkosten und damit Inflation und Unternehmensgewinne.",
       compare: [
         { label: "Niveau", text: "Zeitweise fiel Brent laut dpa-AFX erstmals seit August unter 85 Dollar; seit Montag beträgt das Minus mehr als 6 %. Das Vorkriegsniveau lag laut einem Bericht bei etwa 72 Dollar." },
@@ -209,10 +209,11 @@ window.EDITION = {
       source: { title: "Börsen-Zeitung: Ölpreis fällt erstmals seit August unter 85 Dollar", url: "https://www.boersen-zeitung.de/kapitalmaerkte/oelpreis-faellt-erstmals-seit-august-unter-85-dollar" }
     },
     "bitcoin": {
-      label: "Bitcoin", value: "ca. 46.700 $", change: "ca. -1 bis -3 % in 24 Stunden je nach Quelle", dir: "down", asof: "Fr 11.12.26, unterschiedliche Zeitpunkte", story: 3,
+      label: "Bitcoin", value: "ca. 46.700 bis 48.100 $", change: "Fr: ca. -1 bis -3 % in 24 Stunden (ca. 46.700 $); Sa 12.12.: laut severint rund 48.086 $ (unbestätigt)", dir: "flat", asof: "Fr 11.12.26 / Sa 12.12.26, unterschiedliche Zeitpunkte", story: 3,
       means: "Bitcoin ist die größte Kryptowährung und handelt rund um die Uhr. Der Kurs schwankt stark und reagiert oft auf die allgemeine Risikostimmung.",
       compare: [
-        { label: "Quellenlage", text: "Fortune nennt 46.684,83 Dollar (8 Uhr US-Ostküste), Coinbase-Daten 46.635 Dollar (-3,1 %), CoinGecko 46.521 Dollar (-3,45 %), Binance 47.101 Dollar, der Yahoo-Ticker 46.712,54 Dollar (-1,3 %). Einen verlässlichen Schlusswert gibt es bei Bitcoin nicht." }
+        { label: "Samstag", text: "Eine Börsenvorschau (severint.net) nennt für Samstag, 12.12., rund 48.086 Dollar; ein zweiter Beleg liegt nicht vor, der Wert gilt als unbestätigt." },
+        { label: "Quellenlage Freitag", text: "Fortune nennt 46.684,83 Dollar (8 Uhr US-Ostküste), Coinbase-Daten 46.635 Dollar (-3,1 %), CoinGecko 46.521 Dollar (-3,45 %), Binance 47.101 Dollar, der Yahoo-Ticker 46.712,54 Dollar (-1,3 %). Einen verlässlichen Schlusswert gibt es bei Bitcoin nicht." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
@@ -312,6 +313,7 @@ window.EDITION = {
         { h: "Was geschah am Ölmarkt?", items: [
           { tag: "fakt", text: "Laut dpa-AFX (Börsen-Zeitung) kostete Brent am Freitagnachmittag rund 85,46 Dollar je Barrel, etwa 5 % weniger als am Vortag; WTI lag bei 78,13 Dollar (-4,5 %). Seit Montag beträgt das Minus bei Brent mehr als 6 %. Ein anderer Bericht nennt als Donnerstagsschluss 90,18 Dollar.",
             ask: [{ label: "Brent und WTI", ref: "e:brent-wti" }, { label: "Preisdetails", ref: "n:brent" }] },
+          { tag: "fakt", text: "Laut Swingfolio schloss WTI (Januar) am Freitag bei 77,20 Dollar (-5,75 %, Woche -7,16 %), Brent (Februar) bei 84,77 Dollar (Woche -7,49 %). severint nennt als Gründe Hoffnungen auf Entspannung im Iran-Konflikt sowie Sorgen um Lager und Nachfrage. Laut Goldesel wurde zudem ein Tanker beim Verlassen der Straße von Hormus laut UKMTO von einem unbekannten Geschoss getroffen, die Besatzung ist wohlauf." },
           { tag: "unbestaetigt", text: "Die Angaben zum Freitagskurs reichen von rund 83 Dollar (Yahoo) über 85,11 und 85,46 Dollar bis 88,32 Dollar (CNBC, spätere Phase); die Unterschiede dürften auf Zeitpunkt und Kontrakt zurückgehen." },
           { tag: "position", text: "Als Auslöser nennen Berichte die Hoffnung auf Entspannung im Iran-Krieg nach dem Regierungswechsel in Israel und der Resolution des US-Repräsentantenhauses (Meldung 9), Risikoaversion nach den Aktienverlusten und einen Überschuss-Ausblick (Bloomberg). Goldman Sachs erwartet laut dpa-AFX, dass die Golf-Rohölexporte im Dezember rund 98 % des Durchschnitts von 2025 erreichen.",
             ask: [{ label: "Warum bewegt Geopolitik den Ölpreis?", ref: "e:why-oil-up-geo" }, { label: "Hintergrund Iran/Israel", ref: "s:9" }] }
@@ -327,6 +329,7 @@ window.EDITION = {
         { h: "Gold und Bitcoin", items: [
           { tag: "fakt", text: "Gold kostete laut aktiencheck rund 3.722 Dollar je Feinunze (etwa +1 %), laut Yahoo-Ticker 3.744,50 Dollar (kaum verändert). Bitcoin lag laut Fortune bei 46.684,83 Dollar, laut Coinbase-Daten bei rund 46.635 Dollar (-3,1 % in 24 Stunden).",
             ask: [{ label: "Warum bewegt sich Gold?", ref: "e:gold-why" }, { label: "Was ist Bitcoin?", ref: "e:bitcoin-what" }] },
+          { tag: "unbestaetigt", text: "Für Samstag, 12.12., nennt eine Börsenvorschau (severint.net) Bitcoin bei rund 48.086 Dollar; der Euro lag laut derselben Quelle am Freitagabend bei etwa 1,0791 Dollar (andere Quellen: 1,082). Beides ist nicht unabhängig bestätigt." },
           { tag: "unbestaetigt", text: "Ein Bericht nennt Bitcoin bei 49.940 Dollar nach einem Minus von 6,8 %; dieser Artikel bezieht sich aber auf den Vortag. Ein verlässlicher Schlusskurs für den 11.12. liegt nicht vor." }
         ]},
         { h: "Was bedeutet das?", items: [
@@ -342,7 +345,9 @@ window.EDITION = {
         { title: "Bloomberg: Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout", url: "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout" },
         { title: "ARIVA/dpa-AFX: Deutsche Anleihen – Kursgewinne, Aktienmarktschwäche stützt", url: "https://www.ariva.de/news/deutsche-anleihen-kursgewinne-aktienmarktschwaeche-stuetzt-12238371" },
         { title: "aktiencheck.de: Wallstreet-Briefing – US-Dollar, Öl, Gold (11. Dezember 2026)", url: "https://aktiencheck.de/artikel/wallstreet-briefing-us-dollar-oel-gold-11-dezember-2026" },
-        { title: "Fortune: Current price of Bitcoin for December 11, 2026", url: "https://fortune.com/article/price-of-bitcoin-12-11-2026/" }
+        { title: "Fortune: Current price of Bitcoin for December 11, 2026", url: "https://fortune.com/article/price-of-bitcoin-12-11-2026/" },
+        { title: "Swingfolio: US Weekend Wrap 12 Dec 2026", url: "https://swingfolio.com/daily/us/2026-12-12/weekend" },
+        { title: "severint.net: Börsenmorgen, 12. Dezember 2026", url: "https://www.severint.net/2026/12/12/boersenmorgen-12-dezember-2026-ipos-ascend-smartnews-ausblick/" }
       ]
     },
     /* 4 WIRTSCHAFT: FED */
@@ -359,6 +364,8 @@ window.EDITION = {
           { tag: "position", text: "Austan Goolsbee (Chicago Fed) sagte laut CNBC und Reuters sinngemäß, die Inflation könne mehr Aggressivität erfordern und die Fed riskiere, hinter der Entwicklung zurückzubleiben; es sei möglich, dass sie bereits zu spät gewesen sei. Er stützte die Erhöhung, gab aber keine eigene Zinsprognose ab und wird 2027 stimmberechtigtes Mitglied.",
             ask: [{ label: "Warum erhöhen Zentralbanken Zinsen?", ref: "e:central-banks-why" }] },
           { tag: "position", text: "Laut Goolsbee sei die Nachfrage nach KI-Chips inzwischen ein größerer Inflationstreiber als Öl (Bloomingbit/Reuters, sinngemäß)." },
+          { tag: "position", text: "Lisa Cook hält laut einem FirstSquawk-Bericht (über Goldesel, 12.12.) mindestens zwei bis drei weitere Zinserhöhungen für nötig. Christopher Waller hält weitere Erhöhungen für möglich; eine Anhebung um 0,25 Punkte im Januar wäre für ihn gleichbedeutend mit einem größeren Schritt im Dezember. Eine KI-Korrektur sei „Teil des Kapitalismus“ (sinngemäß); seine größte Sorge seien die Engagements regulierter US-Banken in der KI-Finanzierung.",
+            ask: [{ label: "KI-Finanzierung", ref: "s:14" }, { label: "Zinsen und Aktien", ref: "e:rates-stocks" }] },
           { tag: "unbestaetigt", text: "Zu Christopher Wallers Haltung sind die Berichte widersprüchlich: Eine Quelle sagt, er habe vor dem Treffen eine mögliche Erhöhung um 0,5 Punkte erwogen und werbe für weitere Erhöhungen, eine andere, er habe die Viertelpunkt-Erhöhung als ausreichend verteidigt und zwei bis drei weitere Schritte 2027 erwähnt. Letzteres Detail steht nur in einer Quelle." }
         ]},
         { h: "Was sagen die Märkte dazu?", items: [
@@ -375,6 +382,7 @@ window.EDITION = {
       sources: [
         { title: "CNBC: Chicago Fed President Goolsbee worries that inflation is 'getting worse'", url: "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html" },
         { title: "Investing.com/Reuters: Fed may need to get more aggressive if inflation worsens, Goolsbee says", url: "https://investing.com/news/economy-news/fed-may-need-to-get-more-aggressive-if-inflation-worsens-goolsbeesays-5082447" },
+        { title: "Goldesel: Mittagsupdate 12.12. – Fed-Vertreter Cook und Waller bleiben hart, Shutdown abgewendet", url: "https://goldesel.de/artikel/mittagsupdate-12-12-fed-vertreter-cook-und-waller-bleiben-hart-shutdown-abgewendet-anthropic-kommt-in-den-nasdaq-100" },
         { title: "TLDR Daily News: Fed officials warn inflation worsens in services and AI sectors after rate hike", url: "https://tldrdailynews.com/news/business/economy/fed-officials-warn-inflation-worsens-in-services-and-ai-sectors-after-rate-hike-kgtlujde1c" },
         { title: "Yahoo Finance: Stock market today – Dow, S&P 500, Nasdaq post weekly losses", url: "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html" }
       ]
@@ -572,6 +580,7 @@ window.EDITION = {
         ]},
         { h: "Aktuelle Lage", items: [
           { tag: "fakt", text: "Laut einem Liveblog (L'essentiel) startete Russland am 10.12. ballistische Raketen auf Kiew und Dnipro, eine Brücke in Kiew wurde getroffen; zudem wird von einem russischen Angriff auf einen Stadtbus mit 20 Toten berichtet. Umgekehrt stieg die Zahl der Toten bei einem ukrainischen Angriff in Südrussland laut dem Liveblog auf 14." },
+          { tag: "position", text: "Nach einem Telefonat mit US-Präsident Trump unterstützt Selenskyj laut Goldesel (12.12.) die vorgeschlagene Feiertags-Waffenruhe; das Gespräch sei laut Axios schwierig verlaufen (Primärquelle nicht geprüft)." },
           { tag: "position", text: "Selenskyj unterstützt laut Liveblog eine Waffenruhe über die Weihnachtsfeiertage und wolle danach möglichst nicht zum Krieg zurückkehren. EU-Außenbeauftragte Kallas warnt laut Berichten davor, auf russische Forderungen nach Gesprächen über eine neue Sicherheitsarchitektur einzugehen, bevor ein Waffenstillstand steht." },
           { tag: "unbestaetigt", text: "Russland hat die Forderung nach einem Teil-Waffenstillstand für den Energiesektor laut einem älteren Bericht (Stand etwa Ende November) abgelehnt; eine aktuelle russische Antwort auf den EU-Entwurf liegt nicht vor. Der Entwurf kann bis zum Gipfel noch geändert werden." }
         ]},
@@ -711,6 +720,12 @@ window.EDITION = {
             ask: [{ label: "Zirkuläre Finanzierung", ref: "e:circular-financing" }, { label: "Hyperscaler erklärt", ref: "t:hyperscaler" }] },
           { tag: "position", text: "Kritiker fürchten laut TechCrunch, dass zirkuläre Finanzierung eine KI-Blase dramatisch platzen lassen könnte; Nvidia überdenke seine Rolle als finanzieller Rückhalt (sinngemäß)." }
         ]},
+        { h: "Neues vom Wochenende", items: [
+          { tag: "fakt", text: "Anthropic wird laut Goldesel (12.12.) zum 21. Dezember 2026 in den Nasdaq-100 aufgenommen, CoreWeave scheidet aus. Ein Bericht nennt J.P. Morgans Schätzung für den Kaufbedarf von Indexfonds mit rund 12,7 Milliarden Dollar; ein deutscher Bericht nennt dagegen den 18.12. als Wirksamkeitsdatum. Eine offizielle Nasdaq-Mitteilung lag nicht vor.",
+            ask: [{ label: "KI-Investitionen erklärt", ref: "e:ai-capex" }] },
+          { tag: "unbestaetigt", text: "OpenAI verfehlte laut WSJ im November in fast allen Bereichen die Umsatzziele für das vierte Quartal und peilt laut Business Insider einen Börsengang im ersten Halbjahr 2027 an (beides über Goldesel; Originalquellen nicht geprüft)." },
+          { tag: "fakt", text: "Laut Nvidias 10-Q betragen die maximalen Brutto-Garantien 118 Milliarden Dollar, davon 105 Milliarden Dollar für Kredite von SB Energy für ein Rechenzentrum in Ohio (über Goldesel)." }
+        ]},
         { h: "Wie reagierten die Märkte?", items: [
           { tag: "fakt", text: "Nvidia fiel am Donnerstag auf ein Tief, stieg am Freitag aber laut Benzinga im Vorhandel; die Aktie liegt laut Berichten rund die Hälfte unter dem Rekord vom 6.10. Neocloud-Werte wie CoreWeave und Nebius fielen laut CNBC den zweiten Tag in Folge. Oracle stieg laut Investing.com am Freitag um 3,1 %; die Quartalszahlen folgen am 14.12.",
             ask: [{ label: "Warum fällt die Nasdaq oft stärker?", ref: "chain:nasdaq-why" }, { label: "Aktien am Freitag", ref: "s:2" }] },
@@ -767,16 +782,15 @@ window.EDITION = {
   ],
 
   /* ─────────────── AKTUELLER ZUSAMMENHANG ─────────────── */
-  context: {
-    "index-move": { tag: "fakt", story: 1, text: "Der DAX verlor am Freitag 1,13 % auf 25.315,60 Punkte, der Euro Stoxx 50 0,74 % auf 6.075,43 Punkte; in den USA stiegen Nasdaq (+1,09 %) und S&P 500 (+0,28 %), der Dow fiel um 0,31 %." },
+  context: {    "index-move": { tag: "fakt", story: 1, text: "Der DAX verlor am Freitag 1,13 % auf 25.315,60 Punkte, der Euro Stoxx 50 0,74 % auf 6.075,43 Punkte; in den USA stiegen Nasdaq (+1,09 %) und S&P 500 (+0,28 %), der Dow fiel um 0,31 %." },
     "why-markets-move": { tag: "einordnung", story: 1, text: "Zinssorgen nach der Fed-Erhöhung und Zweifel an der Finanzierung von KI-Projekten belasteten laut Berichten die Börsen; ein fallender Ölpreis stützte laut dpa-AFX, trieb aber keine neuen Gewinne." },
     "rates-stocks": { tag: "einordnung", story: 4, text: "Anleger fürchten laut Yahoo Finance weitere Fed-Erhöhungen 2027; Marktbeobachter nennen höhere Zinsen als Belastung vor allem für Wachstums- und KI-Werte." },
     "yield-meaning": { tag: "fakt", story: 3, text: "Die Rendite zehnjähriger Bundesanleihen sank am Freitag auf rund 3,12 %, die zehnjähriger US-Staatsanleihen auf rund 4,88 %; dpa-AFX nennt Risikoaversion und sinkende Ölpreise als Hintergrund." },
     "gold-why": { tag: "fakt", story: 3, text: "Gold kostete am Freitag je nach Quelle rund 3.720 bis 3.745 Dollar je Unze; die Berichte zur Tagesveränderung (kaum verändert bis etwa +1 %) weichen ab." },
     "eurusd-meaning": { tag: "fakt", story: 3, text: "Der Euro stieg am Freitag um rund 0,5 % auf etwa 1,082 Dollar, nachdem er am Donnerstag unter 1,08 Dollar gefallen war." },
-    "bitcoin-what": { tag: "fakt", story: 3, text: "Bitcoin lag am Freitag je nach Quelle bei rund 46.500 bis 47.100 Dollar, nach einem Rückgang von rund 1 bis 3 % in 24 Stunden." },
+    "bitcoin-what": { tag: "fakt", story: 3, text: "Bitcoin lag am Freitag je nach Quelle bei rund 46.500 bis 47.100 Dollar, nach einem Rückgang von rund 1 bis 3 % in 24 Stunden; für Samstag nennt eine Börsenvorschau rund 48.086 Dollar (unbestätigt)." },
     "inflation-what": { tag: "fakt", story: 5, text: "Die US-Verbraucherpreise lagen im November 3,7 % über dem Vorjahr; es war der 69. Monat in Folge über dem Fed-Ziel von 2 %." },
-    "central-banks-why": { tag: "einordnung", story: 4, text: "Die Fed erhöhte am 9.12. die Zinsen auf 4,00 bis 4,25 %; Goolsbee sagte am Freitag, bei steigender Inflation könne mehr Aggressivität nötig sein." },
+    "central-banks-why": { tag: "einordnung", story: 4, text: "Die Fed erhöhte am 9.12. die Zinsen auf 4,00 bis 4,25 %; Goolsbee sagte am Freitag, bei steigender Inflation könne mehr Aggressivität nötig sein. Cook hält laut einem Bericht zwei bis drei weitere Erhöhungen für nötig." },
     "fed-hike": { tag: "fakt", story: 4, text: "Die Fed hob den Leitzins am 9.12. einstimmig um 0,25 Prozentpunkte auf 4,00 bis 4,25 % an; die Projektionen sehen zwei weitere Erhöhungen 2027 vor." },
     "ecb-hike": { tag: "fakt", story: 6, text: "Alle 71 von Reuters befragten Ökonomen erwarten am 17.12. eine EZB-Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %; die Geldmärkte preisen rund 91 % Wahrscheinlichkeit ein." },
     "why-oil-up-geo": { tag: "fakt", story: 9, text: "Brent fiel am Freitag um rund 5 % auf etwa 85 Dollar, den tiefsten Stand seit August; Berichte nennen den Regierungswechsel in Israel, die Iran-Resolution des US-Repräsentantenhauses und Risikoaversion." },

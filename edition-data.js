@@ -2,10 +2,10 @@
 // Verweise: "e:ID" Erklärung, "n:ID" Zahl, "t:ID" Fachbegriff, "chain:ID" Kette, "s:N" Meldung Nr. N (ab 1).
 // Tags an Aussagen: fakt | einordnung | position | unbestaetigt
 window.EDITION = {
-  date: "2026-12-12",
-  dateLabel: "Samstag, 12. Dezember 2026",
-  updatedLabel: "Recherchestand 12.12.2026",
-  marketNote: "Diese Ausgabe entsteht am Samstag, 12.12.2026. Die Börsen sind am Wochenende geschlossen; alle Indexstände sind Schlussstände vom Freitag, 11.12.2026 (DAX/Xetra, Euro Stoxx 50, Dow, S&P 500, Nasdaq). Der Bitcoin-Wert vom Samstag stammt aus einer Börsenvorschau und ist nicht unabhängig bestätigt. Bei Rendite zehnjähriger US-Staatsanleihen, Bund-Rendite, Gold, EUR/USD, Brent und Bitcoin weichen die Quellen je nach Anbieter und Zeitpunkt leicht voneinander ab; angegeben sind jeweils die am besten belegten Werte, Abweichungen sind vermerkt. Bitcoin handelt durchgehend.",
+  date: "2026-12-13",
+  dateLabel: "Sonntag, 13. Dezember 2026",
+  updatedLabel: "Recherchestand 13.12.2026",
+  marketNote: "Diese Ausgabe entsteht am Sonntag, 13.12.2026. Die Börsen sind am Wochenende geschlossen; alle Indexstände sind Schlussstände vom Freitag, 11.12.2026 (DAX/Xetra, Euro Stoxx 50, Dow, S&P 500, Nasdaq). Neue Handelsdaten gibt es erst am Montag. Der Bitcoin-Wert vom Samstag stammt aus einer Börsenvorschau und ist nicht unabhängig bestätigt. Bei Rendite zehnjähriger US-Staatsanleihen, Bund-Rendite, Gold, EUR/USD, Brent und Bitcoin weichen die Quellen je nach Anbieter und Zeitpunkt leicht voneinander ab; angegeben sind jeweils die am besten belegten Werte, Abweichungen sind vermerkt. Bitcoin handelt durchgehend.",
 
   top: [
     { text: "Der DAX schloss am Freitag 1,13 % tiefer bei 25.315,60 Punkten und fiel zeitweise unter die 25.000-Punkte-Marke; für die Woche ergibt sich laut Handelsblatt ein Minus von rund 2,3 %. Berichte nennen Zinssorgen und Zweifel an der Finanzierung von KI-Projekten als Hintergründe.", ref: "s:1" },

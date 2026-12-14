@@ -2,16 +2,16 @@
 // Verweise: "e:ID" Erklärung, "n:ID" Zahl, "t:ID" Fachbegriff, "chain:ID" Kette, "s:N" Meldung Nr. N (ab 1).
 // Tags an Aussagen: fakt | einordnung | position | unbestaetigt
 window.EDITION = {
-  date: "2026-12-13",
-  dateLabel: "Sonntag, 13. Dezember 2026",
-  updatedLabel: "Recherchestand 13.12.2026",
-  marketNote: "Diese Ausgabe entsteht am Sonntag, 13.12.2026. Die Börsen sind am Wochenende geschlossen; alle Indexstände sind Schlussstände vom Freitag, 11.12.2026 (DAX/Xetra, Euro Stoxx 50, Dow, S&P 500, Nasdaq). Neue Handelsdaten gibt es erst am Montag. Der Bitcoin-Wert vom Samstag stammt aus einer Börsenvorschau und ist nicht unabhängig bestätigt. Bei Rendite zehnjähriger US-Staatsanleihen, Bund-Rendite, Gold, EUR/USD, Brent und Bitcoin weichen die Quellen je nach Anbieter und Zeitpunkt leicht voneinander ab; angegeben sind jeweils die am besten belegten Werte, Abweichungen sind vermerkt. Bitcoin handelt durchgehend.",
+  date: "2026-12-14",
+  dateLabel: "Montag, 14. Dezember 2026",
+  updatedLabel: "Recherchestand 14.12.2026",
+  marketNote: "Diese Ausgabe entsteht am Montagmorgen, 14.12.2026, vor Handelsbeginn in Europa. Zu Montagskursen lag bei der Recherche kein belastbarer Bericht vor; alle Indexstände sind daher Schlussstände vom Freitag, 11.12.2026 (DAX/Xetra, Euro Stoxx 50, Dow, S&P 500, Nasdaq). Der Bitcoin-Wert vom Samstag stammt aus einer Quelle (Kalshi-Bericht, 08:00 UTC) und ist nicht unabhängig bestätigt. Bei Rendite zehnjähriger US-Staatsanleihen, Bund-Rendite, Gold, EUR/USD, Brent und Bitcoin weichen die Quellen je nach Anbieter und Zeitpunkt leicht voneinander ab; angegeben sind jeweils die am besten belegten Werte, Abweichungen sind vermerkt. Bitcoin handelt durchgehend.",
 
   top: [
-    { text: "Der DAX schloss am Freitag 1,13 % tiefer bei 25.315,60 Punkten und fiel zeitweise unter die 25.000-Punkte-Marke; für die Woche ergibt sich laut Handelsblatt ein Minus von rund 2,3 %. Berichte nennen Zinssorgen und Zweifel an der Finanzierung von KI-Projekten als Hintergründe.", ref: "s:1" },
-    { text: "An der Wall Street erholten sich Nasdaq (+1,09 %) und S&P 500 (+0,28 %) am Freitag teilweise vom Ausverkauf des Vortags, der Dow Jones gab um 0,31 % nach; für die Woche stehen bei Dow und S&P 500 Verluste von mehr als 3 %.", ref: "s:2" },
-    { text: "In Israel wählte die Knesset am Donnerstag Gadi Eisenkot mit 58 zu 50 Stimmen zum Ministerpräsidenten und löste damit Benjamin Netanjahu ab; zugleich nahm das US-Repräsentantenhaus mit 213 zu 208 eine nicht bindende Resolution zur Begrenzung des Iran-Kriegs an. Brent fiel am Freitag um rund 5 % auf etwa 85 Dollar.", ref: "s:9" },
-    { text: "Fed-Vertreterin Lisa Cook hält laut einem Bericht mindestens zwei bis drei weitere Zinserhöhungen für nötig; Christopher Waller hält weitere Erhöhungen für möglich. Die EZB entscheidet am Donnerstag, 17.12.; alle 71 von Reuters befragten Ökonomen erwarten eine Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %.", ref: "s:4" }
+    { text: "Zum Wochenstart steht der DAX nach dem Freitagsschluss bei 25.315,60 Punkten (-1,13 %, Wochenminus rund 2,3 %); ms-aktuell nennt eine Woche mit mehreren Notenbankentscheidungen, darunter die der EZB am Donnerstag, 17.12. Berichte nennen Zinssorgen und Zweifel an der Finanzierung von KI-Projekten als Hintergründe der Verluste.", ref: "s:1" },
+    { text: "Im Ukraine-Krieg sagte US-Präsident Trump am Freitag, Russland habe Feiertags-Waffenruhen vom 31.12. bis 2.1. und vom 6. bis 8.1. zugestimmt; Selenskyj unterstützt den Vorschlag, eine Ausweitung auf den 24. bis 26.12. wird laut Axios noch geprüft. Eine Bestätigung aus Moskau ist in den geprüften Quellen nicht belegt.", ref: "s:10" },
+    { text: "An der Wall Street erholten sich Nasdaq (+1,09 %) und S&P 500 (+0,28 %) am Freitag teilweise vom Ausverkauf des Vortags, der Dow Jones gab um 0,31 % nach; für die Woche stehen bei Dow und S&P 500 Verluste von mehr als 3 %. Brent fiel am Freitag um rund 5 % auf etwa 85 Dollar.", ref: "s:2" },
+    { text: "Die EZB entscheidet am Donnerstag, 17.12.; alle 71 von Reuters befragten Ökonomen erwarten eine Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %. Bei der Bank of England am selben Tag erwarteten in einer Reuters-Umfrage 30 von 56 Ökonomen unveränderte 4,00 %, 26 eine Erhöhung.", ref: "s:6" }
   ],
 
   strip: ["dax", "eurostoxx50", "sp500", "nasdaq", "dow", "eurusd", "ust10", "bund10", "gold", "brent", "bitcoin"],
@@ -209,7 +209,7 @@ window.EDITION = {
       source: { title: "Börsen-Zeitung: Ölpreis fällt erstmals seit August unter 85 Dollar", url: "https://www.boersen-zeitung.de/kapitalmaerkte/oelpreis-faellt-erstmals-seit-august-unter-85-dollar" }
     },
     "bitcoin": {
-      label: "Bitcoin", value: "ca. 46.700 bis 48.100 $", change: "Fr: ca. -1 bis -3 % in 24 Stunden (ca. 46.700 $); Sa 12.12.: laut severint rund 48.086 $ (unbestätigt)", dir: "flat", asof: "Fr 11.12.26 / Sa 12.12.26, unterschiedliche Zeitpunkte", story: 3,
+      label: "Bitcoin", value: "ca. 46.700 bis 48.100 $", change: "Fr: ca. -1 bis -3 % in 24 Stunden (ca. 46.700 $); Sa 12.12.: laut severint rund 48.086 $, laut Kalshi-Bericht (08:00 UTC) rund 47.474 $ (beides unbestätigt); Pandaforecast: 47.765 $", dir: "flat", asof: "Fr 11.12.26 / Sa 12.12.26, unterschiedliche Zeitpunkte", story: 3,
       means: "Bitcoin ist die größte Kryptowährung und handelt rund um die Uhr. Der Kurs schwankt stark und reagiert oft auf die allgemeine Risikostimmung.",
       compare: [
         { label: "Samstag", text: "Eine Börsenvorschau (severint.net) nennt für Samstag, 12.12., rund 48.086 Dollar; ein zweiter Beleg liegt nicht vor, der Wert gilt als unbestätigt." },
@@ -254,6 +254,11 @@ window.EDITION = {
             ask: [{ label: "Wie wirken Ölpreise auf Aktien?", ref: "e:oil-stocks" }] },
           { tag: "fakt", text: "Aktiencheck nennt Symrise als defensiven Wert, der sich gut hielt; BMW und MTU zählten am Donnerstag zu den Gewinnern. Eine belastbare Gesamtliste der Gewinner und Verlierer für Freitag lag in den Quellen nicht vor." }
         ]},
+        { h: "Was steht zum Wochenstart an?", items: [
+          { tag: "fakt", text: "Laut ms-aktuell (Wochenausblick vom 12.12.) folgt auf die Kursverluste eine ereignisreiche Woche mit mehreren Notenbankentscheidungen; der wichtigste Termin für den DAX ist die EZB-Entscheidung am Donnerstag, 17.12., um 14:15 Uhr. Auch die Bank of England entscheidet in dieser Woche, für Montag nennt die Terminliste Quartalszahlen von Micron.",
+            ask: [{ label: "EZB und Bank of England", ref: "s:6" }] },
+          { tag: "unbestaetigt", text: "Zu den Terminen der KI-Quartalszahlen widersprechen sich die Quellen: ms-aktuell nennt Micron am Montag, ein Forex.com-Ausblick nennt Micron am 17.12. Ein Montagsstand des DAX lag bei der Recherche nicht vor." }
+        ]},
         { h: "Was bedeutet das?", items: [
           { tag: "einordnung", text: "Die Verluste fielen am Freitag geringer aus als zwischenzeitlich, weil sich die US-Börsen erholten. Ob sich daraus eine Tendenz ergibt, ist offen. Dies ist keine Anlageberatung." }
         ]}
@@ -265,7 +270,8 @@ window.EDITION = {
         { title: "ad-hoc-news: Dax fällt 1,1 Prozent und schließt bei 25.315,6 Punkten", url: "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-faellt-1-1-prozent-und-schliesst-bei-25-315-6-punkten/70666281" },
         { title: "Handelsblatt: Dax aktuell – Dax schließt im Minus", url: "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-autowerte-legen-zu/100277000.html" },
         { title: "ARIVA/dpa-AFX: ROUNDUP Aktien Europa Schluss – Verluste verringert dank Erholung in den USA", url: "https://www.ariva.de/news/roundup-aktien-europa-schluss-verluste-verringert-dank-12239026" },
-        { title: "aktiencheck.de: DAX-Analyse am Mittag – Erst unter 25.000 Punkte, dann die Gegenwehr", url: "https://aktiencheck.de/artikel/dax-analyse-am-mittag-deutsche-bank-siemens-volkswagen-symrise-2026-12-11" }
+        { title: "aktiencheck.de: DAX-Analyse am Mittag – Erst unter 25.000 Punkte, dann die Gegenwehr", url: "https://aktiencheck.de/artikel/dax-analyse-am-mittag-deutsche-bank-siemens-volkswagen-symrise-2026-12-11" },
+        { title: "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen (12.12.2026)", url: "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/" }
       ]
     },
     /* 2 MÄRKTE: US-INDIZES */
@@ -420,7 +426,7 @@ window.EDITION = {
     /* 6 WIRTSCHAFT: EZB */
     {
       id: "wirtschaft-ezb-sitzung-17-dezember-12-11", cats: ["economy"], when: "EZB-Zinsentscheidung Do 17.12.2026, 14:15 Uhr · Stand Erwartungen 11.12.2026",
-      headline: "EZB-Sitzung am 17. Dezember: Alle 71 befragten Ökonomen erwarten Anhebung des Einlagensatzes auf 2,75 Prozent",
+      headline: "EZB-Sitzung am 17. Dezember: Alle 71 befragten Ökonomen erwarten Anhebung auf 2,75 Prozent – Bank of England am selben Tag mit offener Erwartung",
       sec30: "Die EZB gibt ihre Zinsentscheidung am Donnerstag, 17.12.2026, um 14:15 Uhr bekannt. Alle 71 von Reuters befragten Ökonomen erwarten eine Erhöhung des Einlagensatzes um 0,25 Punkte von 2,50 % auf 2,75 %; die Geldmärkte preisen laut LSEG rund 91 % Wahrscheinlichkeit ein. Lagarde scheidet laut Berichten zum 7.2.2027 aus.",
       blocks: [
         { h: "Was wird erwartet?", items: [
@@ -435,6 +441,12 @@ window.EDITION = {
           { tag: "fakt", text: "Lagarde scheidet laut cash-online zum 7. Februar 2027 vorzeitig aus. Die Botschafter der Euro-Staaten haben sich auf Pablo Hernández de Cos als Nachfolger verständigt; die endgültige Ernennung steht beim EU-Gipfel im Dezember an." },
           { tag: "unbestaetigt", text: "Quellen nennen teils den 16.12. als Sitzungstag des EZB-Rats, teils den 17.12. als Entscheidungstag; die Zinsentscheidung wird am 17.12. veröffentlicht." }
         ]},
+        { h: "Was wird bei der Bank of England erwartet?", items: [
+          { tag: "fakt", text: "In einer Reuters-Umfrage vom 8. bis 10.12. (über FXStreet) erwarteten 30 von 56 Ökonomen, dass die Bank of England den Leitzins am 17.12. bei 4,00 % belässt; 26 erwarteten eine Erhöhung um 0,25 Punkte. Die Inflation in Großbritannien lag laut derselben Quelle im Oktober bei 3,6 %.",
+            ask: [{ label: "Warum erhöhen Zentralbanken Zinsen?", ref: "e:central-banks-why" }] },
+          { tag: "position", text: "Capital Economics, Standard Chartered und UBS erwarten laut Berichten eine Erhöhung auf 4,25 % am 17.12. (Capital Economics: andernfalls im Februar)." },
+          { tag: "unbestaetigt", text: "Ein weiterer Bericht nennt, 64 von 65 Reuters-befragten Ökonomen erwarteten unveränderte Zinsen im Dezember; Datum und Zusammenhang dieser Umfrage sind nicht eindeutig, sie widerspricht der Umfrage vom 8. bis 10.12." }
+        ]},
         { h: "Was bedeutet das?", items: [
           { tag: "einordnung", text: "Ein sinkender Ölpreis könnte laut dpa-AFX die Inflationsgefahren verringern und weitere Erhöhungen 2027 weniger wahrscheinlich machen; eine weitere im März gilt noch als wahrscheinlich. Die Bund-Rendite sank am Freitag auf rund 3,12 %.",
             ask: [{ label: "Bund-Rendite", ref: "n:bund10" }, { label: "Ölpreis", ref: "s:3" }] }
@@ -447,7 +459,8 @@ window.EDITION = {
         { title: "aktiencheck.de: EZB-Sitzung am 17. Dezember – Alle 71 befragten Ökonomen erwarten 2,75 Prozent", url: "https://aktiencheck.de/artikel/ezb-sitzung-am-17-dezember-alle-71-befragten-oekonomen-erwarten-275-prozent" },
         { title: "aktiencheck.de: EZB-Zinsentscheid im Dezember – 91 Prozent eingepreist, Lagarde-Nachfolge steht", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-im-dezember-91-prozent-eingepreist-lagarde-nachfolge-steht-wie" },
         { title: "cash-online: Lagardes vorzeitiger Rückzug – Wer die EZB künftig führen soll", url: "https://www.cash-online.de/a/lagardes-vorzeitiger-rueckzug-wer-die-ezb-kuenftig-fuehren-soll-731983/" },
-        { title: "Aktien.news: EZB-Chefin Lagarde – Inflation bleibt hoch, wenig Anlass zur Änderung des Zinspfads", url: "https://www.aktien.news/ezb-chefin-lagarde-inflation-bleibt-hoch-wenig-anlass-zur-anderung-des-zinspfads" }
+        { title: "Aktien.news: EZB-Chefin Lagarde – Inflation bleibt hoch, wenig Anlass zur Änderung des Zinspfads", url: "https://www.aktien.news/ezb-chefin-lagarde-inflation-bleibt-hoch-wenig-anlass-zur-anderung-des-zinspfads" },
+        { title: "FXStreet/Reuters: Poll – BoE rates on hold at 4% favored by economists", url: "https://www.fxstreet.com/news//poll-boe-rates-hold-at-4-favored-by-economists-reuters-202612101604" }
       ]
     },
     /* 7 DEUTSCHLAND: HAUSHALT 2027 */
@@ -470,7 +483,9 @@ window.EDITION = {
           { tag: "position", text: "Finanzminister Lars Klingbeil (SPD) verteidigt die Kreditaufnahme laut ZDF heute damit, dass sie vor allem in Verteidigung, Schiene und Kitas fließe; 2027 müsse ein Jahr der privaten Investitionen werden. Die Koalition musste laut ZDF eine anfängliche Lücke von 34 Milliarden Euro schließen." }
         ]},
         { h: "Wer kritisiert den Haushalt und womit?", items: [
-          { tag: "position", text: "Ines Schwerdtner (Die Linke) sagte laut ZDF heute, die Regierung rede ständig über Notlagen und Krieg, während Menschen jeden Monat mit knappem Geld kämpften. Der Ökonom Gabriel Felbermayr (Wirtschaftsweiser) nannte den Haushalt laut ZDF ein kurzfristiges Flickwerk ohne langfristige Perspektive und warnte vor Vertrauensverlust (sinngemäß)." }
+          { tag: "position", text: "Ines Schwerdtner (Die Linke) sagte laut ZDF heute, die Regierung rede ständig über Notlagen und Krieg, während Menschen jeden Monat mit knappem Geld kämpften. Der Ökonom Gabriel Felbermayr (Wirtschaftsweiser) nannte den Haushalt laut ZDF ein kurzfristiges Flickwerk ohne langfristige Perspektive und warnte vor Vertrauensverlust (sinngemäß)." },
+          { tag: "position", text: "Anja Piel, Vorsitzende des Bundesvorstands der Deutschen Rentenversicherung Bund, kritisierte laut buerger-geld.org am 3.12., der Bund entlaste mit der Kürzung des Rentenzuschusses seinen Haushalt zulasten der Beitragszahler (sinngemäß). Laut derselben Quelle bleibt der Beitragssatz 2027 bei 18,6 %; die Prognose von 19,8 % für 2028 ist eine Rechengröße und keine beschlossene Erhöhung, bestehende Renten sinken wegen der Kürzung nicht.",
+            ask: [{ label: "Rentensystem Grundlagen", ref: "e:rente-basics" }] }
         ]},
         { h: "Welche Auswirkungen werden diskutiert?", items: [
           { tag:"position", text: "Klingbeil warnte laut ZDF, der Haushalt 2028 werde noch schwieriger; die SPD-Fraktion schlug Subventionskürzungen von 10 Milliarden Euro vor. Eine Einkommensteuerreform ist wegen Differenzen zwischen Union und SPD noch nicht vereinbart.",
@@ -484,7 +499,8 @@ window.EDITION = {
       sources: [
         { title: "ZDFheute: 556 Milliarden Euro – Bundestag beschließt Haushalt 2027", url: "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html" },
         { title: "Handelsblatt: Neuverschuldung – Bundestag beschließt Haushalt für 2027", url: "https://www.handelsblatt.com/politik/deutschland/neuverschuldung-bundestag-beschliesst-haushalt-fuer-2027/100273330.html" },
-        { title: "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026", url: "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html" }
+        { title: "Bundesrat: Ausblick auf die Plenarsitzung am 18. Dezember 2026", url: "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html" },
+        { title: "buerger-geld.org: Rentenzuschuss 2027 – Bundestag beschließt Kürzung um drei Milliarden", url: "https://www.buerger-geld.org/news/rente/rentenzuschuss-2027-bundestag-beschliesst-kuerzung-um-drei-milliarden-beitragsprognose-fuer-2028-steigt-auf-198-prozent/" }
       ]
     },
     /* 8 DEUTSCHLAND: RENTE */
@@ -545,6 +561,7 @@ window.EDITION = {
           { tag: "unbestaetigt", text: "Ob der Senat noch vor Fristablauf abstimmt oder es zu einer kurzen Unterbrechung der Finanzierung kommt, ist in den Quellen widersprüchlich." }
         ]},
         { h: "Historischer Hintergrund", items: [
+          { tag: "unbestaetigt", text: "Ynet berichtete, Netanjahu habe Eisenkot vor dem Regierungswechsel um Unterstützung für einen sofortigen Schlag gegen den Iran gebeten, Eisenkot habe abgelehnt; Netanjahus Büro nannte diese Darstellung laut Bericht „völlig falsch“. Laut Channel 13 sah die Armeeführung keinen akuten Bedarf für einen Angriff. Trump sagte laut Berichten, er habe keine neuen Angriffe genehmigt. Die Darstellungen widersprechen sich und sind nicht unabhängig bestätigt." },
           { tag: "fakt", text: "Laut Berichten hatten beide Kammern bereits im Juni eine Kriegsbefugnis-Resolution zum Iran verabschiedet (Senat 50 zu 48 am 23.6.); die Regierung hält das War Powers Resolution von 1973 laut Berichten für verfassungswidrig. Der Senat lehnte im November eine vom Haus beschlossene Resolution ab." }
         ]},
         { h: "Wirtschaftliche Auswirkungen", items: [
@@ -560,15 +577,15 @@ window.EDITION = {
         { title: "Bloomberg: Israel's Eisenkot unseats Netanyahu after hard-fought vote", url: "https://www.bloomberg.com/news/articles/2026-12-10/israel-s-eisenkot-unseats-netanyahu-after-hard-fought-vote" },
         { title: "Haaretz: Eisenkot becomes Israel's 15th Prime Minister", url: "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000" },
         { title: "CNBC: U.S. House advances resolution to halt Iran war as government shutdown looms", url: "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html" },
-        { title: "CBS News: Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump", url: "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/" },
+        { title: "Ynet: Netanyahu sought Eisenkot's backing for immediate Iran strike, but was rebuffed", url: "https://www.ynetnews.com/article/bjorn09y7g" },
         { title: "Times of Israel: Netanyahu says he will back operations against Iran even from the opposition", url: "https://www.timesofisrael.com/liveblog_entry/netanyahu-says-he-will-back-operations-against-iran-even-from-the-opposition/" }
       ]
     },
     /* 10 INTERNATIONAL: UKRAINE */
     {
-      id: "international-ukraine-eu-gipfel-energie-waffenstillstand-12-11", cats: ["world", "geo"], when: "Stand 10./11.12.2026 · EU-Gipfel 17./18.12.2026",
-      headline: "Ukraine-Krieg: EU-Entwurf für Gipfel schlägt Energie-Waffenstillstand vor – Selenskyj unterstützt Weihnachtswaffenruhe",
-      sec30: "Laut Entwurf der Gipfelschlussfolgerungen will die EU Russland beim Gipfel am 17./18.12. auffordern, als ersten Schritt einen Energie-Waffenstillstand und sicheren Durchgang für zivile Schiffe im Schwarzen Meer zuzusagen. Eine Zusage Russlands liegt nicht vor. Selenskyj unterstützt laut einem Liveblog eine Waffenruhe über die Weihnachtsfeiertage; die Angriffe gingen am 10.12. weiter.",
+      id: "international-ukraine-eu-gipfel-energie-waffenstillstand-12-11", cats: ["world", "geo"], when: "Stand 10. bis 12.12.2026 · EU-Gipfel 17./18.12.2026",
+      headline: "Ukraine-Krieg: Trump nennt Zusage Russlands zu Feiertags-Waffenruhen – EU-Entwurf für Gipfel schlägt Energie-Waffenstillstand vor",
+      sec30: "Trump sagte am Freitag, Putin habe zwei befristeten Waffenruhen (31.12. bis 2.1. und 6. bis 8.1.) und einem Gefangenenaustausch zugestimmt; Selenskyj unterstützt den Vorschlag, eine dritte Phase vom 24. bis 26.12. wird laut Axios noch geprüft. Der Entwurf der EU-Gipfelschlussfolgerungen (17./18.12.) nennt einen Energie-Waffenstillstand als ersten Schritt. Eine eigene Bestätigung Moskaus lag in den geprüften Quellen nicht vor; die Angriffe gingen zuletzt weiter.",
       blocks: [
         { h: "Warum ist das wichtig?", items: [
           { tag: "einordnung", text: "Angriffe auf Energieinfrastruktur treffen im Winter die Versorgung der Zivilbevölkerung und beeinflussen Gas- und Strompreise in Europa. Ein Energie-Waffenstillstand wäre ein begrenzter erster Schritt, kein Friedensabkommen." }
@@ -580,6 +597,10 @@ window.EDITION = {
         ]},
         { h: "Aktuelle Lage", items: [
           { tag: "fakt", text: "Laut einem Liveblog (L'essentiel) startete Russland am 10.12. ballistische Raketen auf Kiew und Dnipro, eine Brücke in Kiew wurde getroffen; zudem wird von einem russischen Angriff auf einen Stadtbus mit 20 Toten berichtet. Umgekehrt stieg die Zahl der Toten bei einem ukrainischen Angriff in Südrussland laut dem Liveblog auf 14." },
+          { tag: "position", text: "Laut Euronews sagte Trump am Freitag, Wladimir Putin habe zwei befristeten Feiertags-Waffenruhen (31.12. bis 2.1. und 6. bis 8.1.) und einem umfassenden Gefangenenaustausch zugestimmt. Laut Axios (über Euronews) prüft Putin eine Ausweitung auf den 24. bis 26.12. noch und will dazu das Militärkommando konsultieren. Ratspräsident António Costa begrüßte die Aussicht und lud Selenskyj für Donnerstag zu einem Treffen mit Ursula von der Leyen nach Brüssel ein.",
+            ask: [{ label: "Energie und Gas", ref: "s:15" }] },
+          { tag: "fakt", text: "Laut Euronews wurden bei russischen Angriffen auf Busse in Saporischschja am Freitag 27 Menschen getötet und mehr als 70 verletzt; die Ukraine griff ihrerseits russische Rüstungsbetriebe an, darunter in Weliki Nowgorod und im Gebiet Orjol. Laut dem Bericht fehlen der ukrainischen Luftabwehr Patriot-Abfangraketen." },
+          { tag: "unbestaetigt", text: "Euronews verweist auf einen Beitrag vom 14.12., wonach das russische Verteidigungsministerium die Waffenruhe bestätigt habe; der Inhalt konnte nicht geprüft werden, eine eigene Suche fand keine solche Meldung. Ob und in welchem Umfang Russland zugestimmt hat, ist daher offen." },
           { tag: "position", text: "Nach einem Telefonat mit US-Präsident Trump unterstützt Selenskyj laut Goldesel (12.12.) die vorgeschlagene Feiertags-Waffenruhe; das Gespräch sei laut Axios schwierig verlaufen (Primärquelle nicht geprüft)." },
           { tag: "position", text: "Selenskyj unterstützt laut Liveblog eine Waffenruhe über die Weihnachtsfeiertage und wolle danach möglichst nicht zum Krieg zurückkehren. EU-Außenbeauftragte Kallas warnt laut Berichten davor, auf russische Forderungen nach Gesprächen über eine neue Sicherheitsarchitektur einzugehen, bevor ein Waffenstillstand steht." },
           { tag: "unbestaetigt", text: "Russland hat die Forderung nach einem Teil-Waffenstillstand für den Energiesektor laut einem älteren Bericht (Stand etwa Ende November) abgelehnt; eine aktuelle russische Antwort auf den EU-Entwurf liegt nicht vor. Der Entwurf kann bis zum Gipfel noch geändert werden." }
@@ -596,6 +617,8 @@ window.EDITION = {
       terms: ["ttf"],
       followups: ["e:gas-ttf", "e:energy-germany", "e:nato-target"],
       sources: [
+        { title: "Euronews: EU unterstützt Weihnachts-Waffenruhe in der Ukraine (12.12.2026)", url: "https://de.euronews.com/2026/12/12/eu-unterstutzt-weihnachts-waffenruhe-ukraine-russland" },
+        { title: "Evropeiska Pravda/Eurointegration: EU leaders to propose energy ceasefire as first step towards ending Russia's war against Ukraine", url: "https://www.eurointegration.com.ua/eng/news/2026/12/8/7251642/" },
         { title: "aktiencheck.de: Energie-Waffenstillstand – Was die EU vor dem Gipfel Russland anbieten will", url: "https://aktiencheck.de/artikel/energie-waffenstillstand-eu-gipfel-russland-ukraine-rheinmetall-aktie" },
         { title: "aktiencheck.de: Ukraine-Gespräche – Brüssel lässt die Waffenstillstands-Bedingung fallen", url: "https://aktiencheck.de/artikel/ukraine-gespraeche-bruessel-laesst-die-waffenstillstands-bedingung-fallen-was" },
         { title: "L'essentiel: Ukraine-Krieg – Selenskyj unterstützt Waffenruhe über die Weihnachtsfeiertage", url: "https://www.lessentiel.lu/de/story/ukraine-krieg-selenskyj-unterstuetzt-waffenruhe-ueber-die-weihnachtsfeiertage-240655635662" }
@@ -687,7 +710,8 @@ window.EDITION = {
         { h: "Was steht als Nächstes an?", items: [
           { tag: "fakt", text: "Die Q4-Angebote von je etwa 5 % der Anteile enden bei HLEND am 9.12., Oaktree am 11.12., Apollo am 14.12., Ares am 18.12., Goldman Sachs am 22.12. und den beiden Blue-Owl-Fonds am 31.12. BCRED meldete für Q4 rund 9 % Anträge (rund 55 % Erfüllung). Ab 2027/2028 laufen laut J.P. Morgan mehr BDC-Kredite aus („Maturity Wall“): bis Ende 2028 etwa 22 % (AltsWire-Berechnung).",
             ask: [{ label: "Was ist NAV?", ref: "t:nav" }] },
-          { tag: "unbestaetigt", text: "Die Ergebnisse der Q4-Fenster (HLEND, Oaktree, Apollo, Ares, Goldman Sachs, Blue Owl) lagen bis zum Redaktionsschluss nicht vor." }
+          { tag: "fakt", text: "Laut Gulf Times (Bericht zu Blackstone BCRED) sanken die Rückgabeanträge im Q4-Angebot; ein Teil davon waren Wiedereinreichungen von Anlegern, deren frühere Anträge nur teilweise erfüllt wurden. Evercore-Analysten sehen laut Bericht die schwachen Neuzuflüsse als größeres Problem als die Abflüsse. Laut Robert A. Stanger fiel das Fundraising privater Kreditfonds für Privatanleger bis Oktober um 49 % auf 46,5 Milliarden Dollar." },
+          { tag: "unbestaetigt", text: "Die Ergebnisse der Q4-Fenster (HLEND, Oaktree, Apollo, Ares, Goldman Sachs, Blue Owl) lagen bis zum Redaktionsschluss nicht vor; das Apollo-Fenster endet laut Zeitplan am 14.12. Blue Owl wies laut einem Bericht Meldungen zurück, Rückgaben gestoppt zu haben." }
         ]},
         { h: "Private Equity: GTCR und Global Payments", items: [
           { tag: "fakt", text: "Laut Reuters (24.11., über PYMNTS) führen Blackstone, Warburg Pincus und Apollo Gespräche, GTCR bei der Finanzierung einer möglichen Übernahme (Take-Private) von Global Payments im Wert von rund 50 Milliarden Dollar (laut Bloomberg inkl. Schulden) zu unterstützen. GTCR hält rund 16 % an Global Payments.",
@@ -700,6 +724,7 @@ window.EDITION = {
       followups: ["e:private-credit-what", "e:redemption-limits", "e:software-ai-loans"],
       sources: [
         { title: "AltsWire: J.P. Morgan says BDC retail stress is easing as Q3 requests still top caps", url: "https://altswire.com/nontraded-bdc-redemptions-jp-morgan-outlook/" },
+        { title: "Gulf Times: Blackstone's $75bn private credit fund sees redemption requests dip, new sales lag", url: "https://www.gulf-times.com/article/739551/business/blackstones-75bn-private-credit-fund-sees-redemption-requests-dip-new-sales-lag" },
         { title: "PYMNTS: Blackstone leads talks to back GTCR's $50 billion Global Payments deal", url: "https://www.pymnts.com/news/acquiring/2026/blackstone-warburg-pincus-and-apollo-weigh-backing-50-billion-global-payments-acquisition/" }
       ]
     },
@@ -754,6 +779,7 @@ window.EDITION = {
         { h: "Wie ist der Stand bei Gas?", items: [
           { tag: "fakt", text: "Laut GIE AGSI+ (über Energie-Dashboards) waren die deutschen Speicher am Gastag 9.12. zu 45,57 % gefüllt (Vorjahr 64,30 %), der niedrigste Stand für diesen Tag seit 2011. Die EU-Speicher lagen laut aktiencheck bei 59 %; für den 6.12. wird ein Wert von 61,33 % genannt.",
             ask: [{ label: "Wie funktioniert der Gaspreis TTF?", ref: "e:gas-ttf" }, { label: "Was ist TTF?", ref: "t:ttf" }] },
+          { tag: "unbestaetigt", text: "Die Stuttgarter Zeitung nennt für den 9.12. einen Füllstand von 47,4 % (Bundesnetzagentur: 51,4 % am 2.12.; AGSI+ vorläufig 49,2 % am 3.12.); der Wert von 45,57 % stammt aus AGSI+-Daten über ein Dashboard. Die Abweichung dürfte auf Quelle und Stichtag zurückgehen, ist aber nicht geklärt." },
           { tag: "fakt", text: "Der TTF-Frontmonat kostete am Vormittag des 10.12. laut aktiencheck 76,70 Euro je Megawattstunde (7.12.: rund 77 Euro laut Trading Economics)." },
           { tag: "unbestaetigt", text: "Zu den Füllstandsvorgaben melden Quellen, die Anlagen hätten bis November zu 80 % gefüllt sein müssen, einige Speicher mit eingeschränkter Leistung nur zu 45 %; ob und wo die Vorgaben eingehalten wurden, ist in den Quellen nicht belegt." }
         ]},
@@ -775,6 +801,7 @@ window.EDITION = {
       sources: [
         { title: "aktiencheck.de: Erdgaspreis – TTF bei 76,70 Euro, EU-Speicher nur zu 59 Prozent gefüllt", url: "https://aktiencheck.de/artikel/erdgaspreis-ttf-76-euro-eu-gasspeicher-59-prozent-10-dezember-2026" },
         { title: "gasspeicher-live.de: Gasspeicher Füllstand aktuell", url: "https://gasspeicher-live.de/" },
+        { title: "ms-aktuell: Deutschlands Gasspeicher sind zu Winterbeginn nur noch halb gefüllt (5.12.2026)", url: "https://ms-aktuell.de/welt/gasspeicher-fuellstand-05-12-2026/" },
         { title: "Admiral Markets: Strompreise auf Rekordhoch – 994 €/MWh in der Dunkelflaute", url: "https://admiralmarkets.com/de/analysen/traders-blog/strompreise-rekord-994-dunkelflaute" },
         { title: "Börsen-Zeitung: Ölpreis fällt erstmals seit August unter 85 Dollar", url: "https://www.boersen-zeitung.de/kapitalmaerkte/oelpreis-faellt-erstmals-seit-august-unter-85-dollar" }
       ]
@@ -788,12 +815,11 @@ window.EDITION = {
     "yield-meaning": { tag: "fakt", story: 3, text: "Die Rendite zehnjähriger Bundesanleihen sank am Freitag auf rund 3,12 %, die zehnjähriger US-Staatsanleihen auf rund 4,88 %; dpa-AFX nennt Risikoaversion und sinkende Ölpreise als Hintergrund." },
     "gold-why": { tag: "fakt", story: 3, text: "Gold kostete am Freitag je nach Quelle rund 3.720 bis 3.745 Dollar je Unze; die Berichte zur Tagesveränderung (kaum verändert bis etwa +1 %) weichen ab." },
     "eurusd-meaning": { tag: "fakt", story: 3, text: "Der Euro stieg am Freitag um rund 0,5 % auf etwa 1,082 Dollar, nachdem er am Donnerstag unter 1,08 Dollar gefallen war." },
-    "bitcoin-what": { tag: "fakt", story: 3, text: "Bitcoin lag am Freitag je nach Quelle bei rund 46.500 bis 47.100 Dollar, nach einem Rückgang von rund 1 bis 3 % in 24 Stunden; für Samstag nennt eine Börsenvorschau rund 48.086 Dollar (unbestätigt)." },
+    "bitcoin-what": { tag: "fakt", story: 3, text: "Bitcoin lag am Freitag je nach Quelle bei rund 46.500 bis 47.100 Dollar, nach einem Rückgang von rund 1 bis 3 % in 24 Stunden; für Samstag nennen eine Börsenvorschau rund 48.086 Dollar und ein Kalshi-Bericht rund 47.474 Dollar (beides unbestätigt)." },
     "inflation-what": { tag: "fakt", story: 5, text: "Die US-Verbraucherpreise lagen im November 3,7 % über dem Vorjahr; es war der 69. Monat in Folge über dem Fed-Ziel von 2 %." },
     "central-banks-why": { tag: "einordnung", story: 4, text: "Die Fed erhöhte am 9.12. die Zinsen auf 4,00 bis 4,25 %; Goolsbee sagte am Freitag, bei steigender Inflation könne mehr Aggressivität nötig sein. Cook hält laut einem Bericht zwei bis drei weitere Erhöhungen für nötig." },
     "fed-hike": { tag: "fakt", story: 4, text: "Die Fed hob den Leitzins am 9.12. einstimmig um 0,25 Prozentpunkte auf 4,00 bis 4,25 % an; die Projektionen sehen zwei weitere Erhöhungen 2027 vor." },
-    "ecb-hike": { tag: "fakt", story: 6, text: "Alle 71 von Reuters befragten Ökonomen erwarten am 17.12. eine EZB-Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %; die Geldmärkte preisen rund 91 % Wahrscheinlichkeit ein." },
-    "why-oil-up-geo": { tag: "fakt", story: 9, text: "Brent fiel am Freitag um rund 5 % auf etwa 85 Dollar, den tiefsten Stand seit August; Berichte nennen den Regierungswechsel in Israel, die Iran-Resolution des US-Repräsentantenhauses und Risikoaversion." },
+    "ecb-hike": { tag: "fakt", story: 6, text: "Alle 71 von Reuters befragten Ökonomen erwarten am 17.12. eine EZB-Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %; die Geldmärkte preisen rund 91 % Wahrscheinlichkeit ein. Bei der Bank of England erwarteten 30 von 56 Ökonomen unveränderte 4,00 %, 26 eine Erhöhung." },    "why-oil-up-geo": { tag: "fakt", story: 9, text: "Brent fiel am Freitag um rund 5 % auf etwa 85 Dollar, den tiefsten Stand seit August; Berichte nennen den Regierungswechsel in Israel, die Iran-Resolution des US-Repräsentantenhauses und Risikoaversion." },
     "hormuz": { tag: "fakt", story: 15, text: "Goldman Sachs erwartet laut dpa-AFX trotz Berichten über Explosionen an Tankern in der Straße von Hormus höhere Golf-Lieferungen im Dezember (rund 98 % des Durchschnitts von 2025)." },
     "oil-stocks": { tag: "fakt", story: 2, text: "Chevron und ExxonMobil fielen am Freitag laut CNBC jeweils mehr als 5 %, Fluggesellschaften stiegen laut Yahoo Finance um etwa 8 bis 11 %; im Euro Stoxx 50 war der Sektor Öl und Gas Schlusslicht." },
     "haushalt-basics": { tag: "fakt", story: 7, text: "Der Bundestag beschloss am 27.11. den Haushalt 2027 mit rund 556 Milliarden Euro Ausgaben; der Bundesrat berät am 18.12." },
@@ -829,18 +855,18 @@ window.EDITION = {
       explain: "dpa-AFX schreibt, anhaltend sinkende Ölpreise würden die Inflationsgefahren senken; damit wären weitere EZB-Erhöhungen im neuen Jahr weniger wahrscheinlich."
     },
     {
-      topic: "International", type: "Fakt", story: 9,
-      q: "Mit welchem Stimmenverhältnis wurde Gadi Eisenkot am 10.12.2026 von der Knesset zum Ministerpräsidenten gewählt?",
-      options: ["61 zu 59", "58 zu 50 bei 11 Enthaltungen", "64 zu 56", "52 zu 51 bei 17 Enthaltungen"],
-      answer: 1,
-      explain: "Laut Bloomberg und CBC erhielt Eisenkot 58 Stimmen, 50 stimmten dagegen und 11 enthielten sich."
+      topic: "Wirtschaft", type: "Fakt", story: 6,
+      q: "Was erwarteten in der Reuters-Umfrage vom 8. bis 10.12. die meisten befragten Ökonomen (30 von 56) für die Bank of England am 17.12.?",
+      options: ["Eine Erhöhung auf 4,25 %", "Eine Senkung auf 3,75 %", "Einen unveränderten Leitzins von 4,00 %", "Eine Erhöhung auf 4,50 %"],
+      answer: 2,
+      explain: "30 von 56 Ökonomen erwarteten unveränderte 4,00 %, 26 eine Erhöhung um 0,25 Punkte; die EZB soll dagegen laut allen 71 Befragten auf 2,75 % erhöhen."
     },
     {
-      topic: "Wirtschaft", type: "Fakt", story: 6,
-      q: "Auf welchen Wert erwarten alle 71 von Reuters befragten Ökonomen den EZB-Einlagensatz nach der Sitzung am 17.12.?",
-      options: ["2,75 %", "2,50 %", "3,00 %", "2,25 %"],
-      answer: 0,
-      explain: "Erwartet wird eine Erhöhung um 0,25 Punkte von 2,50 % auf 2,75 %."
+      topic: "Geopolitik", type: "Fakt", story: 10,
+      q: "Welche Zeiträume nannte Trump am Freitag für Feiertags-Waffenruhen, denen Russland laut ihm zugestimmt habe?",
+      options: ["24. bis 26.12. und 31.12. bis 2.1.", "20. bis 22.12. und 6. bis 8.1.", "24. bis 26.12. und 6. bis 8.1.", "31.12. bis 2.1. und 6. bis 8.1."],
+      answer: 3,
+      explain: "Laut Euronews nannte Trump 31.12. bis 2.1. und 6. bis 8.1.; der Zeitraum 24. bis 26.12. wird laut Axios noch geprüft."
     },
     {
       topic: "Private Credit", type: "Zusammenhang", story: 13,

@@ -2,16 +2,16 @@
 // Verweise: "e:ID" Erklärung, "n:ID" Zahl, "t:ID" Fachbegriff, "chain:ID" Kette, "s:N" Meldung Nr. N (ab 1).
 // Tags an Aussagen: fakt | einordnung | position | unbestaetigt
 window.EDITION = {
-  date: "2026-12-16",
-  dateLabel: "Mittwoch, 16. Dezember 2026",
-  updatedLabel: "Recherchestand 16.12.2026",
-  marketNote: "Diese Ausgabe entsteht am Mittwochmorgen, 16.12.2026, vor Handelsbeginn in Europa. Indexstände sind die Schlussstände vom Dienstag, 15.12.2026 (DAX/Xetra, US-Indizes, Brent, WTI). Für den Euro Stoxx 50 liegt nur die prozentuale Veränderung vor, kein belastbarer Punktestand. Bundrendite und EUR/USD stammen mangels Dienstagswerten vom Freitag, 11.12.2026, und sind entsprechend älter. Beim Goldpreis widersprechen sich die Quellen (Kassa-Bid leicht im Minus, Februar-Future rund 1 % im Plus). Bitcoin handelt durchgehend; der Wert stammt aus einem Bericht zum Dienstag und ist nicht unabhängig bestätigt.",
+  date: "2026-12-17",
+  dateLabel: "Donnerstag, 17. Dezember 2026",
+  updatedLabel: "Recherchestand 17.12.2026",
+  marketNote: "Diese Ausgabe entsteht am Donnerstagmorgen, 17.12.2026, vor Handelsbeginn in Europa. Indexstände sind die Schlussstände vom Mittwoch, 16.12.2026 (DAX/Xetra, S&P 500, Nasdaq Composite, Dow). Für den Euro Stoxx 50 liegt kein belastbarer Mittwochswert vor. Brent, Gold, Bitcoin, EUR/USD und die Renditen stammen aus einer Marktvorschau vom Donnerstagmorgen (aktiencheck.de) und sind Momentaufnahmen, keine Schlusskurse; sie sind nicht unabhängig bestätigt. Die Mittwochswerte der US-Indizes und der Vorbörsenstand stammen im Kern aus derselben Vorschau.",
 
   top: [
-    { text: "Der DAX schloss am Dienstag 0,85 % tiefer bei 25.141,77 Punkten; an der Wall Street fielen S&P 500 (-1,30 %), Dow (-1,62 %) und Nasdaq (-0,87 %). Berichte nennen die schwächeren ZEW-Erwartungen, Zinssorgen und Zweifel an KI-Gewinnen als Hintergründe.", ref: "s:1" },
-    { text: "Der US-Erzeugerpreisbericht für November zeigte eine Kernrate von +0,4 % zum Vormonat und 4,9 % zum Vorjahr (erwartet: +0,2 % zum Vormonat). Terminmärkte sehen laut einem Bericht rund 83 % Wahrscheinlichkeit für eine weitere Fed-Zinserhöhung im Januar.", ref: "s:4" },
-    { text: "Am Donnerstag, 17.12., entscheidet die EZB; alle von Reuters befragten Ökonomen erwarten eine Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %. Bei der Bank of England sehen Analysten die Entscheidung als knapp.", ref: "s:6" },
-    { text: "Russland hat laut seinem Verteidigungsministerium drei befristete Feiertags-Feuerpausen angekündigt (24.–26.12., 31.12.–2.1., 6.–8.1.), geknüpft an Gegenseitigkeit der Ukraine. Eine umfassende Waffenruhe ist laut Berichten nicht in Sicht.", ref: "s:10" }
+    { text: "Der DAX schloss am Mittwoch 1,27 % tiefer bei 24.823,37 Punkten und damit unter seiner 200-Tage-Linie; die US-Indizes stiegen dagegen (S&P 500 +1,17 %, Nasdaq +1,48 %, Dow +0,43 %).", ref: "s:1" },
+    { text: "Heute entscheidet die EZB um 14:15 Uhr: Alle 73 von Reuters befragten Ökonomen erwarten eine Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %. Die Bank of England entscheidet um 13:00 Uhr; dort ist die Erwartung geteilt.", ref: "s:6" },
+    { text: "Russland und die Ukraine haben nach Telefonaten mit US-Präsident Trump kurze Feiertags-Feuerpausen vereinbart; frühere Waffenruhen wurden laut Berichten oft schnell verletzt.", ref: "s:10" },
+    { text: "Die deutschen Gasspeicher waren am 10.12. laut Bundesnetzagentur zu 45,6 % gefüllt, der niedrigste Dezemberwert seit Beginn der Aufzeichnung 2011; der TTF-Gaspreis fiel zugleich unter 70 Euro je Megawattstunde.", ref: "s:15" }
   ],
 
   strip: ["dax", "eurostoxx50", "sp500", "nasdaq", "dow", "eurusd", "ust10", "bund10", "gold", "brent", "bitcoin"],
@@ -19,209 +19,204 @@ window.EDITION = {
   /* ─────────────────────────── ZAHLEN ─────────────────────────── */
   numbers: {
     "dax": {
-      label: "DAX", value: "25.141,77 Pkt.", change: "-216,55 Pkt. / -0,85 % ggü. Montagsschluss (25.358,32 Pkt.)", dir: "down", asof: "Schlussstand Di 15.12.26", story: 1,
+      label: "DAX", value: "24.823,37 Pkt.", change: "-318,40 Pkt. / -1,27 % ggü. Dienstagsschluss (25.141,77 Pkt.)", dir: "down", asof: "Schlussstand Mi 16.12.26", story: 1,
       means: "Der DAX bildet die 40 größten börsennotierten Unternehmen Deutschlands ab. Der Punktestand ist ein Vergleichswert ohne Einheit. Entscheidend ist die Veränderung: ein Minus heißt, die 40 Firmen wurden zusammen niedriger bewertet als beim letzten Stand.",
       compare: [
-        { label: "Jahr", text: "Laut dpa-AFX (über investing.com) ist das Jahresplus seit dem Rekordhoch im November auf 2,7 % geschrumpft; der Index liegt nahe der 200-Tage-Linie." },
-        { label: "Montag", text: "Am Montag, 14.12., hatte der DAX laut dpa-AFX 0,17 % höher bei 25.358,32 Punkten geschlossen." }
-      ],
-      moved: {
-        intro: "Als Hintergrund nennen Berichte (dpa-AFX):",
-        items: [
-          "Die ZEW-Konjunkturerwartungen fielen stärker als erwartet (mehr in Meldung 5).",
-          "Anleger warteten auf die EZB-Entscheidung am Donnerstag und hielten sich vor dem Jahreswechsel zurück (mehr in Meldung 6).",
-          "Sorgen bei KI-Werten (mehr in Meldung 14)."
-        ]
-      },
-      important: [
-        { area: "Märkte", text: "Den Handelstag in Europa fasst Meldung 1 zusammen.", ref: "s:1" },
-        { area: "Wirtschaft", text: "Die ZEW-Zahlen stehen in Meldung 5.", ref: "s:5" }
-      ],
-      source: { title: "dpa-AFX (investing.com): Aktien Frankfurt Schluss – Dax fällt, Vorsicht vor dem Jahreswechsel", url: "https://de.investing.com/news/stock-market-news/roundupaktien-frankfurt-schluss-dax-fallt--vorsicht-vor-dem-jahreswechsel-3813293" }
-    },
-    "eurostoxx50": {
-      label: "Euro Stoxx 50", value: "Punktestand nicht belegt", change: "-1,1 % zum Handelsende am Dienstag (laut dpa-AFX)", dir: "down", asof: "Handelsende Di 15.12.26", story: 1,
-      means: "Der Euro Stoxx 50 bildet 50 große Unternehmen aus dem Euroraum ab. Die Richtung der Veränderung zeigt, ob diese Unternehmen zusammen höher oder niedriger bewertet wurden als beim letzten Stand.",
-      compare: [
-        { label: "Montag", text: "Am Montag war der Index laut dpa-AFX praktisch unverändert; am Freitag, 11.12., hatte er bei 6.075,43 Punkten geschlossen." }
+        { label: "Dienstag", text: "Am Dienstag, 15.12., hatte der DAX bei 25.141,77 Punkten geschlossen (-0,85 %)." },
+        { label: "Rekord", text: "Das Rekordhoch Mitte November lag laut aktiencheck.de knapp über 27.000 Punkten." },
+        { label: "Donnerstag", text: "Die vorbörsliche Indikation für Donnerstag liegt laut aktiencheck.de bei rund 25.069 Punkten (+1,0 %)." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Verluste in mehreren europäischen Börsen: Laut Eurasia Business News fielen der STOXX 600 um 1,06 %, der CAC 40 um 1,12 % und der FTSE 100 um 1,23 %.",
-          "Zinssorgen vor den Entscheidungen von EZB und Bank of England."
+          "Konjunktursorgen und Zweifel an KI-Werten vor dem EZB-Zinsentscheid (ms-aktuell).",
+          "Der Index fiel unter seine 200-Tage-Linie, eine Marke, die Marktbeobachter häufig beachten.",
+          "Hella verlor laut aktiencheck.de 3,8 % nach einer Gewinnwarnung, Rheinmetall rund 5 %."
+        ]
+      },
+      important: [
+        { area: "Märkte", text: "Den Handelstag in Europa fasst Meldung 1 zusammen.", ref: "s:1" },
+        { area: "Wirtschaft", text: "Die EZB-Entscheidung steht heute an.", ref: "s:6" }
+      ],
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
+    },
+    "eurostoxx50": {
+      label: "Euro Stoxx 50", value: "Punktestand nicht belegt", change: "Mittwochswert nicht belegt", dir: "flat", asof: "kein Mittwochswert", story: 1,
+      means: "Der Euro Stoxx 50 bildet 50 große Unternehmen aus dem Euroraum ab. Die Richtung der Veränderung zeigt, ob diese Unternehmen zusammen höher oder niedriger bewertet wurden als beim letzten Stand.",
+      compare: [
+        { label: "Dienstag", text: "Am Dienstag lag der Index laut der Vorausgabe (dpa-AFX) rund 1,1 % im Minus." }
+      ],
+      moved: {
+        intro: "Zur Einordnung:",
+        items: [
+          "Für Mittwoch fand die Recherche weder einen Punktestand noch eine Prozentveränderung des Euro Stoxx 50.",
+          "Der DAX verlor am Mittwoch 1,27 % (Meldung 1)."
         ]
       },
       important: [
         { area: "Märkte", text: "Zum Europa-Handel siehe Meldung 1.", ref: "s:1" }
       ],
-      source: { title: "dpa-AFX (investing.com): Aktien Frankfurt Schluss – Dax fällt, Vorsicht vor dem Jahreswechsel", url: "https://de.investing.com/news/stock-market-news/roundupaktien-frankfurt-schluss-dax-fallt--vorsicht-vor-dem-jahreswechsel-3813293" }
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
     },
     "sp500": {
-      label: "S&P 500", value: "6.893,46 Pkt.", change: "-91,12 Pkt. / -1,30 % ggü. Montagsschluss (6.984,58 Pkt.)", dir: "down", asof: "Schlussstand Di 15.12.26", story: 2,
+      label: "S&P 500", value: "6.974,08 Pkt.", change: "+80,62 Pkt. / +1,17 % ggü. Dienstagsschluss (6.893,46 Pkt.)", dir: "up", asof: "Schlussstand Mi 16.12.26", story: 2,
       means: "Der S&P 500 bildet 500 große US-Unternehmen ab und gilt als wichtigster Gradmesser für den US-Aktienmarkt. Die Veränderung zeigt, ob diese Firmen zusammen höher oder niedriger bewertet wurden als zuvor.",
       compare: [
-        { label: "Rekord", text: "Laut Eurasia Business News liegt der Index seit dem Rekord vom 6.10.2026 rund 11 % tiefer; die Woche steht bei -2,4 %." },
-        { label: "Jahr", text: "Laut The Company Chronicle liegt der S&P 500 seit Jahresbeginn bei +0,7 % (Schlussstand Ende 2025: 6.845,50 Punkte)." }
+        { label: "Dienstag", text: "Am Dienstag hatte der Index laut Reuters/Star-Advertiser bei 6.893,46 Punkten geschlossen (-1,30 %)." },
+        { label: "Dezember", text: "Laut TheStreet lag der S&P 500 nach den ersten zehn Handelstagen im Dezember 4,9 % im Minus, dem schwächsten Monatsstart seit 2018 (Stand 15.12.)." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Der Erzeugerpreisbericht mit hoher Kernrate und die Aussicht auf weitere Fed-Erhöhungen (mehr in Meldung 4).",
-          "Alle 11 Sektoren gaben nach; Oracle stieg nach Zahlen, Nvidia fiel (mehr in Meldung 14)."
+          "Kräftige Gewinne bei Chipwerten: AMD +9,3 %, Nvidia +3,4 %, Micron +7,9 % (aktiencheck.de).",
+          "Eine eindeutige Ursache für den Anstieg nennt die Quelle nicht."
         ]
       },
       important: [
-        { area: "Märkte", text: "Details zu den US-Indizes in Meldung 2.", ref: "s:2" },
-        { area: "Wirtschaft", text: "PPI und Fed in Meldung 4.", ref: "s:4" }
+        { area: "Märkte", text: "Details in Meldung 2.", ref: "s:2" },
+        { area: "Technologie", text: "Chipwerte und Micron-Zahlen in Meldung 14.", ref: "s:14" }
       ],
-      source: { title: "The Company Chronicle: Stocks close lower – Dow drops 786 points, Dow and Nasdaq now down for 2026", url: "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" }
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
     },
     "nasdaq": {
-      label: "Nasdaq Composite", value: "23.106,43 Pkt.", change: "-202,32 Pkt. / -0,87 % ggü. Montagsschluss (23.308,75 Pkt.)", dir: "down", asof: "Schlussstand Di 15.12.26", story: 2,
-      means: "Die Nasdaq Composite enthält sehr viele Technologiewerte und reagiert deshalb oft stärker auf Zins- und KI-Nachrichten. Ein Minus heißt, die enthaltenen Unternehmen wurden zusammen niedriger bewertet als zuvor.",
+      label: "Nasdaq Composite", value: "23.448,50 Pkt.", change: "+342,07 Pkt. / +1,48 % ggü. Dienstagsschluss (23.106,43 Pkt.)", dir: "up", asof: "Schlussstand Mi 16.12.26", story: 2,
+      means: "Die Nasdaq Composite enthält über 3.000 an der Nasdaq gehandelte Unternehmen, mit hohem Gewicht von Technologiewerten. Sie reagiert daher oft stark auf Themen wie KI und Zinsen.",
       compare: [
-        { label: "Rekord", text: "Laut Eurasia Business News liegt die Nasdaq rund 16 % unter ihrem Rekord vom 6.10.2026; seit Jahresbeginn steht sie laut The Company Chronicle bei -0,6 %." }
+        { label: "Nasdaq 100", text: "Der Nasdaq 100 stieg am Mittwoch um 2,04 % und liegt laut aktiencheck.de noch rund 16 % unter seinem Rekord vom Anfang Oktober." },
+        { label: "Dienstag", text: "Am Dienstag war die Nasdaq Composite um 0,87 % gefallen." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Nvidia fiel um 3,6 % nach einem Reuters-Bericht über gestoppte China-Lieferungen (laut The Company Chronicle).",
-          "Oracle stieg nach Quartalszahlen um knapp 10 % (mehr in Meldung 14)."
+          "Gewinne bei AMD, Nvidia und Micron (mehr in Meldung 14).",
+          "Donnerstag-Futures: Nasdaq 100 +1,3 % (aktiencheck.de)."
         ]
       },
       important: [
-        { area: "Tech", text: "Oracle und Nvidia in Meldung 14.", ref: "s:14" },
-        { area: "Märkte", text: "Warum die Nasdaq oft stärker schwankt, erklärt eine Kette.", ref: "chain:nasdaq-why" }
+        { area: "Technologie", text: "Micron meldet heute nach US-Börsenschluss Zahlen.", ref: "s:14" }
       ],
-      source: { title: "The Company Chronicle: Stocks close lower – Dow drops 786 points, Dow and Nasdaq now down for 2026", url: "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" }
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
     },
     "dow": {
-      label: "Dow Jones", value: "47.713,51 Pkt.", change: "-786,04 Pkt. / -1,62 % ggü. Montagsschluss (48.499,55 Pkt.)", dir: "down", asof: "Schlussstand Di 15.12.26", story: 2,
-      means: "Der Dow Jones enthält 30 große US-Konzerne und ist nach Kurswerten gewichtet. Ein Minus heißt, diese 30 Werte wurden zusammen niedriger bewertet als beim letzten Stand.",
+      label: "Dow Jones", value: "47.916,42 Pkt.", change: "+202,91 Pkt. / +0,43 % ggü. Dienstagsschluss (47.713,51 Pkt.)", dir: "up", asof: "Schlussstand Mi 16.12.26", story: 2,
+      means: "Der Dow Jones umfasst 30 große US-Konzerne und ist preisgewichtet: Aktien mit höherem Kurs haben mehr Einfluss. Er ist ein Gradmesser für etablierte Industrie- und Konsumwerte.",
       compare: [
-        { label: "Jahr", text: "Laut The Company Chronicle liegt der Dow seit Jahresbeginn bei -0,7 % (Schlussstand Ende 2025: 48.063,29 Punkte) und damit erstmals 2026 im Jahresminus; es war der fünfte Verlusttag in Folge." }
+        { label: "Dienstag", text: "Am Dienstag hatte der Dow laut Reuters 786,04 Punkte (-1,62 %) verloren und war der fünfte Verlusttag in Folge." }
       ],
       moved: {
-        intro: "Berichte nennen als Hintergrund:",
+        intro: "Zur Einordnung:",
         items: [
-          "Nvidia war laut Eurasia Business News mit -3,56 % größter Verlierer im Dow; American Express fiel um 3,5 %, Honeywell um 3,1 %.",
-          "Zinssorgen nach dem Erzeugerpreisbericht (mehr in Meldung 4)."
+          "Der Dow stieg weniger stark als S&P 500 und Nasdaq; die Quelle nennt dafür keine Gründe."
         ]
       },
       important: [
         { area: "Märkte", text: "Details in Meldung 2.", ref: "s:2" }
       ],
-      source: { title: "The Company Chronicle: Stocks close lower – Dow drops 786 points, Dow and Nasdaq now down for 2026", url: "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" }
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
     },
     "eurusd": {
-      label: "EUR/USD", value: "ca. 1,082 $", change: "Freitag 11.12.: rund +0,5 % ggü. Vortag; Dienstagswert nicht belegt", dir: "flat", asof: "Stand Fr 11.12.26 (älter)", story: 3, whyRef: "e:eurusd-meaning",
+      label: "EUR/USD", value: "ca. 1,068 $", change: "Veränderung nicht belegt; laut Quelle nahe dem 21-Monats-Tief", dir: "flat", asof: "Donnerstagmorgen 17.12.26 (Momentaufnahme)", story: 3, whyRef: "e:eurusd-meaning",
       means: "EUR/USD gibt an, wie viele US-Dollar ein Euro kostet. Ein höherer Wert heißt: Der Euro ist mehr wert, Importe aus dem Dollarraum werden für Europa günstiger.",
       compare: [
-        { label: "Tief", text: "Laut cash-online lag der Kurs am 3.12. bei 1,0820 Dollar, dem tiefsten Stand seit April 2025; ein cash-online-Bericht spricht von einem 20-Monats-Tief des Euro, das Datum ist dort nicht eindeutig." }
+        { label: "Freitag", text: "Laut der Vorausgabe lag der Euro am Freitag, 11.12., bei rund 1,082 Dollar; der Vergleich mischt verschiedene Quellen und ist nur grob." }
       ],
       moved: {
         intro: "Berichte nennen als Hintergrund:",
         items: [
-          "Der starke US-Dollar nach der Fed-Erhöhung (Deutsche Börse, 11.12.).",
-          "Ein Euro-Dienstagswert lag bei der Recherche nicht vor; die EZB-Entscheidung am Donnerstag gilt als nächster Impuls."
+          "Der Euro steht laut aktiencheck.de nahe seinem Tief seit 21 Monaten; die Zinsentscheidungen von EZB und Fed gelten als wichtige Impulse (Meldung 6)."
+        ]
+      },
+      important: [
+        { area: "Wirtschaft", text: "EZB-Entscheidung heute in Meldung 6.", ref: "s:6" }
+      ],
+      source: { title: "aktiencheck.de: EZB-Zinsentscheid – 10 Punkte", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-10-punkte-2026-12-17" }
+    },
+    "ust10": {
+      label: "Rendite 10J USA", value: "ca. 4,9 %", change: "Veränderung nicht belegt", dir: "flat", asof: "Donnerstagmorgen 17.12.26 (Momentaufnahme)", story: 3, whyRef: "e:yield-meaning",
+      means: "Die Rendite zehnjähriger US-Staatsanleihen ist der jährliche Ertrag, den Anleger bei Kauf zum aktuellen Kurs bekommen. Sie dient als Richtwert für Kreditzinsen und Bewertungen von Aktien.",
+      compare: [
+        { label: "Dienstag", text: "Am Dienstag lag die Rendite laut The Company Chronicle bei 4,84 %." }
+      ],
+      moved: {
+        intro: "Zur Einordnung:",
+        items: [
+          "Die Fed hat am 9.12. auf 4,00 bis 4,25 % angehoben; Terminmärkte sehen laut TheStreet rund 80 % Wahrscheinlichkeit für eine weitere Erhöhung im Januar (Meldung 4)."
+        ]
+      },
+      important: [
+        { area: "Wirtschaft", text: "Zur Fed siehe Meldung 4.", ref: "s:4" }
+      ],
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
+    },
+    "bund10": {
+      label: "Rendite 10J Bund", value: "3,11 %", change: "Vorwoche (11.12.): 3,12 %", dir: "flat", asof: "Donnerstagmorgen 17.12.26 (Momentaufnahme)", story: 3, whyRef: "e:yield-meaning",
+      means: "Die Rendite zehnjähriger Bundesanleihen gilt als Referenz für den Euroraum. Steigt sie, verlangen Anleger mehr Ertrag für das Halten deutscher Staatsanleihen; das wirkt auch auf Kredit- und Hypothekenzinsen.",
+      compare: [
+        { label: "Italien/Frankreich", text: "Laut aktiencheck.de rentierte die zehnjährige italienische Anleihe bei 4,15 %, die französische bei 4,47 %." }
+      ],
+      moved: {
+        intro: "Zur Einordnung:",
+        items: [
+          "Bauzinsen richten sich laut aktiencheck.de stärker nach langlaufenden Renditen als nach dem Leitzins der EZB."
         ]
       },
       important: [
         { area: "Wirtschaft", text: "EZB-Entscheidung in Meldung 6.", ref: "s:6" }
       ],
-      source: { title: "cash-online: EZB-Zinsentscheid rückt näher – Euro fällt auf 20-Monats-Tief zum Dollar", url: "https://www.cash-online.de/a/ezb-zinsentscheid-rueckt-naeher-euro-faellt-auf-20-monats-tief-zum-dollar-733442/" }
-    },
-    "ust10": {
-      label: "Rendite 10J USA", value: "4,84 %", change: "-2 Basispunkte ggü. Montag", dir: "down", asof: "Handelsschluss Di 15.12.26", story: 4, whyRef: "e:yield-meaning",
-      means: "Die Rendite ist der effektive Jahreszins, den Anleger bei einer zehnjährigen US-Staatsanleihe bekommen. Sinkt sie, steigen die Anleihekurse und umgekehrt.",
-      compare: [
-        { label: "Laufzeiten", text: "Laut The Company Chronicle lag die 2-Jahres-Rendite bei 4,67 % (-5 Basispunkte), die 30-Jahres-Rendite unverändert bei 5,24 %. Eurasia Business News nennt 4,838 % bzw. 4,689 %." }
-      ],
-      moved: {
-        intro: "Berichte nennen als Hintergrund:",
-        items: [
-          "Die Renditen schlossen niedriger, obwohl der Erzeugerpreisbericht in der Kernrate über den Erwartungen lag.",
-          "Marktbeobachter verweisen auf Risikoscheu an den Aktienmärkten; eine eindeutige Ursache nennen die Quellen nicht."
-        ]
-      },
-      important: [
-        { area: "Wirtschaft", text: "PPI und Fed in Meldung 4.", ref: "s:4" }
-      ],
-      source: { title: "The Company Chronicle: Stocks close lower – Dow drops 786 points", url: "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" }
-    },
-    "bund10": {
-      label: "Rendite 10J Bund", value: "ca. 3,12 %", change: "Freitag 11.12.: nach 3,24 % eine Woche zuvor; Dienstagswert nicht belegt", dir: "down", asof: "Stand Fr 11.12.26 (älter)", story: 3, whyRef: "e:yield-meaning",
-      means: "Die Rendite zehnjähriger Bundesanleihen ist der Jahreszins, den Anleger bei deutschen Staatsanleihen bekommen. Sie dient als Richtwert für Zinsen in Deutschland.",
-      compare: [
-        { label: "Woche", text: "Laut Deutsche Börse lag die Rendite am Freitagmittag bei 3,12 % nach 3,24 % eine Woche zuvor." }
-      ],
-      moved: {
-        intro: "Laut Deutsche Börse (11.12.):",
-        items: [
-          "Sichere Häfen wie Bundesanleihen seien wegen der Unsicherheit um Tech-Werte gefragt, sagte Arthur Brunner (ICF Bank).",
-          "Ein Wert für Dienstag lag bei der Recherche nicht vor."
-        ]
-      },
-      important: [
-        { area: "Wirtschaft", text: "EZB am Donnerstag: Meldung 6.", ref: "s:6" }
-      ],
-      source: { title: "Deutsche Börse (dpa-AFX): Anleihen – Aktienmarktschwäche stützt", url: "https://live.deutsche-boerse.com/nachrichten/anleihen-aktienmarktschwaeche-stuetzt" }
+      source: { title: "aktiencheck.de: EZB-Zinsentscheid – 10 Punkte", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-10-punkte-2026-12-17" }
     },
     "gold": {
-      label: "Gold", value: "3.694,90 $/Unze", change: "Kassa (Bid) -7,80 $ / -0,21 %; Februar-Future laut anderer Quelle +1,1 % auf ca. 3.730 $", dir: "flat", asof: "Di 15.12.26, Quellen widersprüchlich", story: 3, whyRef: "e:gold-why",
-      means: "Gold wird in US-Dollar je Feinunze gehandelt. Anleger nutzen es oft als Wertspeicher, wenn sie Unsicherheit sehen; Zinsen und Dollar beeinflussen den Preis ebenfalls.",
+      label: "Gold", value: "ca. 3.680 $/Unze", change: "Veränderung nicht belegt", dir: "flat", asof: "Donnerstagmorgen 17.12.26 (Momentaufnahme)", story: 3, whyRef: "e:gold-why",
+      means: "Gold gilt vielen Anlegern als Wertspeicher in unsicheren Zeiten. Der Preis wird in Dollar je Feinunze angegeben und reagiert oft auf Zinsen, Dollar und Risikostimmung.",
       compare: [
-        { label: "Spanne", text: "Laut Eurasia Business News lag die Tagesspanne bei 3.652,40 bis 3.727,50 Dollar; als Unterstützung wird das Dezember-Tief bei rund 3.570 Dollar genannt." }
+        { label: "Dienstag", text: "Am Dienstag meldeten die Quellen uneinheitliche Werte (Kassa 3.694,90 $; Future rund 3.730 $); am Mittag lag Gold laut TheStreet rund 1 % höher bei etwa 3.725 $." }
       ],
       moved: {
-        intro: "Die Quellen unterscheiden sich:",
+        intro: "Zur Einordnung:",
         items: [
-          "Kassapreis (Bid) leicht im Minus laut Eurasia Business News; Futures im Plus laut The Company Chronicle. Welche Angabe den Handel besser abbildet, ist aus den Quellen nicht klar (unbestätigt)."
+          "Die Quellen nennen keine Ursache für die Bewegungen; Kontrakt und Zeitpunkt der Angaben unterscheiden sich."
         ]
       },
       important: [
-        { area: "Märkte", text: "Gold, Öl und Renditen in Meldung 3.", ref: "s:3" }
+        { area: "Märkte", text: "Rohstoffe in Meldung 3.", ref: "s:3" }
       ],
-      source: { title: "Eurasia Business News: Stock Market today, December 15, 2026", url: "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" }
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
     },
     "brent": {
-      label: "Brent", value: "83,17 $/Barrel", change: "-1,61 $ / -1,9 % (Februar-Kontrakt)", dir: "down", asof: "Schluss Di 15.12.26", story: 3,
-      means: "Brent ist die wichtigste Nordsee-Ölsorte und gilt als Richtwert für den Weltmarkt. Der Preis ist in US-Dollar je Barrel (rund 159 Liter) angegeben.",
+      label: "Brent", value: "ca. 88,10 $/Barrel", change: "ca. +2 % am Morgen, nach +3,6 % am Mittwoch (laut Quelle)", dir: "up", asof: "Donnerstagmorgen 17.12.26 (Momentaufnahme)", story: 3, whyRef: "e:brent-wti",
+      means: "Brent ist die wichtigste europäische Rohölsorte und dient als Preisreferenz. Ein höherer Preis verteuert Energie für Unternehmen und Verbraucher und kann Inflationssorgen verstärken.",
       compare: [
-        { label: "WTI", text: "WTI (Januar) schloss laut Eurasia Business News bei 76,08 Dollar (-1,9 %); beide waren die niedrigsten Schlusskurse seit August." },
-        { label: "Freitag", text: "Brent war am Freitag, 11.12., um rund 5 % gefallen (Meldung der Vorausgabe)." }
+        { label: "Dienstag", text: "Am Dienstag hatte Brent laut Eurasia Business News bei 83,17 $ geschlossen, dem niedrigsten Stand seit August; aktiencheck.de nennt ein Viermonatstief." }
       ],
       moved: {
-        intro: "Berichte nennen als Hintergrund:",
+        intro: "Laut aktiencheck.de:",
         items: [
-          "Schwache Nachfrage und Schifffahrtsrisiken im Nahen Osten (Eurasia Business News).",
-          "Die IEA erwartet für 2026 einen Rückgang der weltweiten Ölnachfrage um 2,7 Mio. Barrel pro Tag (mehr in Meldung 15).",
-          "Neue Angriffsmeldungen in der Straße von Hormus dämpften den Rückgang laut The Company Chronicle."
+          "Tankerangriffe im Nahen Osten.",
+          "Ein unerwarteter Rückgang der US-Rohölvorräte."
         ]
       },
       important: [
-        { area: "Energie", text: "IEA, OPEC und Hormus in Meldung 15.", ref: "s:15" }
+        { area: "Geopolitik", text: "Zur Lage an der Straße von Hormus siehe Meldung 9.", ref: "s:9" },
+        { area: "Energie", text: "Gas und Speicher in Meldung 15.", ref: "s:15" }
       ],
-      source: { title: "Eurasia Business News: Stock Market today, December 15, 2026", url: "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" }
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
     },
     "bitcoin": {
-      label: "Bitcoin", value: "ca. 45.300 $", change: "Tagesspanne 43.666 bis 47.205 $; ca. -28 % in einem Monat (laut Quelle)", dir: "down", asof: "Di 15.12.26, nicht unabhängig bestätigt", story: 3, whyRef: "e:bitcoin-what",
+      label: "Bitcoin", value: "ca. 45.000 $", change: "Veränderung nicht belegt", dir: "flat", asof: "Donnerstagmorgen 17.12.26 (Momentaufnahme)", story: 3, whyRef: "e:bitcoin-what",
       means: "Bitcoin ist die größte Kryptowährung und handelt rund um die Uhr. Der Kurs schwankt stark und reagiert oft auf die Stimmung an den Risikomärkten.",
       compare: [
-        { label: "Rekord", text: "Laut Eurasia Business News liegt der Kurs rund 64,5 % unter dem Rekordhoch von 126.080 Dollar." }
+        { label: "Dienstag", text: "Am Dienstag lag Bitcoin laut Eurasia Business News bei rund 45.300 $; TheStreet nannte am Dienstagmittag etwa 44.800 $." }
       ],
       moved: {
-        intro: "Laut Eurasia Business News:",
+        intro: "Zur Einordnung:",
         items: [
-          "Spot-Bitcoin-ETFs verzeichneten am Montag Abflüsse von 289 Mio. Dollar.",
-          "Der Crypto Fear & Greed Index fiel auf 5 von 100 (extreme Angst)."
+          "Für Mittwoch nennt die Recherche keine Begründung für Kursbewegungen."
         ]
       },
       important: [
         { area: "Märkte", text: "Mehr in Meldung 3.", ref: "s:3" }
       ],
-      source: { title: "Eurasia Business News: Stock Market today, December 15, 2026", url: "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" }
+      source: { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
     }
   },
 
@@ -229,617 +224,609 @@ window.EDITION = {
   stories: [
     /* 1 MÄRKTE: DAX */
     {
-      id: "markets-dax-di-12-15", cats: ["markets"], when: "Schlussstand Di 15.12.2026",
-      headline: "DAX schließt am Dienstag 0,85 Prozent tiefer bei 25.141,77 Punkten",
-      sec30: "Der DAX schloss am Dienstag laut dpa-AFX bei 25.141,77 Punkten (-0,85 %) und damit nahe der 200-Tage-Linie. Der MDax verlor 0,50 % auf 30.073,19 Punkte, der Euro Stoxx 50 gab zum Handelsende rund 1,1 % nach. Berichte nennen die schwächeren ZEW-Erwartungen, Zurückhaltung vor dem Jahreswechsel und die anstehende EZB-Entscheidung.",
+      id: "markets-dax-mi-12-16", cats: ["markets"], when: "Schlussstand Mi 16.12.2026",
+      headline: "DAX schließt am Mittwoch 1,27 Prozent tiefer bei 24.823,37 Punkten",
+      sec30: "Der DAX schloss am Mittwoch laut dpa-AFX-Bericht (über ms-aktuell) bei 24.823,37 Punkten (-1,27 %) und damit unter seiner 200-Tage-Linie. Der MDax verlor 0,98 % auf 29.778,89 Punkte. Berichte nennen Konjunktursorgen und Zweifel an KI-Werten vor der EZB-Entscheidung am Donnerstag.",
       blocks: [
-        { h: "Wie entwickelten sich die europäischen Börsen?", items: [
-          { tag: "fakt", text: "Der DAX ging laut dpa-AFX bei 25.141,77 Punkten aus dem Handel (-0,85 %); am Montag hatte er bei 25.358,32 Punkten (+0,17 %) geschlossen. Das Jahresplus ist laut dpa-AFX auf 2,7 % geschrumpft. Der MDax schloss bei 30.073,19 Punkten (-0,50 %).",
-            ask: [{ label: "Was bedeutet eine Indexbewegung?", ref: "n:dax" }] },
-          { tag: "fakt", text: "Der Euro Stoxx 50 lag zum Handelsende rund 1,1 % im Minus; Zürich fiel weniger stark, London stärker. Laut Eurasia Business News verlor der FTSE 100 1,23 %, der CAC 40 1,12 %.",
-            ask: [{ label: "Euro Stoxx 50 im Detail", ref: "n:eurostoxx50" }] },
-          { tag: "unbestaetigt", text: "Ein Punktestand des Euro Stoxx 50 für Dienstag lag bei der Recherche nicht vor. Eine Seitenleiste der Quelle zeigte spätere, abweichende Kurse (DAX 24.844,90), die nicht zum Schlusskurs gehören." }
+        { h: "Wie entwickelte sich der DAX?", items: [
+          { tag: "fakt", text: "Der DAX ging bei 24.823,37 Punkten aus dem Handel, 318,40 Punkte unter dem Dienstagsschluss (25.141,77). Der MDax schloss bei 29.778,89 Punkten (-0,98 %).",
+            ask: [{ label: "Was bedeutet eine Indexbewegung?", ref: "n:dax" }, { label: "Euro Stoxx 50", ref: "n:eurostoxx50" }] },
+          { tag: "fakt", text: "Der Index fiel laut Berichten unter seine 200-Tage-Linie. Für Donnerstag deutet die vorbörsliche Indikation auf rund 25.069 Punkte (+1,0 %), der DAX-Future steht bei 25.091 Punkten (+1,2 %).",
+            ask: [{ label: "Wie wirken Zinsen auf Aktien?", ref: "e:rates-stocks" }] },
+          { tag: "unbestaetigt", text: "Ein Euro-Stoxx-50-Wert für Mittwoch lag bei der Recherche nicht vor." }
         ]},
         { h: "Was nennen Berichte als Gründe?", items: [
-          { tag: "fakt", text: "Laut dpa-AFX belasteten die Eintrübung der ZEW-Konjunkturerwartungen, die Zurückhaltung kurz vor Jahresende und das Warten auf die EZB-Entscheidung am Donnerstag. Sorgen bei KI-Werten überwogen die Wachstumshoffnungen.",
-            ask: [{ label: "Wie wirken Zinsen auf Aktien?", ref: "e:rates-stocks" }, { label: "ZEW im Detail", ref: "s:5" }, { label: "EZB-Entscheidung", ref: "s:6" }] },
-          { tag: "position", text: "CapTrader-Analyst Timo Emden sieht laut dpa-AFX die Hoffnung auf eine Jahresendrally praktisch aufgegeben." }
+          { tag: "position", text: "Laut ms-aktuell belasteten Konjunktursorgen und KI-Zweifel die Börse vor dem Zinsentscheid. Eine eindeutige Ursache für den Tagesverlust nennen die Quellen nicht.",
+            ask: [{ label: "Warum bewegen sich Börsen?", ref: "e:why-markets-move" }, { label: "Konjunkturdaten", ref: "s:5" }, { label: "EZB-Entscheidung", ref: "s:6" }] }
         ]},
         { h: "Welche Werte bewegten sich besonders?", items: [
-          { tag: "fakt", text: "Heidelberg Materials war mit -7,1 % DAX-Schlusslicht, nachdem sich das Unternehmen in einem Pre-Close-Call mit Analysten vorsichtiger geäußert hatte als im November. Rheinmetall führte den DAX mit +4,1 % an (laut Bericht gestützt durch eine optimistische Einschätzung von Morgan Stanley).",
-            ask: [{ label: "Rüstungsaktien", ref: "e:defence-stocks" }] },
-          { tag: "fakt", text: "Puma verlor nach der Gewinnwarnung vom Montag (-14,5 %) weitere 3,3 %; RBC stufte die Aktie ab. Nordex gewann 2,5 % nach einem positiven Barclays-Votum. Halbleiterwerte wie Suss Microtec, Siltronic und Jenoptik gaben deutlich nach." }
+          { tag: "fakt", text: "Laut aktiencheck.de verlor Hella 3,8 % nach einer Gewinnwarnung, Rheinmetall rund 5 % und TKMS 6,7 %; Infineon gewann 1,2 %.",
+            ask: [{ label: "Rüstungsaktien", ref: "e:defence-stocks" }, { label: "Rüstung heute", ref: "s:11" }] },
+          { tag: "fakt", text: "Bei DHL rief die Gewerkschaft Vereinigung Cockpit laut aktiencheck.de zu einem Warnstreik bei der Tochter EAT von Donnerstag 20:00 Uhr bis Freitag 08:00 Uhr auf." }
         ]},
         { h: "Was steht als Nächstes an?", items: [
-          { tag: "fakt", text: "Am Donnerstag, 17.12., entscheiden EZB (14:15 Uhr) und Bank of England; die Bank of Japan folgt laut Berichten am 17./18.12. Am Freitag ist laut dpa-AFX der letzte große Verfallstag des Jahres.",
+          { tag: "fakt", text: "Heute entscheiden EZB (14:15 Uhr) und Bank of England (13:00 Uhr); am Morgen erscheint das ifo-Geschäftsklima (Prognose 90,5 nach 90,6). Am Freitag, 18.12., folgen Bank of Japan und der große Verfallstag.",
             ask: [{ label: "Wozu ein Verfallstag?", ref: "e:verfallstag-why" }, { label: "EZB und BoE", ref: "s:6" }] }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Der DAX liegt nahe einer Marke, die Marktbeobachter häufig beachten; ob er sie unterschreitet, ist offen. Dies ist keine Anlageberatung." }
+          { tag: "einordnung", text: "Der DAX liegt unter einer Marke, die Marktbeobachter häufig beachten; ob er sie zurückerobert, ist offen. Dies ist keine Anlageberatung." }
         ]}
       ],
-      reaction: "US-Indizes in Meldung 2, Rohstoffe und Renditen in Meldung 3, ZEW in Meldung 5, EZB in Meldung 6.",
-      terms: ["rendite", "leitzins"],
+      reaction: "US-Indizes in Meldung 2, Rohstoffe und Renditen in Meldung 3, Konjunktur in Meldung 5, EZB in Meldung 6.",
+      terms: ["rendite", "leitzins", "verfallstag"],
       followups: ["e:index-move", "e:why-markets-move", "e:rates-stocks"],
       sources: [
-        { title: "dpa-AFX (investing.com): Aktien Frankfurt Schluss – Dax fällt, Vorsicht vor dem Jahreswechsel", url: "https://de.investing.com/news/stock-market-news/roundupaktien-frankfurt-schluss-dax-fallt--vorsicht-vor-dem-jahreswechsel-3813293" },
-        { title: "Deutsche Börse (dpa-AFX): Aktien Frankfurt Schluss – Dax nur wenig erholt vor Zinsentscheidungen (14.12.)", url: "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-nur-wenig-erholt-vor-Zinsentscheidungen-28c5e55e-d932-49f0-a690-18d65aabf08f" },
-        { title: "Eurasia Business News: Stock Market today, December 15, 2026", url: "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" }
+        { title: "aktiencheck.de: Börse heute – EZB entscheidet (17.12.2026)", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" },
+        { title: "ms-aktuell: DAX fällt vor dem EZB-Zinsentscheid deutlich unter 25.000 Punkte", url: "https://ms-aktuell.de/welt/dax-25000-punkte-16-12-2026/" },
+        { title: "aktiencheck.de: EZB-Zinsentscheid – Letzte Anhebung oder erst der Anfang?", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-letzte-anhebung-oder-erst-der-anfang-was-die-datenwoche-fuer" }
       ]
     },
     /* 2 MÄRKTE: US-INDIZES */
     {
-      id: "markets-wall-street-di-12-15", cats: ["markets"], when: "Schlussstände Di 15.12.2026",
-      headline: "Wall Street: S&P 500, Dow und Nasdaq schließen am Dienstag tiefer – Dow und Nasdaq im Jahresminus",
-      sec30: "Zum Handelsschluss am Dienstag verlor der S&P 500 1,30 % auf 6.893,46 Punkte, der Dow Jones 1,62 % (-786,04 Punkte) auf 47.713,51 Punkte, die Nasdaq Composite 0,87 % auf 23.106,43 Punkte. Der Dow hat damit seinen fünften Verlusttag in Folge hinter sich; Dow und Nasdaq liegen laut The Company Chronicle seit Jahresbeginn im Minus.",
+      id: "markets-wall-street-mi-12-16", cats: ["markets"], when: "Schlussstände Mi 16.12.2026",
+      headline: "Wall Street: S&P 500, Nasdaq und Dow schließen am Mittwoch höher – Chipwerte gefragt",
+      sec30: "Nach den Verlusten vom Dienstag stiegen die US-Indizes am Mittwoch laut aktiencheck.de: S&P 500 +1,17 % auf 6.974,08 Punkte, Nasdaq Composite +1,48 % auf 23.448,50 Punkte, Dow Jones +0,43 % auf 47.916,42 Punkte. AMD, Nvidia und Micron gewannen deutlich. Die Werte stammen aus einer einzelnen Quelle.",
       blocks: [
         { h: "Wie schlossen die US-Indizes?", items: [
-          { tag: "fakt", text: "Laut The Company Chronicle: S&P 500 -91,12 Punkte (-1,30 %) auf 6.893,46; Dow -786,04 Punkte (-1,62 %) auf 47.713,51; Nasdaq Composite -202,32 Punkte (-0,87 %) auf 23.106,43; Russell 2000 -1,34 % auf 2.585,55. Der VIX stieg auf 25,40 (zuvor 24,61). Alle 11 S&P-Sektoren fielen, Energie -2,3 %, Materialien -2,2 %.",
+          { tag: "fakt", text: "Laut aktiencheck.de: S&P 500 6.974,08 Punkte (+1,17 %), Nasdaq Composite 23.448,50 Punkte (+1,48 %), Nasdaq 100 +2,04 %, Dow Jones 47.916,42 Punkte (+0,43 %). Die Prozentwerte passen rechnerisch zu den Dienstagsschlüssen (6.893,46 / 23.106,43 / 47.713,51).",
             ask: [{ label: "S&P 500 erklärt", ref: "n:sp500" }, { label: "Nasdaq erklärt", ref: "n:nasdaq" }, { label: "Dow erklärt", ref: "n:dow" }] },
-          { tag: "fakt", text: "Seit Jahresbeginn liegt der Dow bei -0,7 %, die Nasdaq bei -0,6 %, der S&P 500 bei +0,7 %. Am Montag hatten die Indizes laut AP/La Nación bei 6.984,58 (S&P), 48.499,55 (Dow) und 23.308,75 Punkten (Nasdaq) geschlossen." },
-          { tag: "unbestaetigt", text: "Ein AP-Text nennt Tagesverluste von 349,78 Punkten (Dow) und 135,56 Punkten (Nasdaq), die sich offenbar auf die Jahresentwicklung beziehen; die Schlusswerte oben stimmen in mehreren Quellen überein." }
+          { tag: "unbestaetigt", text: "Eine zweite, unabhängige Quelle für die Mittwochsschlusskurse lag bei der Recherche nicht vor. Eine Suchtreffer-Seite nennt für Dienstag abweichende, deutlich größere Verluste; die Dienstagswerte oben stimmen in mehreren Quellen überein." }
         ]},
         { h: "Was nennen Berichte als Gründe?", items: [
-          { tag: "fakt", text: "Laut Eurasia Business News lagen die Futures vorbörslich 0,5 bis 0,6 % im Plus, die Gewinne verflogen im Tagesverlauf. Als Hintergründe nennt der Bericht Sorgen über KI-Gewinne, hartnäckige Inflation und mögliche Zinserhöhungen.",
-            ask: [{ label: "Warum bewegen sich Börsen?", ref: "e:why-markets-move" }, { label: "PPI und Fed", ref: "s:4" }] },
-          { tag: "fakt", text: "Nvidia fiel um 3,6 % auf 119,22 Dollar nach einem Reuters-Bericht über gestoppte China-Chiplieferungen (laut The Company Chronicle) und markierte laut Eurasia Business News ein neues Jahrestief. Pfizer verlor 4,9 % nach einer niedrigeren Umsatzprognose für 2027. Oracle stieg um 9,9 % auf 108,32 Dollar.",
-            ask: [{ label: "Oracle und Nvidia", ref: "s:14" }] }
+          { tag: "fakt", text: "Laut aktiencheck.de gewannen AMD 9,3 %, Nvidia 3,4 % und Jabil 21 % nach Zahlen; Micron stieg um 7,9 %. Die Quelle nennt keine Ursache für die breite Erholung.",
+            ask: [{ label: "Warum bewegen sich Börsen?", ref: "e:why-markets-move" }, { label: "Tech heute", ref: "s:14" }] },
+          { tag: "fakt", text: "Der Nasdaq 100 liegt trotz des Anstiegs rund 16 % unter seinem Rekord von Anfang Oktober.",
+            ask: [{ label: "Warum Nasdaq so reagiert", ref: "chain:nasdaq-why" }] }
+        ]},
+        { h: "Was zeigten die Vortage?", items: [
+          { tag: "fakt", text: "Am Dienstag hatten S&P 500 (-1,30 %), Dow (-1,62 %, fünfter Verlusttag in Folge) und Nasdaq (-0,87 %) nachgegeben; Nvidia markierte laut Finviz ein neues Jahrestief. JPMorgan senkte laut TheStreet sein Jahresendziel 2027 für den S&P 500 von 8.200 auf 7.700, Jefferies von 9.000 auf 8.200." }
         ]},
         { h: "Wie ging es in Asien zu?", items: [
-          { tag: "fakt", text: "Laut Eurasia Business News fiel der Kospi um 4,3 % auf 4.911,69 Punkte (Samsung -4,5 %), der Nikkei um 1,1 % auf 58.061,26 Punkte, der Hang Seng um 1,2 %." }
+          { tag: "fakt", text: "Am Donnerstagmorgen lagen laut aktiencheck.de der Nikkei 225 bei 59.765,96 Punkten (rund +3,0 %), der Kospi rund 2 % und der Taiex 3,8 % höher; der Hang Seng gab 0,2 % nach. Die Futures für den S&P 500 deuten auf +0,7 %, für den Nasdaq 100 auf +1,3 %." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Die Verluste waren breit über Branchen verteilt. Welche Rolle Zinsen, Inflation und KI-Themen jeweils spielten, nennen die Quellen nicht eindeutig. Dies ist keine Anlageberatung." }
+          { tag: "einordnung", text: "Nach zwei gegenläufigen Tagen ist die Richtung offen; Zinsentscheidungen und Chip-Zahlen am Donnerstag gelten als nächste Impulse. Dies ist keine Anlageberatung." }
         ]}
       ],
       reaction: "DAX in Meldung 1, Rohstoffe und Renditen in Meldung 3, Fed in Meldung 4, Tech in Meldung 14.",
       terms: ["rendite", "leitzins"],
       followups: ["e:why-markets-move", "e:rates-stocks", "chain:nasdaq-why"],
       sources: [
-        { title: "The Company Chronicle: Stocks close lower – Dow drops 786 points, Dow and Nasdaq now down for 2026", url: "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" },
-        { title: "Eurasia Business News: Stock Market today, December 15, 2026", url: "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" },
-        { title: "La Nación (AP): How major US stock indexes fared Monday 12/14/2026", url: "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/" }
+        { title: "aktiencheck.de: Börse heute – EZB entscheidet (17.12.2026)", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" },
+        { title: "Finviz: Stocks stumble again as Dow, Nasdaq turn red for 2026 (15.12.)", url: "https://finviz.com/news/433929/stocks-stumble-again-as-dow-nasdaq-turn-red-for-2026" },
+        { title: "Honolulu Star-Advertiser: Dow drops 786 points (15.12.)", url: "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/" },
+        { title: "TheStreet Pro: Williams sees some further tightening next year", url: "https://pro.thestreet.com/stock-market-today/williams-sees-some-further-tightening-next-year-as-ai-has-become-a-persistent-inflation-driver" }
       ]
     },
     /* 3 MÄRKTE: ÖL, GOLD, RENDITEN, BITCOIN */
     {
-      id: "markets-brent-gold-renditen-bitcoin-di-12-15", cats: ["markets"], when: "Di 15.12.2026 (Bund und EUR/USD: Stand Fr 11.12.)",
-      headline: "Brent schließt bei 83,17 Dollar – US-Rendite 4,84 %, Gold uneinheitlich, Bitcoin bei rund 45.300 Dollar",
-      sec30: "Brent (Februar) schloss am Dienstag laut Eurasia Business News bei 83,17 Dollar (-1,9 %), WTI bei 76,08 Dollar; beide auf dem niedrigsten Schlussstand seit August. Die Rendite zehnjähriger US-Staatsanleihen lag bei 4,84 %. Gold meldeten die Quellen uneinheitlich, Bitcoin lag bei rund 45.300 Dollar. Für Bund-Rendite (3,12 %) und EUR/USD (1,082 $) liegen nur Freitagswerte vor.",
+      id: "markets-brent-gold-renditen-do-12-17", cats: ["markets"], when: "Momentaufnahme Do 17.12.2026 morgens",
+      headline: "Brent steigt auf rund 88 Dollar – Euro bei 1,068 Dollar, US-Rendite um 4,9 %, Gold und Bitcoin kaum belegt",
+      sec30: "Brent liegt am Donnerstagmorgen laut aktiencheck.de bei 88,10 Dollar (rund +2 %), nach einem Anstieg von etwa 3,6 % am Mittwoch. Der Euro kostet rund 1,068 Dollar, die zehnjährige US-Rendite liegt bei etwa 4,9 %, die Bundrendite bei 3,11 %. Gold notiert bei rund 3.680 Dollar, Bitcoin bei rund 45.000 Dollar. Alle Angaben sind Momentaufnahmen aus einer Quelle.",
       blocks: [
         { h: "Was geschah am Ölmarkt?", items: [
-          { tag: "fakt", text: "Brent (Februar-Kontrakt) schloss laut Eurasia Business News bei 83,17 Dollar (-1,61 Dollar, -1,9 %), WTI (Januar) bei 76,08 Dollar (-1,9 %). Die API meldete einen Rohöl-Lagerabbau von 1,43 Mio. Barrel (erwartet: Aufbau von 1,2 Mio.). Spekulanten bauten laut dem Bericht ihre WTI-Short-Positionen aus.",
+          { tag: "fakt", text: "Brent kostet laut aktiencheck.de 88,10 Dollar je Barrel (rund +2 %), nachdem der Preis am Mittwoch um etwa 3,6 % gestiegen war und am Dienstag ein Viermonatstief erreicht hatte. Als Gründe nennt die Quelle Tankerangriffe im Nahen Osten und einen unerwarteten Rückgang der US-Rohölvorräte.",
             ask: [{ label: "Brent und WTI", ref: "e:brent-wti" }, { label: "Preisdetails", ref: "n:brent" }, { label: "Öl und Aktien", ref: "chain:oil-to-markets" }] },
-          { tag: "fakt", text: "Neue Angriffsmeldungen in der Straße von Hormus dämpften den Rückgang laut The Company Chronicle.",
-            ask: [{ label: "Straße von Hormus", ref: "e:hormuz" }] }
+          { tag: "fakt", text: "Zur Lage an der Straße von Hormus siehe Meldung 9.",
+            ask: [{ label: "Straße von Hormus", ref: "e:hormuz" }, { label: "Hormus-Meldung", ref: "s:9" }] }
         ]},
         { h: "Was geschah bei Renditen und Devisen?", items: [
-          { tag: "fakt", text: "Die 10-Jahres-Rendite der USA sank laut The Company Chronicle um 2 Basispunkte auf 4,84 %, die 2-Jahres-Rendite um 5 Basispunkte auf 4,67 %, die 30-Jahres-Rendite blieb bei 5,24 %.",
-            ask: [{ label: "Was ist die Rendite?", ref: "e:yield-meaning" }, { label: "Zahl im Detail", ref: "n:ust10" }] },
-          { tag: "fakt", text: "Die Rendite zehnjähriger Bundesanleihen lag laut Deutsche Börse am Freitag, 11.12., bei 3,12 % (Vorwoche 3,24 %); der Euro kostete laut den Berichten der Vorausgabe rund 1,082 Dollar. Ein Dienstagswert lag nicht vor.",
-            ask: [{ label: "Bund im Detail", ref: "n:bund10" }, { label: "EUR/USD erklärt", ref: "e:eurusd-meaning" }] }
+          { tag: "fakt", text: "Die zehnjährige US-Rendite liegt laut aktiencheck.de bei etwa 4,9 %, die zehnjährige Bundrendite bei 3,11 %. Der Euro kostet rund 1,068 Dollar, nahe seinem Tief seit 21 Monaten.",
+            ask: [{ label: "Was ist die Rendite?", ref: "e:yield-meaning" }, { label: "Bund im Detail", ref: "n:bund10" }, { label: "EUR/USD erklärt", ref: "e:eurusd-meaning" }] },
+          { tag: "fakt", text: "Laut aktiencheck.de rentierte die zehnjährige italienische Anleihe bei 4,15 %, die französische bei 4,47 %." }
         ]},
         { h: "Was geschah bei Gold und Bitcoin?", items: [
-          { tag: "unbestaetigt", text: "Gold: Eurasia Business News nennt den Kassa-Bid bei 3.694,90 Dollar (-0,21 %), The Company Chronicle die Februar-Futures bei rund 3.730 Dollar (+1,1 %). Die Angaben widersprechen sich in der Richtung; Zeitpunkt und Kontrakt unterscheiden sich.",
-            ask: [{ label: "Warum Gold?", ref: "e:gold-why" }, { label: "Gold im Detail", ref: "n:gold" }] },
-          { tag: "fakt", text: "Bitcoin lag laut Eurasia Business News bei rund 45.300 Dollar (Tagesspanne 43.666 bis 47.205 Dollar), rund 64,5 % unter dem Rekord von 126.080 Dollar. Spot-ETFs verzeichneten am Montag Abflüsse von 289 Mio. Dollar, der Fear & Greed Index stand bei 5 von 100.",
-            ask: [{ label: "Was ist Bitcoin?", ref: "e:bitcoin-what" }] }
+          { tag: "fakt", text: "Gold notiert laut aktiencheck.de bei rund 3.680 Dollar je Unze, Bitcoin bei rund 45.000 Dollar. Eine Veränderung gegenüber dem Vortag und Gründe nennt die Quelle nicht.",
+            ask: [{ label: "Warum Gold?", ref: "e:gold-why" }, { label: "Was ist Bitcoin?", ref: "e:bitcoin-what" }] },
+          { tag: "unbestaetigt", text: "Am Dienstag hatten Quellen für Gold uneinheitliche Richtungen gemeldet (Kassa leicht im Minus, Future im Plus). Ein bestätigter Mittwochsschluss lag nicht vor." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Ölpreis und Renditen gaben leicht nach, während Aktien und Bitcoin unter Druck standen. Ein einheitliches Muster nennen die Quellen nicht. Dies ist keine Anlageberatung." }
+          { tag: "einordnung", text: "Die Angaben sind Momentaufnahmen aus einer Quelle ohne bestätigte Schlusskurse. Ob der Ölpreisanstieg anhält, hängt laut Berichten von der Lage in der Region ab. Dies ist keine Anlageberatung." }
         ]}
       ],
       reaction: "Aktien in Meldung 1 und 2, Fed in Meldung 4, EZB in Meldung 6, Energie in Meldung 15.",
       terms: ["brent", "wti", "rendite"],
       followups: ["e:brent-wti", "e:yield-meaning", "e:gold-why"],
       sources: [
-        { title: "Eurasia Business News: Stock Market today, December 15, 2026", url: "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" },
-        { title: "The Company Chronicle: Stocks close lower – Dow drops 786 points", url: "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" },
-        { title: "Deutsche Börse (dpa-AFX): Anleihen – Aktienmarktschwäche stützt", url: "https://live.deutsche-boerse.com/nachrichten/anleihen-aktienmarktschwaeche-stuetzt" }
+        { title: "aktiencheck.de: Börse heute – EZB entscheidet (17.12.2026)", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" },
+        { title: "aktiencheck.de: EZB-Zinsentscheid – 10 Punkte vor der Sitzung", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-10-punkte-2026-12-17" },
+        { title: "TheStreet Pro: Marktbericht vom 15.12.2026", url: "https://pro.thestreet.com/stock-market-today/williams-sees-some-further-tightening-next-year-as-ai-has-become-a-persistent-inflation-driver" }
       ]
     },
-    /* 4 WIRTSCHAFT: FED / PPI */
+    /* 4 WIRTSCHAFT: FED */
     {
-      id: "economy-fed-ppi-12-15", cats: ["economy"], when: "Fed-Entscheid Mi 9.12.2026 · PPI-Bericht Di 15.12.2026",
-      headline: "US-Erzeugerpreise: Kernrate steigt im November um 0,4 Prozent – Terminmärkte sehen weitere Fed-Erhöhung im Januar",
-      sec30: "Die Fed hatte am 9.12. den Leitzins einstimmig auf 4,00 bis 4,25 % angehoben. Der Erzeugerpreisbericht für November zeigte laut Berichten eine Kernrate von +0,4 % zum Vormonat (erwartet: +0,2 %) und 4,9 % zum Vorjahr; der Gesamtindex sank um 0,1 %. New-York-Fed-Präsident John Williams nannte die Inflation laut The Company Chronicle „much too high“.",
+      id: "economy-fed-williams-12-15", cats: ["economy"], when: "Fed-Entscheid Mi 9.12.2026 · Äußerungen und PPI Di 15.12.2026",
+      headline: "Fed: New-York-Fed-Präsident Williams erwartet weitere Zinserhöhungen – Terminmärkte sehen rund 80 Prozent für Januar",
+      sec30: "Die Fed hatte am 9.12. den Leitzins auf 4,00 bis 4,25 % angehoben. Laut TheStreet nannte New-York-Fed-Präsident John Williams KI inzwischen einen dauerhaften Inflationstreiber und erwartet wahrscheinlich weitere Erhöhungen im nächsten Jahr. Terminmärkte sehen rund 80 % Wahrscheinlichkeit für einen Schritt im Januar.",
       blocks: [
         { h: "Was hat die Fed entschieden?", items: [
-          { tag: "fakt", text: "Der FOMC erhöhte den Leitzins am 9.12. einstimmig (12:0) um 25 Basispunkte auf 4,00 bis 4,25 %. Der Median des Dot-Plots für Ende 2027 liegt laut cash-online bei 4,6 % (September: 4,1 %); 17 von 18 Mitgliedern erwarten mindestens zwei weitere Erhöhungen. Fed-Chef Kevin Warsh sagte laut Bericht: „We’re on the right track“.",
-            ask: [{ label: "Was ist die Fed-Erhöhung?", ref: "e:fed-hike" }, { label: "Was ist der Dot-Plot?", ref: "t:dot-plot" }] }
+          { tag: "fakt", text: "Die US-Notenbank hob den Leitzins am 9.12. um 25 Basispunkte auf 4,00 bis 4,25 % an (aktiencheck.de).",
+            ask: [{ label: "Was ist die Fed-Erhöhung?", ref: "e:fed-hike" }, { label: "Was ist ein Basispunkt?", ref: "t:basispunkt" }] }
         ]},
-        { h: "Was zeigte der Erzeugerpreisbericht?", items: [
-          { tag: "fakt", text: "Die Erzeugerpreise (PPI) lagen im November laut Eurasia Business News im Gesamtindex bei -0,1 % zum Vormonat (wie erwartet). Die Kernrate (ohne Nahrungsmittel, Energie und Handelsdienste) stieg um 0,4 % statt der erwarteten 0,2 % und um 4,9 % zum Vorjahr.",
-            ask: [{ label: "Was ist PPI?", ref: "e:ppi-what" }, { label: "Was sind Erzeugerpreise?", ref: "t:erzeugerpreise" }] }
+        { h: "Was sagte Williams?", items: [
+          { tag: "position", text: "Laut TheStreet sieht John Williams, Präsident der New-York-Fed, wahrscheinlich weitere Zinserhöhungen im nächsten Jahr. Er bezeichne KI als dauerhaften Inflationstreiber; es werde „quite some time“ dauern, bis Angebot und Nachfrage in der KI-Lieferkette ausgeglichen seien. Er erwarte rund 2,5 % Inflation im nächsten Jahr und 2 % erst 2029.",
+            ask: [{ label: "Was ist Inflation?", ref: "e:inflation-what" }] },
+          { tag: "fakt", text: "Williams ist laut TheStreet der sechste Fed-Vertreter, der sich nach der Erhöhung restriktiv äußerte. Die Terminmärkte sehen laut Bericht rund 80 % für eine Erhöhung im Januar und etwas über 50 % für März." }
         ]},
-        { h: "Was sagen Fed-Vertreter und Märkte?", items: [
-          { tag: "position", text: "Laut The Company Chronicle sagte John Williams, die Inflation sei „much too high“; er erwarte, dass weitere Straffung nötig sein dürfte, und sehe das 2-%-Ziel erst 2029 erreicht." },
-          { tag: "fakt", text: "Laut Eurasia Business News preisen Futures eine Wahrscheinlichkeit von rund 83 % für eine weitere Erhöhung bei der Sitzung am 26./27. Januar ein; cash-online nannte vor dem PPI-Bericht 67 %.",
-            ask: [{ label: "Warum Zentralbanken?", ref: "e:central-banks-why" }] },
-          { tag: "unbestaetigt", text: "Der Eurasia-Bericht nennt keine direkte Aussage eines Fed-Vertreters; das Williams-Zitat stammt aus The Company Chronicle und wurde in den übrigen Quellen nicht bestätigt." }
+        { h: "Was zeigten die Erzeugerpreise?", items: [
+          { tag: "fakt", text: "Die US-Erzeugerpreise lagen im November im Gesamtindex bei -0,1 % zum Vormonat. Die Kernrate stieg um 0,4 % statt der erwarteten 0,2 %.",
+            ask: [{ label: "Was ist PPI?", ref: "e:ppi-what" }, { label: "Erzeugerpreise", ref: "t:erzeugerpreise" }] },
+          { tag: "unbestaetigt", text: "Für die Jahresrate der Kernerzeugerpreise nennen Quellen unterschiedliche Werte: 4,9 % (Eurasia Business News, Vorausgabe) und 5,7 % (TheStreet)." }
+        ]},
+        { h: "Wie reagieren Strategen?", items: [
+          { tag: "position", text: "JPMorgan (Dubravko Lakos-Bujas) senkte laut TheStreet das Jahresendziel 2027 für den S&P 500 auf 7.700 (zuvor 8.200) und warnt vor einem Risiko einer Gewinnrezession 2028. Jefferies senkte auf 8.200 (zuvor 9.000) und erwartet Volatilität bis mindestens in die erste Jahreshälfte 2027." },
+          { tag: "position", text: "BofA-Stratege Michael Hartnett glaubt laut TheStreet, die Fed werde „einknicken“, wenn der S&P 500 unter 6.800 fällt." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Höhere Zinserwartungen wirken laut Marktbeobachtern vor allem auf Wachstums- und KI-Werte; die US-Renditen gaben am Dienstag dennoch leicht nach. Dies ist keine Anlageberatung.",
-            ask: [{ label: "Zinsen und Aktien", ref: "e:rates-stocks" }, { label: "Zinsen und Kredite", ref: "chain:rates-to-credit" }] }
+          { tag: "einordnung", text: "Höhere Zinsen belasten tendenziell Bewertungen von Wachstumsaktien. Ob die Fed im Januar tatsächlich erhöht, hängt von den nächsten Daten ab. Dies ist keine Anlageberatung.",
+            ask: [{ label: "Zinsen und Aktien", ref: "e:rates-stocks" }] }
         ]}
       ],
-      reaction: "Märkte in Meldung 1 bis 3, EZB in Meldung 6, Private Credit in Meldung 13.",
-      terms: ["leitzins", "erzeugerpreise", "dot-plot", "kerninflation"],
-      followups: ["e:fed-hike", "e:ppi-what", "e:central-banks-why"],
+      reaction: "Märkte in Meldung 1 bis 3, EZB in Meldung 6.",
+      terms: ["leitzins", "erzeugerpreise", "basispunkt"],
+      followups: ["e:fed-hike", "e:ppi-what", "e:rates-stocks"],
       sources: [
-        { title: "Eurasia Business News: Stock Market today, December 15, 2026", url: "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" },
-        { title: "The Company Chronicle: Stocks close lower – Dow drops 786 points", url: "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" },
-        { title: "cash-online: Warum Zinssorgen bei EZB und Fed den Dax belasten", url: "https://www.cash-online.de/a/warum-zinssorgen-bei-ezb-und-fed-den-dax-belasten-733367/" }
+        { title: "TheStreet Pro: Williams sees some further tightening next year as AI has become a persistent inflation driver", url: "https://pro.thestreet.com/stock-market-today/williams-sees-some-further-tightening-next-year-as-ai-has-become-a-persistent-inflation-driver" },
+        { title: "aktiencheck.de: EZB-Zinsentscheid – 10 Punkte", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-10-punkte-2026-12-17" },
+        { title: "Finviz: Stocks stumble again as Dow, Nasdaq turn red for 2026", url: "https://finviz.com/news/433929/stocks-stumble-again-as-dow-nasdaq-turn-red-for-2026" }
       ]
     },
-    /* 5 WIRTSCHAFT: ZEW */
+    /* 5 WIRTSCHAFT: KONJUNKTUR EUROPA */
     {
-      id: "economy-zew-12-15", cats: ["economy"], when: "Di 15.12.2026",
-      headline: "ZEW-Konjunkturerwartungen für Deutschland fallen im Dezember auf 24,0 Punkte",
-      sec30: "Der ZEW-Index zu den Konjunkturerwartungen für Deutschland sank im Dezember laut Berichten auf 24,0 Punkte (November: 35,6; erwartet rund 31). Die Einschätzung der aktuellen Lage verschlechterte sich auf -38,1 Punkte (November: -33,2). Für die Eurozone fiel der Erwartungsindex von 26,5 auf 21,6 Punkte.",
+      id: "economy-konjunktur-euroraum-12-17", cats: ["economy"], when: "Daten Di 15.–Do 17.12.2026",
+      headline: "Konjunktur im Euroraum: Einkaufsmanagerindizes und ZEW schwächer, Inflation im November bei 3,7 Prozent",
+      sec30: "Laut aktiencheck.de sank die Inflation im Euroraum im November auf 3,7 % (Oktober: 4,0 %); die Kernrate liegt bei 2,4 %. Der Einkaufsmanagerindex der Eurozone fiel auf 51,3 Punkte, der deutsche Industrieindex auf 52,1 (erwartet: 54,8), die ZEW-Erwartungen auf 24,0. Heute folgen ifo-Geschäftsklima und die endgültige Inflationsrate.",
       blocks: [
-        { h: "Was wurde veröffentlicht?", items: [
-          { tag: "fakt", text: "Laut finanzen.at und ms-aktuell sank der Erwartungsindex von 35,6 auf 24,0 Punkte und lag damit unter der Konsensprognose von rund 31 Punkten. Der Lageindikator fiel auf -38,1 Punkte (erwartet: etwa -36,3). Der Erwartungsindex für den Euroraum sank von 26,5 auf 21,6 Punkte.",
-            ask: [{ label: "Wie wirken Zinsen auf Konjunktur?", ref: "e:central-banks-why" }] },
-          { tag: "fakt", text: "Laut aktiencheck fielen die Erwartungen für Banken besonders stark (-8,9 Punkte gegenüber November), während die Aussichten für den privaten Konsum um 5,1 Punkte stiegen." }
+        { h: "Welche Daten liegen vor?", items: [
+          { tag: "fakt", text: "Euroraum-Inflation im November: 3,7 % (Oktober 4,0 %); Kernrate ohne Energie und Nahrungsmittel 2,4 %. Das Ziel der EZB liegt bei 2 %.",
+            ask: [{ label: "Was ist Inflation?", ref: "e:inflation-what" }, { label: "Kerninflation", ref: "t:kerninflation" }] },
+          { tag: "fakt", text: "Der Einkaufsmanagerindex der Eurozone fiel auf 51,3 Punkte; der deutsche Industrieindex auf 52,1 Punkte (erwartet: 54,8). Die ZEW-Konjunkturerwartungen lagen bei 24,0 Punkten." },
+          { tag: "unbestaetigt", text: "Zum ZEW-Wert und zur Inflation nennen frühere Quellen teils abweichende Zahlen (die Vorausgabe nannte 3,7 % und ein anderer Absatz 4 %); ein Vorjahresvergleich wird hier nicht ausgewiesen." }
         ]},
-        { h: "Was nennen ZEW und Berichte als Gründe?", items: [
-          { tag: "position", text: "ZEW-Präsident Achim Wambach nannte laut finanznachrichten.de eine nachlassende Reformdynamik und fehlende Impulse aus der Privatwirtschaft; er verwies auf Bürokratie, Energiekosten sowie Rente und Gesundheit und äußerte sich kritisch zur Verschiebung der Rentenreform.",
-            ask: [{ label: "Rentenreform", ref: "s:8" }] },
-          { tag: "fakt", text: "Laut dpa-AFX wurden die Konjunkturerwartungen in diesem Jahr vor allem durch die Folgen des Iran-Kriegs belastet; vor dessen Ausbruch lagen sie im Februar bei 58,3 Punkten.",
-            ask: [{ label: "Ölpreis und Inflation", ref: "e:oil-inflation" }] }
+        { h: "Was steht heute an?", items: [
+          { tag: "fakt", text: "Um 10:00 Uhr erscheint das ifo-Geschäftsklima (Prognose 90,5, zuvor 90,6), um 11:00 Uhr die endgültige Euroraum-Inflation für November (Prognose 3,7 %, zuvor 4,0 %). In den USA folgen um 14:30 Uhr Erstanträge auf Arbeitslosenhilfe (Prognose 195.000) und der Philly-Fed-Index (Prognose 10,0 nach 6,3)." }
         ]},
-        { h: "Wie reagierten die Märkte?", items: [
-          { tag: "fakt", text: "Laut dpa-AFX gehörte die ZEW-Eintrübung zu den Gründen für die Kursverluste im DAX am Dienstag.",
-            ask: [{ label: "DAX am Dienstag", ref: "s:1" }] }
-        ]},
-        { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Der ZEW-Index misst Erwartungen von Finanzmarktexperten, keine tatsächliche Wirtschaftsleistung. Er zeigt die Stimmung für die nächsten sechs Monate." }
+        { h: "Warum ist das wichtig?", items: [
+          { tag: "einordnung", text: "Schwächere Konjunkturdaten bei weiterhin hoher Inflation machen die Lage für Zentralbanken schwieriger: Zinserhöhungen dämpfen Preise, können aber auch das Wachstum bremsen.",
+            ask: [{ label: "Warum Zentralbanken?", ref: "e:central-banks-why" }, { label: "EZB-Entscheidung", ref: "s:6" }] }
         ]}
       ],
-      reaction: "DAX in Meldung 1, EZB in Meldung 6, Rente in Meldung 8.",
-      terms: ["inflation"],
-      followups: ["e:central-banks-why", "e:oil-inflation", "e:companies-costs"],
+      reaction: "EZB in Meldung 6, DAX in Meldung 1.",
+      terms: ["inflation", "kerninflation"],
+      followups: ["e:inflation-what", "e:central-banks-why", "e:inflation-expectations"],
       sources: [
-        { title: "ARIVA/dpa-AFX: ROUNDUP Deutschland – ZEW-Konjunkturerwartungen sinken stärker als erwartet", url: "https://www.ariva.de/news/roundup-deutschland-zew-konjunkturerwartungen-sinken-12241834" },
-        { title: "ms-aktuell: ZEW Konjunkturerwartungen fallen stärker als erwartet (15.12.2026)", url: "https://ms-aktuell.de/welt/zew-konjunkturerwartungen-15-12-2026/" },
-        { title: "finanznachrichten.de: ZEW-Konjunkturerwartungen zum Jahresende gesunken", url: "https://www.finanznachrichten.de/nachrichten-2026-12/70389820-zew-konjunkturerwartungen-zum-jahresende-gesunken-003.htm" },
-        { title: "finanzen.at: ZEW-Konjunkturerwartungen Deutschland schwächer als erwartet", url: "https://www.finanzen.at/nachrichten/aktien/zew-konjunkturerwartungen-deutschland-schwacher-als-erwartet-1036841963" }
+        { title: "aktiencheck.de: EZB-Zinsentscheid – 10 Punkte", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-10-punkte-2026-12-17" },
+        { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" },
+        { title: "aktiencheck.de: EZB-Zinsentscheid – Letzte Anhebung oder erst der Anfang?", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-letzte-anhebung-oder-erst-der-anfang-was-die-datenwoche-fuer" }
       ]
     },
     /* 6 WIRTSCHAFT: EZB / BoE */
     {
-      id: "economy-ezb-boe-12-17", cats: ["economy"], when: "Entscheidungen Do 17.12.2026",
-      headline: "EZB und Bank of England entscheiden am Donnerstag über ihre Leitzinsen",
-      sec30: "Die EZB entscheidet am Donnerstag, 17.12., um 14:15 Uhr; die Pressekonferenz folgt um 14:45 Uhr. In einer Reuters-Umfrage erwarteten alle befragten Ökonomen eine Anhebung des Einlagensatzes um 25 Basispunkte von 2,50 % auf 2,75 %. Bei der Bank of England halten Analysten die Entscheidung für knapp; MUFG sieht eine Wahrscheinlichkeit von rund 60 % für eine Erhöhung auf 4,25 %.",
+      id: "economy-ezb-boe-12-17", cats: ["economy"], when: "Entscheidungen Do 17.12.2026 (EZB 14:15 Uhr, BoE 13:00 Uhr)",
+      headline: "EZB entscheidet heute über den Einlagensatz – Erhöhung auf 2,75 Prozent erwartet, Bank of England mit geteilter Erwartung",
+      sec30: "Alle 73 von Reuters befragten Ökonomen erwarten, dass die EZB den Einlagensatz heute um 0,25 Punkte von 2,50 % auf 2,75 % anhebt, die dritte Erhöhung des Jahres. Bei der Bank of England erwarten nur 34 von 60 Ökonomen eine Erhöhung von 4,00 % auf 4,25 %. Das Ergebnis lag bei Redaktionsschluss nicht vor.",
       blocks: [
-        { h: "Was wird bei der EZB erwartet?", items: [
-          { tag: "fakt", text: "Laut cash-online (Reuters-Umfrage vom 7. bis 9.12.) erwarten alle befragten Ökonomen eine Anhebung des Einlagensatzes um 25 Basispunkte auf 2,75 %. Es wäre die dritte Erhöhung des Jahres nach Juni und September. Der Hauptrefinanzierungssatz liegt bei 2,65 %, der Spitzenrefinanzierungssatz bei 2,9 %.",
-            ask: [{ label: "Was ist eine EZB-Erhöhung?", ref: "e:ecb-hike" }, { label: "Was ist ein Basispunkt?", ref: "t:basispunkt" }] },
-          { tag: "unbestaetigt", text: "Die Zahl der Befragten wird mit 71 oder 73 angegeben. Zum weiteren Weg widersprechen sich die Berichte: Ein Bericht nennt 34 Ökonomen, die danach das Ende des Zyklus erwarten, und 38 mit einem weiteren Schritt auf 3 % (am ehesten im März 2027); eine Überschrift von cash-online nennt dagegen „46 von 71“ für das Ende nach der dritten Erhöhung." }
+        { h: "Was wird erwartet?", items: [
+          { tag: "fakt", text: "EZB: Beschluss um 14:15 Uhr, Pressekonferenz mit Christine Lagarde um 14:45 Uhr, Prognosebericht um 15:45 Uhr. Erwartet wird laut Reuters-Umfrage eine Anhebung des Einlagensatzes auf 2,75 %.",
+            ask: [{ label: "Was bedeutet eine EZB-Erhöhung?", ref: "e:ecb-hike" }, { label: "Was ist der Leitzins?", ref: "t:leitzins" }] },
+          { tag: "fakt", text: "Bank of England: Erwartet wird laut Reuters-Umfrage eine Erhöhung von 4,00 % auf 4,25 %, die aber nur 34 von 60 Ökonomen vorhersagen. Die Norges Bank entscheidet um 10:00 Uhr; erwartet wird Beibehaltung bei 4,50 %.",
+            ask: [{ label: "Warum erhöhen Zentralbanken?", ref: "e:central-banks-why" }] }
         ]},
-        { h: "Was nennen Berichte als Hintergrund?", items: [
-          { tag: "fakt", text: "Laut cash-online liegt die Teuerung im Euroraum bei rund 3,7 %; die Ölpreise sind seit Februar um rund 30 % gestiegen, die Gasspeicherstände liegen mit rund 61 % auf dem niedrigsten Wert für die Jahreszeit seit mindestens 15 Jahren.",
-            ask: [{ label: "Ölpreis und Inflation", ref: "e:oil-inflation" }, { label: "Was ist Inflation?", ref: "e:inflation-what" }] },
-          { tag: "unbestaetigt", text: "Im selben Artikel wird die Euroraum-Inflation einmal mit 3,7 % (gesunken), an anderer Stelle mit 4 % (gestiegen) angegeben." }
+        { h: "Wie geht es danach weiter?", items: [
+          { tag: "fakt", text: "Laut aktiencheck.de ist eine weitere Erhöhung im März auf 3,00 % am Geldmarkt mit unter 45 % eingepreist. Erstmals enthält die EZB-Projektion einen Wert für 2029.",
+            ask: [{ label: "Was ist ein Basispunkt?", ref: "t:basispunkt" }] },
+          { tag: "position", text: "Robert Greil (Merck Finck) sieht den Schritt laut cash-online als vorerst letzte Anhebung; Gunter Deuber (Raiffeisen Bank International) hält einen weiteren Schritt im März für möglich. Die Danske Bank erwartet laut aktiencheck.de eine höhere Inflationsprognose für 2027 (2,9 statt 2,5 %)." }
         ]},
-        { h: "Was wird bei der Bank of England erwartet?", items: [
-          { tag: "fakt", text: "MUFG erwartet eine Anhebung um 25 Basispunkte auf 4,25 % (Wahrscheinlichkeit rund 60 %) bei einer Abstimmung von 5:4; Goldman Sachs erwartet ebenfalls eine Erhöhung am 17.12. Das UK-Verbraucherpreisniveau (CPI) für November wird heute, Mittwoch, veröffentlicht; Morningstar nennt einen Konsens von 3,9 %.",
-            ask: [{ label: "Warum Zentralbanken?", ref: "e:central-banks-why" }] },
-          { tag: "unbestaetigt", text: "Die Arbeitsmarktzahlen vom Dienstag lagen in den Recherchen nicht vor; die Reuters-Umfrage der Vorausgabe sah bei 56 Ökonomen noch eine knappe Mehrheit für unveränderte Zinsen." }
+        { h: "Was ändert sich bei der Führung?", items: [
+          { tag: "fakt", text: "Lagarde gibt ihr Amt laut Berichten Anfang Februar 2027 ab; ihre letzte Zinssitzung leitet sie am 4. Februar. Als Nachfolger soll der Spanier Pablo Hernández de Cos ernannt werden; die Staats- und Regierungschefs einigten sich laut cash-online Ende November, die formale Ernennung soll beim EU-Gipfel im Dezember folgen." },
+          { tag: "unbestaetigt", text: "Zum Abschluss: Eine Seite (deltavalue.de) beschreibt die Anhebung bereits als erfolgt. Das passt nicht zu den übrigen Quellen und ist unbestätigt; das tatsächliche Ergebnis lag bei Redaktionsschluss nicht vor." }
         ]},
-        { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Die EZB-Erhöhung gilt als weitgehend eingepreist; für Märkte kann deshalb vor allem der Ausblick auf weitere Schritte wichtig sein. Dies ist keine Anlageberatung.",
-            ask: [{ label: "Zinsen und Aktien", ref: "e:rates-stocks" }] }
+        { h: "Was bedeutet das für Verbraucher?", items: [
+          { tag: "einordnung", text: "Laut aktiencheck.de können höhere Einlagensätze Spielraum für bessere Sparzinsen schaffen; bei 3,7 % Inflation bleibt der reale Ertrag vieler Sparkonten negativ. Bauzinsen richten sich stärker nach langlaufenden Renditen. Bankaktien profitieren tendenziell von höheren Zinsen, Immobilienwerte leiden." }
         ]}
       ],
-      reaction: "Fed in Meldung 4, DAX in Meldung 1, ZEW in Meldung 5.",
+      reaction: "Konjunkturdaten in Meldung 5, Fed in Meldung 4, DAX in Meldung 1.",
       terms: ["leitzins", "basispunkt", "inflation"],
       followups: ["e:ecb-hike", "e:central-banks-why", "e:oil-inflation"],
       sources: [
-        { title: "cash-online: Warum Zinssorgen bei EZB und Fed den Dax belasten", url: "https://www.cash-online.de/a/warum-zinssorgen-bei-ezb-und-fed-den-dax-belasten-733367/" },
-        { title: "cash-online: Dritte EZB-Zinserhöhung erwartet – für 46 von 71 Ökonomen ist dann Schluss", url: "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/" },
-        { title: "MUFG Research: European Macro 14 December 2026 – BoE", url: "https://www.mufgresearch.com/macro/european-macro-14-december-2026-boe/" },
-        { title: "Khaleej Times: Goldman Sachs expects BoE to hike rates this week", url: "https://www.khaleejtimes.com/business/goldman-sachs-expects-boe-to-hike-rates-this-week-hold-likely-in-2027-2" }
+        { title: "aktiencheck.de: EZB-Zinsentscheid – 10 Punkte vor der Sitzung", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-10-punkte-2026-12-17" },
+        { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" },
+        { title: "aktiencheck.de: EZB-Zinsentscheid – Ökonomen erwarten Anhebung auf 2,75 Prozent", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-oekonomen-erwarten-am-17-dezember-die-anhebung-auf-275-prozent" },
+        { title: "aktiencheck.de: EZB-Zinsentscheid – Letzte Anhebung oder erst der Anfang?", url: "https://aktiencheck.de/artikel/ezb-zinsentscheid-letzte-anhebung-oder-erst-der-anfang-was-die-datenwoche-fuer" }
       ]
     },
     /* 7 DEUTSCHLAND: HAUSHALT */
     {
-      id: "germany-haushalt-2027-12-16", cats: ["germany"], when: "Stand 16.12.2026 (Bundestag: laut Euronews 27.11.)",
-      headline: "Bundeshaushalt 2027: Was bekannt ist – höhere Ausgaben und höhere Nettokreditaufnahme",
-      sec30: "Die Quellen der Recherche beschreiben den Bundeshaushalt 2027 mit Ausgaben von rund 555 Milliarden Euro und einer Nettokreditaufnahme im Kernhaushalt von rund 118,7 Milliarden Euro (Regierungsentwurf). Laut Euronews beschloss der Bundestag den Haushalt Ende November. Zum aktuellen Verfahrensstand im Bundesrat liegen keine belastbaren Angaben vor.",
+      id: "germany-haushalt-2027-beschlossen", cats: ["germany"], when: "Bundestagsbeschluss Fr 27.11.2026",
+      headline: "Bundeshaushalt 2027: Bundestag beschließt Etat mit rund 556 Milliarden Euro und etwa 210 Milliarden Euro Neuverschuldung",
+      sec30: "Der Bundestag hat den Haushalt 2027 am 27.11. mit den Stimmen von CDU/CSU und SPD beschlossen (317 Ja, 260 Nein). Laut Euronews umfasst der Kernhaushalt rund 556 Milliarden Euro; die geplante Neuverschuldung beträgt rund 210,4 Milliarden Euro inklusive Sondervermögen.",
       blocks: [
-        { h: "Was wurde beschlossen oder vorgeschlagen?", items: [
-          { tag: "fakt", text: "Laut dpa-Bericht zur Kabinettsvorlage sah der Regierungsentwurf im Kernhaushalt 2027 eine Nettokreditaufnahme von 118,7 Milliarden Euro vor (Eckwert Ende April: 110,8 Milliarden Euro); laut Handelsblatt ergibt sich ein Gesamtdefizit des Bundes von 203,7 Milliarden Euro bei Ausgaben von 555,4 Milliarden Euro.",
-            ask: [{ label: "Wie funktioniert der Haushalt?", ref: "e:haushalt-basics" }] },
-          { tag: "fakt", text: "Euronews berichtete am 27.11. über die Bundestagsberatung zum Haushalt 2027 mit steigender Neuverschuldung. Details der Abstimmung lagen bei der Recherche nicht vor." },
-          { tag: "unbestaetigt", text: "Ein Bundesrats-Termin am 18.12. wurde in der Vorausgabe genannt; in den heutigen Recherchen ließ er sich nicht bestätigen." }
+        { h: "Was wurde beschlossen?", items: [
+          { tag: "fakt", text: "Der Bundestag verabschiedete den Haushalt 2027 mit 317 Ja- und 260 Nein-Stimmen. Der Kernhaushalt umfasst rund 556 Mrd. Euro, 31,4 Mrd. Euro mehr als im Vorjahr. Die Steuereinnahmen liegen mit 391,3 Mrd. Euro unter den ursprünglichen Erwartungen der Regierung.",
+            ask: [{ label: "Wie funktioniert ein Haushalt?", ref: "e:haushalt-basics" }] }
         ]},
-        { h: "Was ändert sich konkret und warum?", items: [
-          { tag: "fakt", text: "Laut dpa wurde eine Lücke von 21 Milliarden Euro aus dem April unter anderem durch eine einprozentige Einsparvorgabe für alle Ressorts geschlossen; zudem wird ein großer Teil der Rücklage herangezogen.",
+        { h: "Was ändert sich konkret?", items: [
+          { tag: "fakt", text: "Die Neuverschuldung beträgt rund 210,4 Mrd. Euro, davon 123 Mrd. im Kernhaushalt, 57,8 Mrd. im Sondervermögen Infrastruktur und Klimaneutralität und 29,6 Mrd. im Sondervermögen Bundeswehr. Das ist laut Euronews der zweithöchste Wert nach 2021.",
             ask: [{ label: "Was ist die Schuldenbremse?", ref: "e:debt-brake" }] },
-          { tag: "position", text: "Finanzminister Lars Klingbeil verteidigt laut ZDF die neue Verschuldung vor allem mit steigenden Verteidigungsausgaben und betont, er lege einen verfassungsgemäßen Haushalt vor." }
+          { tag: "fakt", text: "Der reguläre Verteidigungsetat steigt von 82,7 auf 109,7 Mrd. Euro; hinzu kommen 29,6 Mrd. aus dem Sondervermögen und 11,6 Mrd. für die Ukraine. Der Bundeszuschuss zur Rentenversicherung wird um 3 Mrd. Euro gekürzt; die Zinsausgaben steigen auf 41,9 Mrd. Euro.",
+            ask: [{ label: "Verteidigungsausgaben", ref: "e:nato-target" }] }
         ]},
-        { h: "Wer unterstützt, wer kritisiert?", items: [
-          { tag: "unbestaetigt", text: "Zu Kritik der Opposition oder von Ökonomen am Haushalt 2027 lagen in den heutigen Quellen keine belegten Aussagen vor." }
+        { h: "Warum?", items: [
+          { tag: "position", text: "Finanzminister Lars Klingbeil (SPD) sagte laut Euronews, man werde den Menschen „auch etwas zumuten“ müssen; entscheidend sei, dass Belastungen gerecht verteilt werden. Konkrete Maßnahmen nannte er nicht." }
+        ]},
+        { h: "Wer unterstützt es?", items: [
+          { tag: "fakt", text: "Beschlossen wurde der Haushalt mit der Mehrheit von CDU/CSU und SPD.",
+            ask: [{ label: "Wie funktioniert eine Koalitionsmehrheit?", ref: "e:coalition-majority" }] }
+        ]},
+        { h: "Wer kritisiert es und womit?", items: [
+          { tag: "unbestaetigt", text: "Der herangezogene Euronews-Artikel nennt keine namentlichen Positionen der Opposition. 260 Abgeordnete stimmten gegen den Haushalt; ihre Begründungen sind in den Quellen nicht genannt." }
         ]},
         { h: "Welche Auswirkungen werden diskutiert?", items: [
-          { tag: "einordnung", text: "Höhere Nettokreditaufnahme bedeutet höheren Bedarf an Anleihe-Emissionen; wie sich das auf Zinsen auswirkt, hängt von vielen Faktoren ab.",
-            ask: [{ label: "Staatsanleihen und Rendite", ref: "e:yield-meaning" }] }
+          { tag: "fakt", text: "Laut Euronews soll das gesamtstaatliche Defizit 5,25 % der Wirtschaftsleistung erreichen und die Schuldenquote bis 2028 über 72 % steigen; auch ein EU-Defizitverfahren sei möglich. Für 2028 fehlen demnach bereits rund 25 Mrd. Euro." }
         ]}
       ],
-      reaction: "Verteidigung in Meldung 11, Rente in Meldung 8, EZB in Meldung 6.",
-      terms: ["schuldenbremse"],
+      reaction: "Rentenreform in Meldung 8, Rüstung in Meldung 11.",
+      terms: ["schuldenbremse", "koalition"],
       followups: ["e:haushalt-basics", "e:debt-brake", "e:nato-target"],
       sources: [
-        { title: "ZDFheute: Haushalt 2027 – Klingbeil verteidigt neue Schulden für Aufrüstung", url: "https://www.zdfheute.de/politik/deutschland/klingbeil-haushalt-neuverschuldung-100.html" },
-        { title: "Rhein-Neckar-Zeitung (dpa): Klingbeil plant 2027 höhere Ausgaben und mehr Schulden", url: "https://www.rnz.de/politik/nachrichten_artikel,-Haushalt-Klingbeil-plant-2027-hoehere-Ausgaben-und-mehr-Schulden-_arid,2368198.html" },
-        { title: "Euronews: Bundestag – Haushalt 2027, Neuverschuldung steigt", url: "https://de.euronews.com/2026/11/27/bundestag-rekordhaushalt-2027-neuverschuldung-steigt" }
+        { title: "Euronews: Bundestag beschließt Rekordhaushalt 2027 – Neuverschuldung steigt", url: "https://de.euronews.com/2026/11/27/bundestag-rekordhaushalt-2027-neuverschuldung-steigt" },
+        { title: "cash-online: Rentenreform 2026 – Bund kürzt Rentenzuschuss 2027 um drei Milliarden Euro", url: "https://www.cash-online.de/a/rentenreform-2026-bund-kuerzt-rentenzuschuss-2027-um-drei-milliarden-euro-731565/" }
       ]
     },
     /* 8 DEUTSCHLAND: RENTE */
     {
-      id: "germany-rente-verschoben-12-08", cats: ["germany"], when: "Meldungen vom 8.12.2026",
-      headline: "Rentenreform: Kabinettsbeschluss soll laut Regierungskreisen erst 2027 folgen",
-      sec30: "Die Koalition aus Union und SPD verschiebt laut ZDF und dpa den Kabinettsbeschluss zur Rentenreform auf 2027. Geplant ist, die abschlagsfreie Rente nach 45 Beitragsjahren zu reformieren und eine Kapitalrente ab 2028 einzuführen. Die Verschiebung stützt sich auf Angaben aus Regierungskreisen.",
+      id: "germany-rentenreform-2027", cats: ["germany"], when: "Stand Meldung Di 8.12.2026",
+      headline: "Rentenreform: Kabinettsbeschluss soll nach Börsen-Zeitung erst 2027 folgen – Kapitalrente im Entwurf noch nicht enthalten",
+      sec30: "Laut Börsen-Zeitung (8.12.) brachte eine weitere Spitzenrunde im Kanzleramt keine Einigung; der Kabinettsbeschluss zur Rentenreform wird auf 2027 verschoben. Im Referentenentwurf von Arbeitsminister Alexander Schweitzer (SPD) ist die Kapitalrente noch nicht enthalten. Die Regierung hält laut Bericht an den Plänen fest.",
       blocks: [
-        { h: "Was wurde beschlossen oder vorgeschlagen?", items: [
-          { tag: "fakt", text: "Laut ZDF (Stand 8.12.) verschiebt die Koalition den Kabinettsbeschluss zur Rentenreform auf 2027; Bundeskanzler Friedrich Merz (CDU) hatte die Reform noch vor Weihnachten beschließen wollen. Die Information stammt aus Regierungskreisen.",
+        { h: "Was wurde vorgeschlagen?", items: [
+          { tag: "fakt", text: "Laut Euronews sieht der Referentenentwurf vor: Die „Rente mit 63“ bleibt mit verschärften Voraussetzungen erhalten, die Abschläge bei früherem Ruhestand steigen ab Juli 2028 von 0,3 auf 0,4 % pro Monat, das Renteneintrittsalter soll ab 2031 an die Lebenserwartung gekoppelt werden. Der Entwurf ist noch in der regierungsinternen Abstimmung.",
             ask: [{ label: "Wie funktioniert die Rente?", ref: "e:rente-basics" }] },
-          { tag: "unbestaetigt", text: "Zeitpläne wurden uneinheitlich berichtet; für die Kabinettsbefassung wurden zuvor der 9. und der 16.12. genannt. Ein offizieller Entwurf der Bundesregierung lag nicht vor." }
+          { tag: "fakt", text: "Die abschlagsfreie Rente nach 45 Beitragsjahren soll laut Börsen-Zeitung nur noch ein statt zwei Jahre vor dem regulären Rentenbeginn möglich sein, mit Übergangsfrist bis 2047." }
         ]},
-        { h: "Was soll sich konkret ändern?", items: [
-          { tag: "fakt", text: "Laut ZDF bleibt die abschlagsfreie Rente nach mindestens 45 Beitragsjahren erhalten, wird aber reformiert: Der früheste abschlagsfreie Renteneintritt soll nur noch ein Jahr vor dem regulären Rentenalter liegen (bisher zwei Jahre), schrittweise bis 2047. Ab 1.1.2028 sollen zunächst 0,5 %, später 2 % des Bruttoeinkommens zusätzlich eingezahlt und am Kapitalmarkt angelegt werden (Kapitalrente), finanziert von Arbeitgebern und Arbeitnehmern gemeinsam." },
-          { tag: "unbestaetigt", text: "Bild und Spiegel nannten laut einer Übersicht eine Verkürzung der Vorverlegung von bis zu 24 auf bis zu 12 Monate; eine offizielle Bestätigung fehlt." }
+        { h: "Was ändert sich konkret?", items: [
+          { tag: "fakt", text: "Eckpunkte der Kapitalrente laut Börsen-Zeitung: Start zum 1.1.2028, Auszahlungen ab 2032, Beiträge von letztlich 2 %, Anlage durch eine öffentlich-rechtliche Stelle (Bundesbank oder Kenfo). Im Entwurf von Schweitzer ist sie noch nicht enthalten; geplant ist eine Paketlösung im nächsten Jahr." }
         ]},
-        { h: "Warum die Verschiebung?", items: [
-          { tag: "position", text: "SPD-Fraktionschef Matthias Miersch nannte die Einführung der Kapitalrente laut ZDF kompliziert und zeitaufwendig; die Koalition wolle sie in das Gesamtpaket aufnehmen. Unionsfraktionschef Thorsten Frei sagte laut ZDF sinngemäß, wenn vor Weihnachten nichts Gutes gelinge, solle lieber nach Weihnachten etwas Besseres folgen." },
-          { tag: "fakt", text: "Grundlage ist der Bericht der Alterssicherungskommission vom 23.6.2026 mit 33 Vorschlägen." }
+        { h: "Warum?", items: [
+          { tag: "fakt", text: "Die Rentenkommission legte ihre Vorschläge laut Börsen-Zeitung Ende Juni 2026 vor. Laut Euronews steht die Rentenversicherung unter Kostendruck, unter anderem durch steigende Beiträge." }
         ]},
-        { h: "Wer unterstützt, wer kritisiert?", items: [
-          { tag: "position", text: "Miersch betonte laut ZDF, dass die Reform damit in keiner Weise abgesagt sei. Die Junge Gruppe der Union bemängelte laut ZDF, dass die Kapitalrente nicht Teil des Pakets war. ZDF-Korrespondent Lars Bohnsack sprach von einem „Autoritätsverlust für den Kanzler“." },
-          { tag: "position", text: "ZEW-Präsident Achim Wambach äußerte sich laut finanznachrichten.de kritisch zur Verschiebung der Rentenreform.",
-            ask: [{ label: "ZEW-Zahlen", ref: "s:5" }] }
+        { h: "Wer unterstützt es?", items: [
+          { tag: "position", text: "Die Regierung hält laut Börsen-Zeitung trotz der Verschiebung an den Reformplänen fest. Die Union fordert, den Nachhaltigkeitsfaktor einzubeziehen.",
+            ask: [{ label: "Wie funktioniert eine Koalition?", ref: "e:coalition-majority" }] }
+        ]},
+        { h: "Wer kritisiert es und womit?", items: [
+          { tag: "position", text: "Martin Werding (Wirtschaftsweiser, Rentenkommission) nennt die Vorschläge fein austariert und kritisiert die Übergangsregelung bis 2047 sowie das Fehlen des Nachhaltigkeitsfaktors ab 2032. Arbeitgeberpräsident Rainer Dulger sagt laut Bericht, die Empfehlungen der Kommission würden „sträflich ignoriert“. Familienunternehmer-Präsidentin Marie-Christine Ostermann sieht eine verlängerte Phase der Unsicherheit; ZVEI-Vertreter Wolfgang Weber nennt die Verschiebung ein schlechtes Zeichen für die Reformkraft." },
+          { tag: "position", text: "Die Union zweifelt laut Börsen-Zeitung am Reformwillen der SPD." }
         ]},
         { h: "Welche Auswirkungen werden diskutiert?", items: [
-          { tag: "fakt", text: "Laut ZDF-Politbarometer lehnen 69 % der Befragten die Abschaffung der abschlagsfreien Rente nach 45 Versicherungsjahren ab.",
-            ask: [{ label: "Wie wird regiert?", ref: "e:coalition-majority" }] }
+          { tag: "einordnung", text: "Bis zum Kabinettsbeschluss 2027 bleibt offen, welche der Eckpunkte tatsächlich in einen Gesetzentwurf übernommen werden. Für heutige Rentner ändert sich durch die Verschiebung nichts." }
         ]}
       ],
-      reaction: "Haushalt in Meldung 7, ZEW in Meldung 5.",
+      reaction: "Haushalt in Meldung 7.",
       terms: ["koalition"],
       followups: ["e:rente-basics", "e:coalition-majority", "e:haushalt-basics"],
       sources: [
-        { title: "ZDFheute: Schwarz-rote Koalition verschiebt Rentenreform auf 2027", url: "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html" },
-        { title: "cash-online: Rente nach 45 Beitragsjahren – Reform auf 2027 verschoben", url: "https://www.cash-online.de/a/rente-nach-45-beitragsjahren-reform-auf-2027-verschoben-732977/" },
-        { title: "Börsen-Zeitung: Rentenreform kommt wohl erst nächstes Jahr", url: "https://www.boersen-zeitung.de/konjunktur-politik/rentenreform-kommt-wohl-erst-naechstes-jahr" }
+        { title: "Börsen-Zeitung: Rentenreform kommt einschließlich Kapitalrente erst 2027", url: "https://www.boersen-zeitung.de/banken-finanzen/rentenreform-kommt-einschliesslich-kapitalrente-erst-2027" },
+        { title: "Euronews: Bundestag beschließt Rekordhaushalt 2027", url: "https://de.euronews.com/2026/11/27/bundestag-rekordhaushalt-2027-neuverschuldung-steigt" },
+        { title: "cash-online: Rentenreform 2026 – Bund kürzt Rentenzuschuss 2027", url: "https://www.cash-online.de/a/rentenreform-2026-bund-kuerzt-rentenzuschuss-2027-um-drei-milliarden-euro-731565/" }
       ]
     },
-    /* 9 INTERNATIONAL/GEO: G20, IRAN */
+    /* 9 INTERNATIONAL: IRAN / HORMUS */
     {
-      id: "world-g20-miami-iran-12-14", cats: ["world", "geo"], when: "14./15.12.2026",
-      headline: "G20-Gipfel in Miami: Iran-Krieg, Straße von Hormus und Ukraine auf der Agenda",
-      sec30: "In Miami läuft laut The National ein zweitägiger G20-Gipfel. Themen sind der Krieg mit dem Iran und die Störungen in der Straße von Hormus, der Ukraine-Krieg und Spannungen mit China. Putin war laut dem Bericht per Videoschalte beteiligt, Selenskyj war nicht eingeladen. Eine Abschlusserklärung zum Iran lag bei der Recherche nicht vor.",
+      id: "world-iran-hormus-12-15", cats: ["world", "geo"], when: "Meldung Di 15.12.2026",
+      headline: "Iran legt den USA einen Zwei-Tage-Plan zur Öffnung der Straße von Hormus vor – Gespräche stocken",
+      sec30: "Laut AP (über Africanews) sagte der iranische Außenminister am Dienstag, Teheran habe den USA einen Zwei-Tage-Plan übermittelt: Wenn Washington seine Zusagen aus einem von Pakistan vermittelten Abkommen einhalte, könne die Meerenge wieder geöffnet werden. Das Abkommen war zuvor zusammengebrochen. Zwei Tanker wurden am Montagabend getroffen.",
       blocks: [
         { h: "30 Sekunden", items: [
-          { tag: "fakt", text: "Der Gipfel findet laut The National in einem Trump-Hotel in Miami statt (Artikel vom 14./15.12.). Anwesend sind unter anderem Xi Jinping, Recep Tayyip Erdoğan und Emmanuel Macron. Saudi-Arabiens Kronprinz Mohammed bin Salman sprach per Video und forderte laut Bericht die Öffnung der Straße von Hormus.",
-            ask: [{ label: "Straße von Hormus", ref: "e:hormuz" }] },
-          { tag: "unbestaetigt", text: "Eine einzelne Webseite (warhistory.org) zitiert Trump mit der Aussage, die USA könnten gegen den Iran offensiv vorgehen; das ließ sich in anderen Quellen nicht bestätigen und wird hier nicht als Fakt geführt." }
+          { tag: "fakt", text: "Gespräche zwischen Iran und USA stocken. Ein von Pakistan vermitteltes Abkommen brach laut AP zusammen, nachdem beide Seiten Verstöße vorwarfen, Angriffe auf Schiffe wieder aufgenommen wurden und die USA Marineblockade und Sanktionen wieder einführten." },
+          { tag: "fakt", text: "Hunderte Schiffe und Tanker sitzen laut Bericht in der Straße von Hormus fest. Britische Behörden meldeten, dass am Montagabend zwei Tanker getroffen wurden; ein Schiff aus den Emiraten wurde am Sonntag vor der omanischen Küste von einer Rakete getroffen. Die Urheber nennt der Bericht nicht.",
+            ask: [{ label: "Straße von Hormus", ref: "e:hormuz" }] }
         ]},
         { h: "Warum ist das wichtig?", items: [
-          { tag: "einordnung", text: "Störungen in der Straße von Hormus betreffen Öl- und Gaslieferungen und damit Preise und Inflation; entsprechend nennen Berichte den Iran-Krieg als Belastung für Konjunkturerwartungen.",
-            ask: [{ label: "Warum Öl bei Konflikten steigt", ref: "e:why-oil-up-geo" }, { label: "Öl und Märkte", ref: "chain:oil-to-markets" }] }
+          { tag: "einordnung", text: "Durch die Straße von Hormus läuft ein bedeutender Teil des weltweit gehandelten Öls. Störungen können Ölpreise und damit Inflationserwartungen beeinflussen; am Donnerstag nennt eine Quelle Tankerangriffe als Hintergrund für den höheren Brentpreis.",
+            ask: [{ label: "Warum steigt Öl bei Konflikten?", ref: "e:why-oil-up-geo" }, { label: "Öl und Inflation", ref: "e:oil-inflation" }, { label: "Brent heute", ref: "n:brent" }] }
         ]},
         { h: "Wer ist beteiligt?", items: [
-          { tag: "fakt", text: "Laut The National sagte Trump zur Ukraine, die Lösung brauche zwei Seiten („It takes two to tango“), auch Selenskyj müsse sich einbringen. Er unterzeichnete ein Handelsabkommen mit Vietnams Präsident To Lam. Putin schickte seinen Verteidigungsminister und nahm laut Bericht per Videoschalte teil.",
-            ask: [{ label: "Ukraine-Feuerpausen", ref: "s:10" }] }
+          { tag: "fakt", text: "Beteiligt sind Iran, die USA und Pakistan als Vermittler. Laut einem früheren AFP-Bericht (21.11., über Suchergebnis) war Katar Vermittler bei anderen Gesprächen." },
+          { tag: "position", text: "Der iranische Außenminister sagte laut AP in Ghana, die Meerenge könne wieder geöffnet werden, wenn die USA ihre Zusagen erfüllen. Eine Stellungnahme der US-Regierung enthält der Bericht nicht." }
+        ]},
+        { h: "Was sieht der Plan vor?", items: [
+          { tag: "fakt", text: "Tag 1: Die USA erfüllen ihre Verpflichtungen. Tag 2: Die Straße von Hormus wird geöffnet, die Friedensgespräche werden wieder aufgenommen. Das Abkommen sah laut Bericht vor: Iran öffnet die Meerenge ohne Maut; die USA beenden die Marineblockade, heben Ölsanktionen auf und geben eingefrorene iranische Vermögenswerte frei." }
         ]},
         { h: "Historischer Hintergrund", items: [
-          { tag: "fakt", text: "Der Krieg im Nahen Osten begann laut Berichten im Februar 2026 mit einem US- und israelischen Angriff auf den Iran; laut The National hatte Trump erwartet, dass er nur wenige Wochen dauert. Die Lage ist weiter ungelöst." },
-          { tag: "fakt", text: "Laut IMO-Generalsekretär gab es 2026 insgesamt 150 Angriffe im Persischen Golf und in der Straße von Hormus; bis zum 2.12. kamen dabei 26 Menschen ums Leben (laut Insurance Journal)." }
+          { tag: "fakt", text: "Seit dem Frühjahr 2026 gab es laut verschiedenen Berichten wiederholt Angriffe auf Schiffe in der Region (zum Beispiel im April, Juli, September und Oktober) und mehrere Anläufe für Gespräche. Die IMO zählte laut der Vorausgabe 2026 bislang 150 Angriffe im Persischen Golf und der Straße von Hormus." }
         ]},
         { h: "Wirtschaftliche Auswirkungen", items: [
-          { tag: "fakt", text: "Brent schloss am Dienstag bei 83,17 Dollar, dem niedrigsten Stand seit August; neue Angriffsmeldungen in der Straße von Hormus dämpften den Rückgang laut The Company Chronicle.",
-            ask: [{ label: "Brent im Detail", ref: "n:brent" }] },
-          { tag: "unbestaetigt", text: "Ob der Gipfel konkrete Beschlüsse zur Straße von Hormus oder zu Zöllen fasst, ist aus den Quellen nicht belegt." }
+          { tag: "fakt", text: "Brent lag am Dienstag bei 83,17 Dollar (Viermonatstief) und stieg laut aktiencheck.de am Mittwoch um rund 3,6 % und am Donnerstagmorgen auf etwa 88,10 Dollar." },
+          { tag: "unbestaetigt", text: "Ein direkter Zusammenhang zwischen dem Zwei-Tage-Plan und den Preisbewegungen wird in den Quellen nicht hergestellt." }
         ]}
       ],
-      reaction: "Ukraine in Meldung 10, Öl in Meldung 3 und 15.",
-      terms: ["brent", "lng"],
+      reaction: "Ölpreis in Meldung 3, Energie in Meldung 15, Ukraine in Meldung 10.",
+      terms: ["brent", "opec-plus"],
       followups: ["e:hormuz", "e:why-oil-up-geo", "e:oil-inflation"],
       sources: [
-        { title: "The National: Trump seeks to project global leadership at G20 amid unresolved conflicts", url: "https://www.thenationalnews.com/news/us/2026/12/14/trump-seeks-to-project-global-leadership-at-g20-amid-unresolved-conflicts/" },
-        { title: "Insurance Journal: Rising attacks outside Strait of Hormuz pressure Gulf oil and gas", url: "https://insurancejournal.com/news/international/2026/12/09/895103.htm" },
-        { title: "Jerusalem Post: G20 und Iran", url: "https://jpost.com/international/article-918180" }
+        { title: "Africanews (AP): Iran says Strait of Hormuz could reopen if US abides by Pakistan-brokered deal", url: "https://www.africanews.com/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/" },
+        { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
       ]
     },
     /* 10 INTERNATIONAL: UKRAINE */
     {
-      id: "world-ukraine-feuerpausen-12-14", cats: ["world", "geo"], when: "Meldungen vom 11. bis 14.12.2026",
-      headline: "Ukraine: Russland kündigt drei befristete Feiertags-Feuerpausen an – an Bedingungen geknüpft",
-      sec30: "Das russische Verteidigungsministerium hat laut Al Jazeera am Montag eine zusätzliche Feuerpause vom 24. bis 26.12. angekündigt; die Pausen vom 31.12. bis 2.1. und vom 6. bis 8.1. waren bereits bekannt. Sie gelten nur, wenn die Ukraine sich ebenfalls zurückhält. Selenskyj reagierte positiv. Fortschritte zu einer umfassenden Waffenruhe sind laut Berichten gering.",
+      id: "world-ukraine-feuerpausen-12-16", cats: ["world", "geo"], when: "Stand Mi 16.12.2026",
+      headline: "Ukraine: Russland und Ukraine vereinbaren kurze Feiertags-Feuerpausen – Gefangenenaustausch geplant",
+      sec30: "Nach Telefonaten von US-Präsident Trump mit Putin und Selenskyj vereinbarten Russland und die Ukraine kurze Feuerpausen: laut russischem Verteidigungsministerium vom 24. bis 26.12., vom 31.12. bis 2.1. und vom 6. bis 8.1. Zudem ist ein Gefangenenaustausch von 3.404 Personen geplant. Frühere Waffenruhen wurden laut Berichten oft verletzt.",
       blocks: [
         { h: "30 Sekunden", items: [
-          { tag: "fakt", text: "Laut Al Jazeera (mit AFP, 14.12.) kündigte das russische Verteidigungsministerium eine Pause für Weihnachten vom 24. bis 26.12. an; die Pausen zum Neujahr (31.12. bis 2.1.) und zum orthodoxen Weihnachtsfest (6. bis 8.1.) hatte Trump nach einem Telefonat mit Putin verkündet. Moskau will in diesen Zeiträumen keine Artillerie, Raketen, Langstreckenwaffen oder Drohnen gegen ukrainisches Gebiet einsetzen, sofern die Ukraine gegenseitig verzichtet.",
-            ask: [{ label: "Wie wirken Waffenruhen auf Märkte?", ref: "e:why-oil-up-geo" }] },
-          { tag: "unbestaetigt", text: "Zum ersten Zeitraum widersprechen sich Berichte leicht: ZDF nennt eine US-Bitte um 24. bis 26.12., ein anderer Bericht eine begrenzte Pause für den 24. und 25.12." }
+          { tag: "fakt", text: "Das russische Verteidigungsministerium kündigte am 14.12. eine Feuerpause vom 24.12. 00:01 Uhr bis 26.12. 00:01 Uhr (Moskauer Zeit) an. Die Pausen vom 31.12. bis 2.1. und vom 6. bis 8.1. (zum orthodoxen Weihnachtsfest) waren zuvor bereits vereinbart worden.",
+            ask: [{ label: "Wie steht es um die Lage?", ref: "s:10" }] },
+          { tag: "fakt", text: "Der Gefangenenaustausch umfasst laut Al Jazeera 3.404 Personen, je 1.702 pro Seite, vereinbart bei US-vermittelten Gesprächen in Abu Dhabi im November. Der russische Berater Uschakow nannte vorläufig den 15. bis 16.12. als Termin; eine Bestätigung der Durchführung lag bei der Recherche nicht vor." }
         ]},
         { h: "Warum ist das wichtig?", items: [
-          { tag: "einordnung", text: "Befristete Pausen können humanitäre Wirkung haben, ersetzen aber keinen Waffenstillstand. Laut Al Jazeera haben US-Vermittler wenig Fortschritt in Richtung einer umfassenden Waffenruhe erzielt." }
+          { tag: "einordnung", text: "Die Pausen sind zeitlich eng begrenzt und kein umfassender Waffenstillstand. Ob sie halten, ist ein Gradmesser für die Verhandlungsbereitschaft beider Seiten." }
         ]},
         { h: "Wer ist beteiligt?", items: [
-          { tag: "fakt", text: "Beteiligt sind Russland (Putin, Verteidigungsministerium, Kreml-Vertreter Kirill Dmitriev), die Ukraine (Präsident Selenskyj) und die USA (Trump). Laut Al Jazeera sorgen sich die Ukraine und westliche Verbündete, US-Gesandte seien zu entgegenkommend gegenüber dem Kreml – das ist eine Einschätzung im Bericht.",
-            ask: [{ label: "G20-Gipfel", ref: "s:9" }] },
-          { tag: "position", text: "Selenskyj bevorzugt laut Al Jazeera, dass die Kämpfe nach den Pausen nicht wieder aufgenommen werden. Laut ADN warnt Russland, es werde reagieren, falls Kiew weiter kämpfe." }
+          { tag: "position", text: "Selenskyj unterstützt laut Berichten die Pausen und eine mögliche Verlängerung, wenn Russland sie einhält. Er lehnt ein Treffen mit Putin in Moskau ab; er sei bereit zu einem Treffen in einem Drittland wie der Schweiz, der Türkei oder Katar. Der Kreml besteht laut Bericht auf Moskau." },
+          { tag: "position", text: "Trump sagte laut CNBC am 16.12., er glaube, Putin wolle ein Abkommen; bei Selenskyj sei er skeptischer. Putin sagte laut Al Jazeera, Russland werde in absehbarer Zeit ganz Saporischschja einnehmen; der Rest von Donezk bleibe Priorität." },
+          { tag: "unbestaetigt", text: "Wer die Initiative ergriff, ist umstritten: Uschakow schreibt sie Putin zu, Selenskyj dem US-Präsidenten." }
         ]},
         { h: "Historischer Hintergrund", items: [
-          { tag: "fakt", text: "Frühere Feuerpausen seit Februar 2022 hatten laut Al Jazeera gemischte Ergebnisse; beide Seiten warfen sich Verstöße vor. Laut Euronews meldete der ukrainische Generalstab während der Osterpause 2026 mehr als 10.700 Verstöße." }
+          { tag: "fakt", text: "Frühere kurze Feuerpausen gab es laut Al Jazeera zu Ostern 2025, Ostern 2026 und im Mai 2026 (72 Stunden, von Trump vermittelt) sowie lokal in Oleschky (27.10. bis 1.11.). Beim Osterwaffenstillstand 2025 zählte Kiew 2.935 russische Verstöße, im April 2026 meldete die Ukraine rund 2.300 und Russland rund 2.000 Verstöße." }
         ]},
         { h: "Wirtschaftliche Auswirkungen", items: [
-          { tag: "einordnung", text: "Die Quellen nennen keine direkte Marktreaktion auf die Feuerpausen; der Ölpreis fiel am Dienstag moderat, Berichte führen das auf Nachfrage und Nahost-Faktoren zurück.",
-            ask: [{ label: "Brent im Detail", ref: "n:brent" }] }
+          { tag: "unbestaetigt", text: "Konkrete Marktreaktionen auf die Feuerpausen nennen die Quellen nicht. Rüstungswerte sanken am Mittwoch laut aktiencheck.de (Rheinmetall rund -5 %, TKMS -6,7 %); ein Zusammenhang wird dort nicht hergestellt.",
+            ask: [{ label: "Rüstung heute", ref: "s:11" }] }
         ]}
       ],
-      reaction: "G20 in Meldung 9, Defence in Meldung 11.",
-      terms: ["brent"],
-      followups: ["e:why-oil-up-geo", "e:oil-inflation", "e:nato-target"],
+      reaction: "Rüstung in Meldung 11, Hormus in Meldung 9.",
+      terms: [],
+      followups: ["e:defence-stocks", "e:why-oil-up-geo", "e:nato-target"],
       sources: [
-        { title: "Al Jazeera: Russia agrees additional holiday pause in hostilities against Ukraine", url: "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine" },
-        { title: "Euronews: Russisches Verteidigungsministerium bestätigt Waffenstillstand zu Weihnachten und Neujahr", url: "https://de.euronews.com/2026/12/14/russisches-verteidigungsministerium-bestatigt-waffenstillstand-zu-weihnachten-und-neujahr" },
-        { title: "ADN: Russia announces 3 holiday ceasefires in Ukraine", url: "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/" },
-        { title: "ZDFheute: Ukraine – Gespräche laufen, Waffenstillstand nicht in Sicht", url: "https://www.zdfheute.de/politik/ausland/sicherheitsgarantien-usa-verhandlungen-jung-ukraine-krieg-russland-100.html" }
+        { title: "Al Jazeera: Russia, Ukraine agree holiday ceasefire – will it hold?", url: "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold" },
+        { title: "The Journal: Ukraine and Russia agree to three ceasefires over Christmas period", url: "https://www.thejournal.ie/ceasefire-russia-ukraine-christmas-period-7258768-Dec2026/" },
+        { title: "CNBC: Trump says Putin wants to make a deal, but Zelenskyy likely does not", url: "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html" },
+        { title: "US News: Russia's Putin agrees to a holiday ceasefire in Ukraine", url: "https://www.usnews.com/news/world/articles/2026-12-11/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire" }
       ]
     },
     /* 11 DEFENCE */
     {
-      id: "defence-haushaltsausschuss-rheinmetall-12-09", cats: ["defence"], when: "Haushaltsausschuss 9.12.2026 · Rheinmetall-Aufträge 4. und 7.12.2026",
-      headline: "Bundeswehr: Haushaltsausschuss billigt sieben Beschaffungsvorhaben – Rheinmetall meldet Abrufe",
-      sec30: "Der Haushaltsausschuss des Bundestags gab am 9.12. sieben 25-Millionen-Euro-Vorlagen für Bundeswehr-Beschaffungen frei, darunter Patriot-GEM-T-Lenkflugkörper über die NSPA. Rheinmetall meldete Anfang Dezember Abrufe für mobile Sanitätseinrichtungen und 30-mm-Übungsmunition. Die Rheinmetall-Aktie stieg am Dienstag um 4,1 %.",
+      id: "defence-rheinmetall-wehretat-12-16", cats: ["defence"], when: "Aufträge 4./7.12.2026 · Aktien Mi 16.12.2026",
+      headline: "Bundeswehr: Rheinmetall meldet Abrufe von Munition und Sanitätssystemen – Rüstungsaktien geben am Mittwoch nach",
+      sec30: "Laut Rheinmetall rief die Bundeswehr am 4.12. 30-mm-Übungsmunition und am 7.12. 16 Sanitätssysteme ab. Der reguläre Verteidigungsetat 2027 steigt laut Euronews auf 109,7 Milliarden Euro. Am Mittwoch fielen Rheinmetall um rund 5 % und TKMS um 6,7 % (aktiencheck.de).",
       blocks: [
-        { h: "Was wurde freigegeben?", items: [
-          { tag: "fakt", text: "Laut Bundesverteidigungsministerium billigte der Haushaltsausschuss am 9.12. sieben Vorhaben: Patriot-GEM-T-Lenkflugkörper (über die NSPA), GBU-31-Präzisionsbomben-Umrüstkits für die F-35A, einen Bahn-Rahmenvertrag, Heron-TP-Drohnenflugbetrieb bis November 2028, ein Tiger-Hubschrauber-Upgrade (über OCCAR), 5,56-mm-Übungsmunition und den Ausbau von Enterprise Architecture Management bei der BWI.",
-            ask: [{ label: "Wie läuft ein Rüstungsauftrag?", ref: "e:defence-order" }] },
-          { tag: "unbestaetigt", text: "Die Gesamtsumme nennt die BMVg-Seite nicht; andere Berichte sprechen von rund 3 Milliarden Euro. Den Hersteller der Patriot-Raketen nennt die Quelle nicht." }
+        { h: "Was wurde beauftragt?", items: [
+          { tag: "fakt", text: "Am 7.12. rief das BAAINBw laut Rheinmetall 16 weitere geschützte mobile Sanitätseinrichtungen (Role 2B) aus einem Rahmenvertrag vom September 2025 ab; Wert laut Unternehmen im hohen dreistelligen Millionen-Euro-Bereich, Lieferung 2029 bis 2034.",
+            ask: [{ label: "Wie läuft eine Rüstungsbestellung?", ref: "e:defence-order" }] },
+          { tag: "fakt", text: "Am 4.12. folgte ein Rahmenvertrag über 30-mm-Übungsmunition im hohen zweistelligen Millionen-Euro-Bereich, Lieferung 2026 bis 2028; der Großteil der vorgesehenen Höchstabrufmenge wurde laut Rheinmetall bereits beauftragt." },
+          { tag: "unbestaetigt", text: "Ob der Haushaltsausschuss im Dezember einen großen Boxer-Auftrag (Programm Arminius, laut einem älteren Bericht rund 25 Mrd. Euro) gebilligt hat, ließ sich nicht bestätigen." }
         ]},
-        { h: "Was meldete Rheinmetall?", items: [
-          { tag: "fakt", text: "Laut Rheinmetall rief die Bundeswehr am 7.12. weitere geschützte, hochmobile Sanitätseinrichtungen im Wert eines höheren dreistelligen Millionenbetrags ab, den größten Auftrag in diesem Bereich; Lieferungen sind für 2029 bis 2034 geplant. Am 4.12. rief sie 30-mm-Übungsmunition im Wert eines höheren zweistelligen Millionenbetrags ab (Lieferung 2026 bis 2028).",
-            ask: [{ label: "Warum Rüstungsaktien?", ref: "e:defence-stocks" }] }
+        { h: "Wie ist der Rahmen?", items: [
+          { tag: "fakt", text: "Der reguläre Wehretat steigt laut Euronews von 82,7 Mrd. Euro (2026) auf 109,7 Mrd. Euro (2027); bis 2030 soll er auf 183,7 Mrd. Euro wachsen. Hinzu kommen 29,6 Mrd. aus dem Sondervermögen Bundeswehr.",
+            ask: [{ label: "Verteidigungsausgaben", ref: "e:nato-target" }, { label: "Haushalt", ref: "s:7" }] }
         ]},
-        { h: "Wie reagierte der Markt?", items: [
-          { tag: "fakt", text: "Rheinmetall führte den DAX am Dienstag mit +4,1 % an; laut dpa-AFX stützte eine optimistische Einschätzung von Morgan Stanley. Laut einem Marktbericht steht die Aktie im Jahr 2026 noch nahezu 50 % im Minus (unbestätigt, je nach Quelle abweichend)." }
+        { h: "Wie reagierten die Aktien?", items: [
+          { tag: "fakt", text: "Laut aktiencheck.de verlor Rheinmetall am Mittwoch rund 5 %, TKMS 6,7 %. Eine Begründung nennt die Quelle nicht.",
+            ask: [{ label: "Rüstungsaktien", ref: "e:defence-stocks" }] },
+          { tag: "unbestaetigt", text: "Ob die Kursrückgänge mit den Feuerpausen in der Ukraine (Meldung 10) zusammenhängen, belegen die Quellen nicht." }
         ]},
-        { h: "Was steht an?", items: [
-          { tag: "fakt", text: "Laut Fachmedien (esut.de) sind für Dezember weitere Sitzungstermine des Haushaltsausschusses vorgesehen, darunter der 16.12. Ergebnisse dazu lagen noch nicht vor.",
-            ask: [{ label: "Haushalt 2027", ref: "s:7" }] }
+        { h: "Was bedeutet das?", items: [
+          { tag: "einordnung", text: "Rahmenverträge und Abrufe zeigen, wie Bestellungen in Etappen laufen: Erst wird ein Höchstvolumen vereinbart, dann ruft die Bundeswehr Teile ab. Dies ist keine Anlageberatung." }
         ]}
       ],
-      reaction: "Haushalt in Meldung 7, Ukraine in Meldung 10, DAX in Meldung 1.",
-      terms: ["koalition"],
+      reaction: "Haushalt in Meldung 7, Ukraine in Meldung 10.",
+      terms: [],
       followups: ["e:defence-order", "e:defence-stocks", "e:nato-target"],
       sources: [
-        { title: "BMVg: Beschaffung – Patriot-Lenkflugkörper, Munition und Aufklärung", url: "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/beschaffung-patriot-lenkflugkoerper-munition-aufklaerung-6181114" },
-        { title: "Rheinmetall: Bundeswehr beauftragt mobile Sanitätseinrichtungen (7.12.2026)", url: "https://www.rheinmetall.com/de/media/news-watch/news/2026/12/2026-12-07-bundeswehr-beauftragt-mobile-sanitaetseinrichtungen-bei-rheinmetall" },
-        { title: "Rheinmetall: Bundeswehr beauftragt 30-mm-Übungsmunition (4.12.2026)", url: "https://www.rheinmetall.com/de/media/news-watch/news/2026/12/2026-12-04-bundeswehr-beauftragt-30-mm-uebungsmunition-bei-rheinmetall" },
-        { title: "esut.de: Endspurt für Beschaffungen 2026", url: "https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/" }
+        { title: "Rheinmetall: Bundeswehr beauftragt mobile Sanitätseinrichtungen (7.12.2026)", url: "https://www.rheinmetall.com/Rheinmetall%20Group/Presse/News/Documents/2026/12/2026-12-07-bundeswehr-beauftragt-mobile-sanitaetseinrichtungen-bei-rheinmetall.pdf" },
+        { title: "Rheinmetall: Bundeswehr beauftragt 30-mm-Übungsmunition (4.12.2026)", url: "https://www.rheinmetall.com/Rheinmetall%20Group/Presse/News/Documents/2026/12/2026-12-04-bundeswehr-beauftragt-30-mm-uebungsmunition-bei-rheinmetall.pdf" },
+        { title: "Euronews: Bundestag beschließt Rekordhaushalt 2027", url: "https://de.euronews.com/2026/11/27/bundestag-rekordhaushalt-2027-neuverschuldung-steigt" },
+        { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" }
       ]
     },
-    /* 12 DEALS */
+    /* 12 DEALS: ASTRAZENECA / RHYTHM */
     {
-      id: "deals-samsung-modexus-12-09", cats: ["deals"], when: "Ankündigung 9.12.2026",
-      headline: "Samsung will Kühltechnik-Anbieter Modexus für rund 14,5 Milliarden Dollar übernehmen",
-      sec30: "Samsung Electronics hat sich laut Berichten auf die Übernahme von 100 % an Modexus Solutions (Racine, Wisconsin; früher Modine Manufacturing) geeinigt. Der Preis liegt bei rund 14,5 Milliarden Dollar (Eigenkapitalwert), in bar. Es wäre Samsungs größte Übernahme. Der Abschluss wird für Mitte 2027 erwartet; Aktionäre und US-Behörden müssen zustimmen.",
+      id: "deals-astrazeneca-rhythm-12-15", cats: ["deals"], when: "Berichte vom 15.12.2026",
+      headline: "AstraZeneca will Rhythm Pharmaceuticals für bis zu 11,2 Milliarden Dollar übernehmen",
+      sec30: "Laut PYMNTS (unter Berufung auf Reuters und AstraZeneca) zahlt AstraZeneca 128 Dollar je Rhythm-Aktie in bar plus bis zu 14 Dollar je Aktie an Zusatzzahlungen bei Erreichen regulatorischer Meilensteine; Gesamtwert bis zu 11,2 Milliarden Dollar. Der Abschluss wird für das erste Halbjahr 2027 erwartet.",
       blocks: [
         { h: "Was wurde vereinbart?", items: [
-          { tag: "fakt", text: "Laut valueaddvc.com (unter Berufung auf CNBC/Breakingviews) kauft Samsung Electronics 100 % an Modexus Solutions, einem Hersteller von Luft- und Flüssigkeitskühlsystemen für KI-Server und Rechenzentren sowie klassischer HVAC-Technik, für rund 14,5 Milliarden Dollar (Unternehmenswert rund 15 Milliarden Dollar), vollständig in bar. Beide Verwaltungsräte stimmten einstimmig zu.",
-            ask: [{ label: "Wie läuft eine Übernahme ab?", ref: "e:ma-steps" }, { label: "Was ist Unternehmenswert?", ref: "t:enterprise-value" }] },
-          { tag: "fakt", text: "Der Bericht nennt eine Prämie von 152 % auf den Kurs vor dem Leak am 13.11. Bloomberg hatte am 4.12. über fortgeschrittene Gespräche bei rund 15 Milliarden Dollar berichtet." }
+          { tag: "fakt", text: "AstraZeneca übernimmt Rhythm Pharmaceuticals für 128 Dollar je Aktie in bar (48 % Aufschlag auf den Schlusskurs vom 3.11., vor Übernahmeberichten) plus einen Anspruch auf bis zu 14 Dollar je Aktie bei regulatorischen Meilensteinen. Beide Verwaltungsräte stimmten einstimmig zu.",
+            ask: [{ label: "Wie läuft eine Übernahme ab?", ref: "e:ma-steps" }, { label: "Was bedeutet Closing?", ref: "t:closing" }] }
         ]},
         { h: "Was ist über das Ziel bekannt?", items: [
-          { tag: "fakt", text: "Der Umsatz im Segment Data Centers stieg im Quartal bis 30.9.2026 um 95 % auf 439,7 Mio. Dollar; Modexus hat 29 Produktionsstandorte in 10 Ländern. Samsung will das Unternehmen als eigenständige Tochter führen." }
+          { tag: "fakt", text: "Rhythms wichtigstes Produkt ist Imcivree, dazu kommt eine Pipeline. Das Unternehmen soll in AstraZenecas Seltene-Erkrankungen-Sparte Alexion integriert werden. AstraZeneca schätzt, dass Rhythm langfristig rund 5 Mrd. Dollar Jahresumsatz erreichen könnte." }
         ]},
-        { h: "Wie reagierte der Markt?", items: [
-          { tag: "fakt", text: "Modexus-Aktien stiegen nachbörslich in den USA um mehr als 23 %, Samsung-Aktien fielen um 2,5 %.",
-            ask: [{ label: "Welche Risiken bergen Übernahmen?", ref: "e:deal-risks" }] }
+        { h: "Was sagt AstraZeneca zu den Folgen?", items: [
+          { tag: "position", text: "Laut Bericht erwartet AstraZeneca eine Belastung des Kerngewinns je Aktie bis 2029 und einen positiven Beitrag ab 2030. Der Zukauf stütze das Ziel von CEO Pascal Soriot, bis 2030 80 Mrd. Dollar Jahresumsatz zu erreichen." }
         ]},
         { h: "Was ist nicht in den Quellen genannt?", items: [
-          { tag: "unbestaetigt", text: "Beratende Banken, Finanzierungsdetails über „in bar“ hinaus, Preis je Aktie, konkrete Aufsichtsbehörden, Zeitplan der Prüfung sowie erwartete Synergien und Kosten sind in den Quellen nicht genannt." },
-          { tag: "fakt", text: "Der Abschluss steht laut Bericht unter dem Vorbehalt der Zustimmung der Modexus-Aktionäre (mindestens zwei Drittel laut SiliconANGLE) und der US-Behörden; erwartet wird Mitte 2027.",
-            ask: [{ label: "Was bedeutet Closing?", ref: "t:closing" }] }
+          { tag: "unbestaetigt", text: "Nicht genannt sind die konkreten Meilensteine der Zusatzzahlung, die Höhe der geplanten Neuverschuldung („additional borrowing“ ohne Betrag), beratende Banken, Vertragsstrafen, die zuständigen Aufsichtsbehörden und die Rhythm-Finanzzahlen." },
+          { tag: "fakt", text: "Abschluss: erstes Halbjahr 2027, vorbehaltlich behördlicher Freigaben und der Zustimmung der Rhythm-Aktionäre.",
+            ask: [{ label: "Welche Risiken bergen Übernahmen?", ref: "e:deal-risks" }] }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Der Kauf erweitert laut Berichten Samsungs Geschäft in der KI-Infrastruktur über Speicherchips hinaus; analysten verweisen auf wachsende Nachfrage nach Kühlung für KI-Rechenzentren (Dell’Oro: über 40 % Wachstum im zweiten Quartal)." }
+          { tag: "einordnung", text: "Der Kaufpreis besteht aus einem sicheren und einem bedingten Teil; der Maximalwert von 11,2 Mrd. Dollar wird nur erreicht, wenn die Meilensteine eintreten." }
         ]}
       ],
-      deal: { value: "ca. 14,5 Mrd. $ Eigenkapitalwert (ca. 15 Mrd. $ Unternehmenswert), in bar; Finanzierung und Banken nicht genannt", buyer: "Samsung Electronics (Südkorea)", target: "Modexus Solutions (früher Modine Manufacturing, Racine, Wisconsin)", sector: "Kühlung für KI-Rechenzentren / HVAC", type: "Übernahme von 100 % durch Industrieunternehmen" },
-      reaction: "Tech in Meldung 14, Private Credit in Meldung 13.",
-      terms: ["closing", "enterprise-value", "hyperscaler"],
+      deal: { value: "bis zu 11,2 Mrd. $ (128 $ je Aktie in bar + bis zu 14 $ je Aktie bedingt); Finanzierung: „zusätzliche Kredite“, Betrag nicht genannt", buyer: "AstraZeneca (Großbritannien)", target: "Rhythm Pharmaceuticals (USA)", sector: "Pharma / seltene Stoffwechsel- und Hormonerkrankungen", type: "Übernahme von 100 % durch Pharmakonzern, bar plus Zusatzzahlung" },
+      reaction: "Weiterer Deal in Meldung 13.",
+      terms: ["closing", "enterprise-value"],
       followups: ["e:ma-steps", "e:deal-risks", "e:ev-ebitda"],
       sources: [
-        { title: "ValueAdd VC: Samsung agrees to buy Modexus for $14.5B – its largest deal ever", url: "https://valueaddvc.com/pulse/samsung-modexus-14-5b-acquisition-largest-deal-2026" }
+        { title: "PYMNTS: AstraZeneca to buy Rhythm for up to $11.2 billion", url: "https://www.pymnts.com/cpi-posts/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion/" },
+        { title: "Morningstar (Dow Jones): Samsung to Buy Modexus Solutions (Vergleich)", url: "https://www.morningstar.com/news/dow-jones/202612089307/samsung-to-buy-modexus-solutions" }
       ]
     },
-    /* 13 PRIVATE CREDIT */
+    /* 13 DEALS: EXPRO / BAKER HUGHES */
     {
-      id: "privatecredit-bcred-q4-12-05", cats: ["credit"], when: "Reuters-Bericht 5.12.2026 · Q4-Fenster bis Monatsende",
-      headline: "Private Credit: Rückgabeanträge bei Blackstones BCRED sinken auf rund 9 Prozent, Neugeld bleibt gering",
-      sec30: "Laut Reuters (über Gulf Times, 5.12.) lagen die Rückgabeanträge im vierten Quartal beim Blackstone Private Credit Fund (BCRED, rund 74,5 Mrd. Dollar) bei rund 9 % der Anteile, nach rund 10 % im Vorquartal. Der Fonds will 5 % zurückkaufen. Die Neuverkäufe im Dezember lagen unter 100 Mio. Dollar. Weitere Fonds von Apollo, Ares, BlackRock und Blue Owl haben Angebote bis Monatsende.",
+      id: "deals-expro-baker-hughes-subsea-12-14", cats: ["deals"], when: "Meldung vom 14.12.2026",
+      headline: "Expro will das Subsea-Geschäft von Baker Hughes für 3,5 Milliarden Dollar übernehmen",
+      sec30: "Expro (Houston) kauft laut Bericht die Subsea- und Flexibles-Sparte von Baker Hughes für einen Basispreis von 3,5 Milliarden Dollar, bezahlt in bar (1,7 Mrd.), neuen Expro-Aktien (1,225 Mrd.) und Vorzugsaktien (350 Mio.). Baker Hughes würde rund 47 % an Expro halten. Der Abschluss wird für das zweite Halbjahr 2027 erwartet.",
       blocks: [
-        { h: "Was zeigen die Zahlen?", items: [
-          { tag: "fakt", text: "Laut Reuters/Gulf Times sanken die Rückgabeanträge bei BCRED im Q4 auf rund 9 % der Anteile (Vorquartal rund 10 %); ein Teil sind Wiedereinreichungen von Anlegern, deren frühere Anträge nur teilweise erfüllt wurden. Der Fonds begrenzt Rückkäufe auf 5 % der Anteile. Anleger, die in den letzten drei Quartalen Liquidität suchten, erhielten laut BCRED innerhalb von rund sechs Monaten fast 90 % des gewünschten Kapitals.",
-            ask: [{ label: "Was ist Private Credit?", ref: "e:private-credit-what" }, { label: "Warum Rückgabegrenzen?", ref: "e:redemption-limits" }, { label: "Was ist ein BDC?", ref: "t:bdc" }] },
-          { tag: "fakt", text: "Der Zufluss im Q4 lag bis 3.12. bei rund 650 Mio. Dollar inklusive Dividendenwiederanlage; neue Verkäufe im Dezember lagen unter 100 Mio. Dollar (ohne Wiederanlage) gegenüber rund 1 Mrd. Dollar pro Monat im Jahr 2025 laut Wall-Street-Analysten." }
+        { h: "Was wurde vereinbart?", items: [
+          { tag: "fakt", text: "Basispreis 3,5 Mrd. Dollar, vorbehaltlich üblicher Anpassungen: 1,7 Mrd. Dollar in bar, rund 98,9 Mio. neue Expro-Aktien (Wert 1,225 Mrd. Dollar), neue nicht wandelbare Vorzugsaktien mit 350 Mio. Dollar Liquidationspräferenz sowie ein Einbehalt von 225 Mio. Dollar für Anpassungen.",
+            ask: [{ label: "Wie läuft ein Verkauf ab?", ref: "e:ma-steps" }] },
+          { tag: "fakt", text: "Nach dem Abschluss hielten die heutigen Expro-Aktionäre rund 53 % und Baker Hughes rund 47 %. Baker Hughes darf drei von sieben Verwaltungsratsmitgliedern benennen; seine Aktien unterliegen einer Sperrfrist von 6, 12 und 18 Monaten (je ein Drittel)." }
         ]},
-        { h: "Wie ordnen Analysten das ein?", items: [
-          { tag: "position", text: "Die Evercore-Analysten um Glenn Schorr sehen laut Bericht die schwachen monatlichen Verkäufe als das größere Problem, solange sich die Rückgaben weiter verbessern. Einige Analysten erwarten erhöhte Rückgaben bis in das frühe Jahr 2027." }
+        { h: "Wie wird finanziert?", items: [
+          { tag: "fakt", text: "Expro hat Zusagen für eine 1,5-Mrd.-Dollar-Überbrückungsfazilität (nur bei Bedarf) und eine besicherte Kreditlinie über 1,0 Mrd. Dollar. Die erwartete Nettoverschuldung beim Abschluss liegt bei rund 1,6-fachem EBITDA; mittelfristig soll sie auf 1,0 oder darunter sinken, mit rund 700 Mio. Dollar Schuldenabbau.",
+            ask: [{ label: "Was ist EBITDA?", ref: "t:ebitda" }, { label: "EV/EBITDA", ref: "e:ev-ebitda" }] }
         ]},
-        { h: "Was gilt für die Branche?", items: [
-          { tag: "fakt", text: "Das Fundraising privater Kreditfonds für Privatanleger fiel laut Robert A. Stanger bis Oktober um 49 % auf 46,5 Mrd. Dollar. Tender-Angebote bei Apollo, Ares, BlackRock und Blue Owl laufen im Dezember aus.",
-            ask: [{ label: "KI und Softwarekredite", ref: "e:software-ai-loans" }, { label: "Zinsen und Kredite", ref: "chain:rates-to-credit" }] },
-          { tag: "unbestaetigt", text: "Die Ergebnisse der übrigen Q4-Fenster lagen bei der Recherche nicht vor; Blue Owl wies laut einem Bericht zurück, Rückgaben gestoppt zu haben." }
+        { h: "Was verspricht Expro?", items: [
+          { tag: "position", text: "Expro rechnet mit rund 150 Mio. Dollar jährlichen Kosteneinsparungen (Synergien) und beschreibt das Ergebnis als einen der größten integrierten Offshore- und Subsea-Anbieter. Kombinierter Umsatz 2026 laut Schätzung rund 4,4 Mrd. Dollar, bereinigtes EBITDA 835 Mio. Dollar." }
+        ]},
+        { h: "Was ist nicht in den Quellen genannt?", items: [
+          { tag: "unbestaetigt", text: "Nicht genannt sind beratende Banken und Kanzleien, Vertragsstrafen, die zuständigen Aufsichtsbehörden, Umsatz und Gewinn der Sparte allein, der Aktienkurs, der der Bewertung zugrunde liegt, und ob die Überbrückungsfazilität gezogen wird." },
+          { tag: "fakt", text: "Der Abschluss wird für das zweite Halbjahr 2027 erwartet, vorbehaltlich Zustimmung der Expro-Aktionäre auf einer außerordentlichen Hauptversammlung und behördlicher Freigaben.",
+            ask: [{ label: "Welche Risiken bergen Übernahmen?", ref: "e:deal-risks" }] }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Bei 9 % Anträgen und einer 5-%-Grenze wird rechnerisch gut die Hälfte der Anträge erfüllt. Höhere Leitzinsen verteuern variable Kredite und können Ausfallrisiken erhöhen.",
-            ask: [{ label: "Wie hängen Zinsen und Ausfälle zusammen?", ref: "e:pc-rates" }] }
+          { tag: "einordnung", text: "Der Kaufpreis wird überwiegend in eigenen Aktien und Vorzugsaktien bezahlt; dadurch wird der Verkäufer zum großen Anteilseigner des Käufers." }
         ]}
       ],
-      reaction: "Fed in Meldung 4, Deals in Meldung 12, KI-Finanzierung in Meldung 14.",
-      terms: ["bdc", "nav", "direct-lending"],
-      followups: ["e:private-credit-what", "e:redemption-limits", "e:pc-rates"],
+      deal: { value: "3,5 Mrd. $ Basispreis (1,7 Mrd. $ bar, 1,225 Mrd. $ Aktien, 350 Mio. $ Vorzugsaktien, 225 Mio. $ Einbehalt)", buyer: "Expro Ltd (Houston, USA)", target: "Subsea- & Flexibles-Geschäft von Baker Hughes", sector: "Öl- und Gasdienstleistungen / Offshore", type: "Carve-out-Übernahme eines Geschäftsbereichs mit Aktienbeteiligung des Verkäufers" },
+      reaction: "Weiterer Deal in Meldung 12, Energie in Meldung 15.",
+      terms: ["ebitda", "closing", "spin-off"],
+      followups: ["e:ma-steps", "e:deal-risks", "e:ev-ebitda"],
       sources: [
-        { title: "Gulf Times (Reuters): Blackstone's $75bn private credit fund sees redemption requests dip, new sales lag", url: "https://www.gulf-times.com/article/739551/business/blackstones-75bn-private-credit-fund-sees-redemption-requests-dip-new-sales-lag" },
-        { title: "InvestmentNews: After a tough year, are private credit funds and BDCs in line for a comeback in 2027?", url: "https://www.investmentnews.com/alternatives/after-a-tough-year-are-private-credit-funds-and-bdcs-in-line-for-a-comeback-in-2027/269075" },
-        { title: "S&P Global: Private credit funds test liquidity limits as redemptions surge", url: "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/private-credit-funds-test-liquidity-limits-as-redemptions-surge-s-p-webinar-108416033" }
+        { title: "Journal Arta: Expro agrees to buy Baker Hughes subsea division", url: "https://journalarta.com/en/2026/12/14/expro-agrees-to-buy-baker-hughes-subsea-division/" },
+        { title: "Morningstar (Dow Jones): Samsung to Buy Modexus Solutions (Vergleich)", url: "https://www.morningstar.com/news/dow-jones/202612089307/samsung-to-buy-modexus-solutions" }
       ]
     },
-    /* 14 TECH */
+    /* 14 TECHNOLOGIE */
     {
-      id: "tech-oracle-nscale-nvidia-12-15", cats: ["tech"], when: "Oracle 14.12.2026 · Nscale ab 9.12.2026 · Nvidia 15.12.2026",
-      headline: "KI-Finanzierung: Oracle meldet 80 Prozent Cloud-Wachstum und hohen Finanzierungsbedarf, Nscale pausiert Anthropic-Standort",
-      sec30: "Oracle meldete für das zweite Geschäftsquartal einen Umsatz von 22,1 Mrd. Dollar (+38 %), die Cloud-Erlöse stiegen um 80 % auf 14,3 Mrd. Dollar. Die Aktie stieg am Dienstag um 9,9 %. Zugleich plant Oracle Investitionen von 90 bis 95 Mrd. Dollar im Geschäftsjahr. Nscale pausierte den Bau eines Campus in West Virginia für Anthropic; Nvidia fiel um 3,6 %.",
+      id: "tech-chipwerte-micron-12-16", cats: ["tech"], when: "Mi 16.12.2026 · Micron-Zahlen Do 17.12.2026 abends",
+      headline: "Chipwerte erholen sich am Mittwoch – Micron legt heute nach US-Börsenschluss Zahlen vor",
+      sec30: "Laut aktiencheck.de stiegen am Mittwoch AMD um 9,3 %, Nvidia um 3,4 % und Micron um 7,9 %. Micron meldet heute gegen 22:00 Uhr MEZ Quartalszahlen; das Unternehmen hatte zuvor einen Umsatz von rund 61,5 Milliarden Dollar in Aussicht gestellt. Nvidia hatte am Dienstag laut Finviz ein neues Jahrestief erreicht.",
       blocks: [
-        { h: "Was meldete Oracle?", items: [
-          { tag: "fakt", text: "Laut Oracle und SiliconANGLE stieg der Umsatz um 38 % auf 22,1 Mrd. Dollar, die Cloud-Erlöse um 80 % auf 14,3 Mrd. Dollar (Cloud Infrastructure +146 % auf 10,0 Mrd. Dollar). Die vertraglich zugesagten, noch nicht erfassten Erlöse (RPO) lagen bei 638 Mrd. Dollar.",
-            ask: [{ label: "Was sind KI-Investitionen?", ref: "e:ai-capex" }, { label: "Was sind Hyperscaler?", ref: "t:hyperscaler" }] },
-          { tag: "fakt", text: "Oracle bestätigte laut Bericht einen Investitionsplan von 90 bis 95 Mrd. Dollar für das Geschäftsjahr, davon netto rund 70 Mrd. Dollar nach Kundenvorauszahlungen und Finanzierung; der freie Cashflow im zweiten Halbjahr soll bei rund minus 5 Mrd. Dollar liegen. Im ersten Halbjahr deckten Aktienverkäufe von 29,8 Mrd. Dollar und rund 9,3 Mrd. Dollar Netto-Neuverschuldung etwa zwei Drittel der Investitionen von 59,3 Mrd. Dollar.",
-            ask: [{ label: "Zirkuläre Finanzierung", ref: "e:circular-financing" }] },
-          { tag: "unbestaetigt", text: "Die Aufschlüsselung der Finanzierung stammt aus einer einzelnen Analyse; Zahlen anderer Quellen zum Auftragsbestand weichen ab (ein Bericht nennt einen Rückgang von 664 auf 638 Mrd. Dollar)." }
+        { h: "Was geschah am Mittwoch?", items: [
+          { tag: "fakt", text: "Laut aktiencheck.de gewannen AMD 9,3 %, Nvidia 3,4 %, Micron 7,9 % und Jabil 21 % nach Zahlen. Der Nasdaq 100 stieg um 2,04 %, liegt aber rund 16 % unter dem Rekord vom Anfang Oktober.",
+            ask: [{ label: "Warum Nasdaq so reagiert", ref: "chain:nasdaq-why" }] },
+          { tag: "fakt", text: "Am Dienstag hatte Nvidia laut Finviz ein neues Jahrestief markiert, während Oracle nach Quartalszahlen rund 10 % gewann (TheStreet)." }
         ]},
-        { h: "Was ist bei Nscale und Nvidia passiert?", items: [
-          { tag: "fakt", text: "Nscale begann laut Berichten am 9.12. einen geordneten Rückbau auf dem Monarch-Campus in West Virginia, der Anthropic dienen soll, und nennt die Pause vorübergehend; die Finanzierung soll laut Bloomberg-Berichten im ersten Quartal 2027 abgeschlossen werden. Anthropic hat laut Berichten zugesagt, bis zu 45 Mrd. Dollar für Rechenleistung am Standort auszugeben.",
-            ask: [{ label: "Wie finanzieren Neoclouds?", ref: "e:ai-capex" }] },
-          { tag: "unbestaetigt", text: "Zu Größe und Wert des Projekts widersprechen sich die Quellen (460 MW Anthropic-Anteil gegenüber 8 GW laut TechCrunch; 45 Mrd. gegenüber 44,6 Mrd. Dollar). Ein FT-Bericht über einen möglichen Verkauf des Standorts ließ sich nicht bestätigen." },
-          { tag: "fakt", text: "Nvidia fiel am Dienstag laut The Company Chronicle um 3,6 % nach einem Reuters-Bericht über gestoppte China-Lieferungen; Nvidia-Interimschefin Colette Kress hatte am 17.11. bestätigt, dass die Auslieferung lizenzierter Hopper-Chips nach China gestoppt wurde.",
-            ask: [{ label: "Warum fällt die Nasdaq oft stärker?", ref: "chain:nasdaq-why" }] }
+        { h: "Was wird bei Micron erwartet?", items: [
+          { tag: "fakt", text: "Micron berichtet am Abend. Die Prognose für das erste Geschäftsquartal lag laut SiliconANGLE (30.9.) bei rund 61,5 Mrd. Dollar Umsatz (±1,5 Mrd.); laut aktiencheck.de liegt die Unternehmensprognose für das bereinigte Ergebnis je Aktie bei 38,15 Dollar, Analysten erwarten rund 38,30 Dollar.",
+            ask: [{ label: "KI-Investitionen", ref: "e:ai-capex" }] },
+          { tag: "unbestaetigt", text: "Laut aktiencheck.de wurde am Mittwoch ein Apple-Chipauftrag über 8,5 Mrd. Dollar berichtet. Eine zweite Quelle dafür lag bei der Recherche nicht vor." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Die Meldungen zeigen zwei Seiten der KI-Investitionen: starkes Nachfragewachstum bei Oracle und zugleich hoher Finanzierungsbedarf. Marktbeobachter nennen Zweifel an der Finanzierung als Belastung für KI-Werte. Dies ist keine Anlageberatung.",
-            ask: [{ label: "Eigene Chips der Konzerne", ref: "e:custom-chips" }] }
+          { tag: "einordnung", text: "Speicherchips gelten als Engpass der KI-Lieferkette; Micron-Zahlen werden daher als Gradmesser für die KI-Nachfrage beobachtet. Dies ist keine Anlageberatung.",
+            ask: [{ label: "Eigene KI-Chips", ref: "e:custom-chips" }, { label: "Hyperscaler", ref: "t:hyperscaler" }] }
         ]}
       ],
-      reaction: "US-Indizes in Meldung 2, Deals in Meldung 12, Private Credit in Meldung 13.",
-      terms: ["hyperscaler", "gigawatt"],
-      followups: ["e:ai-capex", "e:circular-financing", "e:custom-chips"],
+      reaction: "US-Märkte in Meldung 2, DAX in Meldung 1.",
+      terms: ["hyperscaler"],
+      followups: ["e:ai-capex", "e:custom-chips", "chain:nasdaq-why"],
       sources: [
-        { title: "SiliconANGLE: Oracle's cloud revenue jumps 80%, helping it to another solid earnings beat", url: "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/" },
-        { title: "Oracle Investor Relations: Oracle announces strong Q2 results", url: "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion" },
-        { title: "TechCrunch: Nscale's Anthropic data center on hold as Nvidia's austerity bites", url: "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" },
-        { title: "StockAnalysis: Nscale pauses Anthropic data center in West Virginia", url: "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/" },
-        { title: "TimesLIVE: Nvidia stops shipping US-approved AI chips to China", url: "https://www.timeslive.co.za/news/sci-tech/2026-11-18-nvidia-stops-shipping-us-approved-ai-chips-to-china/" }
+        { title: "aktiencheck.de: Börse heute – EZB entscheidet", url: "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-17" },
+        { title: "Finviz: Stocks stumble again as Dow, Nasdaq turn red for 2026", url: "https://finviz.com/news/433929/stocks-stumble-again-as-dow-nasdaq-turn-red-for-2026" },
+        { title: "SiliconANGLE: Micron almost quadruples its revenue thanks to AI's insatiable demand for memory chips", url: "https://siliconangle.com/2026/09/30/micron-almost-quadruples-its-revenue-thanks-to-ais-insatiable-demand-for-memory-chips/" }
       ]
     },
     /* 15 ENERGIE */
     {
-      id: "energy-iea-opec-gasspeicher-12-11", cats: ["energy"], when: "IEA/OPEC-Berichte 11./14.12.2026 · Gasspeicher Stand 9.12.2026",
-      headline: "IEA erwartet 2026 sinkende Ölnachfrage, OPEC nur leichtes Wachstum – deutsche Gasspeicher zu rund 47 Prozent gefüllt",
-      sec30: "Die IEA erwartet laut ihrem Dezember-Bericht 2026 einen Rückgang der weltweiten Ölnachfrage um 2,7 Mio. Barrel pro Tag und hat ihre Angebotsprognose für 2027 um 1,3 Mio. auf 106,9 Mio. Barrel pro Tag gesenkt. Die OPEC sieht für 2026 weiter ein Wachstum von knapp über 0,1 Mio. Barrel pro Tag. Die deutschen Gasspeicher waren laut Stuttgarter Zeitung am 9.12. zu 47,4 % gefüllt.",
+      id: "energy-gas-speicher-12-14", cats: ["energy"], when: "TTF Mo 14.12.2026 · Speicher Stand 9./10.12.2026",
+      headline: "Gaspreis fällt unter 70 Euro je Megawattstunde – deutsche Gasspeicher zu 45,6 Prozent gefüllt",
+      sec30: "Der europäische Gaspreis TTF fiel am Montag, 14.12., laut dpa-AFX (über cash-online) erstmals seit Ende September unter 70 Euro je Megawattstunde (Januar-Kontrakt: 69,83 Euro). Die deutschen Gasspeicher waren am 10.12. laut Bundesnetzagentur zu 45,6 % gefüllt, dem niedrigsten Dezemberwert seit 2011. Die Behörde stuft die Versorgung als gewährleistet ein.",
       blocks: [
-        { h: "Was sagen IEA und OPEC?", items: [
-          { tag: "fakt", text: "Laut IEA-Bericht vom 11.12. sinkt die weltweite Ölnachfrage im vierten Quartal und im Gesamtjahr 2026 um 2,7 Mio. Barrel pro Tag; für 2027 wird ein Überschuss erwartet. Die Angebotsprognose 2027 wurde mit Verweis auf Sicherheitsrisiken und das Fehlen neuer OPEC+-Förderziele um 1,3 Mio. auf 106,9 Mio. Barrel pro Tag gesenkt.",
-            ask: [{ label: "Warum OPEC+?", ref: "e:opec-plus-why" }, { label: "Brent im Detail", ref: "n:brent" }] },
-          { tag: "fakt", text: "Der OPEC-Monatsbericht erwartet für 2026 ein Nachfragewachstum von knapp über 0,1 Mio. Barrel pro Tag (zuvor 0,2) und für 2027 unverändert rund 2,6 Mio. Saudi-Arabien meldete der OPEC eine Förderung von 9,30 Mio. Barrel pro Tag im November (Oktober: 10,56).",
-            ask: [{ label: "OPEC+ erklärt", ref: "t:opec-plus" }] },
-          { tag: "unbestaetigt", text: "Berichte unterscheiden sich in der Größe der erwarteten Erholung 2027 (IEA: Rebound um 2,0 bis 2,2 Mio. Barrel pro Tag je nach Quelle); OPEC und IEA liegen für 2026 weit auseinander." }
+        { h: "Was zeigen die Preise?", items: [
+          { tag: "fakt", text: "Der Januar-Kontrakt am TTF schloss am Montag bei 69,83 Euro je Megawattstunde, 6,5 % unter dem Freitag. Ende Oktober hatte der Preis über 100 Euro gelegen; er ist laut Bericht noch rund 2,6-mal so hoch wie im Dezember 2025 (26,60 Euro).",
+            ask: [{ label: "Was ist der TTF?", ref: "e:gas-ttf" }, { label: "TTF erklärt", ref: "t:ttf" }] },
+          { tag: "fakt", text: "Als Gründe nennt der Bericht Rekord-LNG-Exporte der USA (12,06 Mio. Tonnen im November, davon rund 77 % nach Europa), schwächere Nachfrage in Asien (1,46 statt 2,73 Mio. Tonnen) und mildere Witterung. Händler beschrieben die Marktbalance als fragil.",
+            ask: [{ label: "Was ist LNG?", ref: "t:lng" }] }
         ]},
-        { h: "Wie ist die Lage in der Straße von Hormus?", items: [
-          { tag: "fakt", text: "Laut IMO-Generalsekretär gab es 2026 bislang 150 Angriffe im Persischen Golf und in der Straße von Hormus, 26 Menschen starben bis zum 2.12. (Insurance Journal). Laut Euronews bleibt die Straße weitgehend blockiert; durch sie läuft normalerweise rund ein Fünftel des weltweiten LNG-Handels.",
-            ask: [{ label: "Straße von Hormus", ref: "e:hormuz" }, { label: "Was ist LNG?", ref: "t:lng" }] },
-          { tag: "unbestaetigt", text: "Ein Bericht über einen Treffer auf einen katarischen LNG-Tanker (Nakilat: „inakzeptabel“) ist in der Quelle undatiert; Meldungen über einen EU-Gasspeicher-Tiefstand von 15 Jahren stützen sich auf eine einzelne Überschrift." }
+        { h: "Wie voll sind die Speicher?", items: [
+          { tag: "fakt", text: "Deutschland: 45,6 % (112,7 TWh) am 10.12. laut Bundesnetzagentur, der niedrigste Stand für diese Jahreszeit seit Beginn der Aufzeichnung 2011. EU: rund 59 % am 9.12., ein Jahr zuvor über 70 %.",
+            ask: [{ label: "Energie in Deutschland", ref: "e:energy-germany" }] },
+          { tag: "fakt", text: "Die Bundesnetzagentur stuft die Versorgungssicherheit trotz des niedrigen Werts als gewährleistet ein." },
+          { tag: "unbestaetigt", text: "Zum Speicherstand nennen Quellen unterschiedliche Werte und Daten (zum Beispiel 51,4 % am 2.12. und 47,4 % am 9.12. in früheren Berichten); sie unterscheiden sich im Stichtag." }
         ]},
-        { h: "Wie stehen die Gasspeicher?", items: [
-          { tag: "fakt", text: "Laut Stuttgarter Zeitung waren die deutschen Gasspeicher am 9.12. zu 47,4 % gefüllt; ms-aktuell nennt unter Berufung auf die Bundesnetzagentur 51,4 % am 2.12., AGSI+ nennt 49,2 % am 3.12. (Vorjahr 65,6 %). Der EU-Durchschnitt lag Anfang Dezember bei rund 64,5 % (Gas Infrastructure Europe).",
-            ask: [{ label: "Energie in Deutschland", ref: "e:energy-germany" }, { label: "TTF-Gaspreis", ref: "e:gas-ttf" }] },
-          { tag: "position", text: "Die Bundesnetzagentur hält die Versorgung laut ms-aktuell für gesichert; ihr Präsident sieht laut Bericht das Hauptrisiko eher bei der Industrie als bei Haushalten." }
+        { h: "Was sagen Fachleute?", items: [
+          { tag: "position", text: "Die DIW-Analysten Franziska Holz und Claudia Kemfert schreiben laut Bericht: „Pauschal möglichst volle Speicher sind kein Selbstzweck.“ Jochen Linßen (Forschungszentrum Jülich) sagt, die Resilienz gegenüber signifikanten Störungen müsse als eingeschränkt angesehen werden. Jan Rosenow (Oxford) sieht den Schutz vor Versorgungsausfällen in diesem Winter spürbar geschwächt (sinngemäß)." }
         ]},
         { h: "Was bedeutet das?", items: [
-          { tag: "einordnung", text: "Ein niedrigerer Ölpreis kann den Inflationsdruck mindern, niedrige Gasspeicher wirken in die Gegenrichtung. Wie beide Faktoren die Zentralbanken beeinflussen, nennen die Quellen nicht eindeutig.",
-            ask: [{ label: "Ölpreis und Inflation", ref: "e:oil-inflation" }] }
+          { tag: "einordnung", text: "Ein niedriger Speicherstand bei sinkendem Preis zeigt, dass Preis und Füllstand nicht immer gleich laufen. Wie schnell sich die Speicher bis Frühjahr leeren, hängt unter anderem von Witterung und LNG-Lieferungen ab.",
+            ask: [{ label: "Öl und Märkte", ref: "chain:oil-to-markets" }] }
         ]}
       ],
-      reaction: "Öl in Meldung 3, G20/Iran in Meldung 9, EZB in Meldung 6.",
-      terms: ["brent", "opec-plus", "lng", "ttf"],
-      followups: ["e:opec-plus-why", "e:hormuz", "e:energy-germany"],
+      reaction: "Ölpreis in Meldung 3, Hormus in Meldung 9.",
+      terms: ["ttf", "lng"],
+      followups: ["e:gas-ttf", "e:energy-germany", "e:hormuz"],
       sources: [
-        { title: "IEA: Oil Market Report – December 2026", url: "https://www.iea.org/reports/oil-market-report-december-2026" },
-        { title: "Newsquawk: OPEC MOMR Dec 2026 – demand growth forecast trimmed", url: "https://www.newsquawk.com/headlines/opec-momr-dec-2026-demand-growth-forecast-trimmed-to-slightly-more-than-01mln-bpd-prev-02mln-bpd-2027-demand-growth-unchanged-at-26mln-bpd-non-doc-supply-growth-forecasts-unchanged" },
-        { title: "OGJ: IEA cuts 2027 oil supply forecast as disruptions intensify", url: "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify" },
-        { title: "Stuttgarter Zeitung: Gasspeicher – ab diesem Füllstand wird es kritisch", url: "https://www.stuttgarter-zeitung.de/wirtschaft/gasspeicher-ab-diesem-fuellstand-wird-es-kritisch-79835844.html" },
-        { title: "Insurance Journal: Rising attacks outside Strait of Hormuz pressure Gulf oil and gas", url: "https://insurancejournal.com/news/international/2026/12/09/895103.htm" }
+        { title: "cash-online (dpa-AFX): Erdgaspreis unter 70 Euro, Speicherstände so niedrig wie nie im Dezember", url: "https://www.cash-online.de/a/erdgaspreis-unter-70-euro-speicherstaende-so-niedrig-wie-nie-im-dezember-733487/" },
+        { title: "ms-aktuell: Deutschlands Gasspeicher leeren sich und der Gaseinkauf wird teurer", url: "https://ms-aktuell.de/welt/gasspeicher-deutschland-02-12-2026/" },
+        { title: "Börsen-Zeitung: EU-Gasspeicher leeren sich extrem schnell", url: "https://www.boersen-zeitung.de/kapitalmaerkte/eu-gasspeicher-leeren-sich-extrem-schnell" }
       ]
     }
   ],
 
   /* ─────────────── AKTUELLER ZUSAMMENHANG ─────────────── */
   context: {
-    "index-move": { tag: "fakt", story: 1, text: "Der DAX verlor am Dienstag 0,85 % auf 25.141,77 Punkte; in den USA fielen S&P 500 um 1,30 %, Dow um 1,62 % und Nasdaq um 0,87 %." },
-    "why-markets-move": { tag: "einordnung", story: 1, text: "Berichte nennen schwächere ZEW-Erwartungen, Zinssorgen und Zweifel an KI-Gewinnen als Hintergründe der Verluste; eine einzelne Ursache nennen die Quellen nicht." },
-    "rates-stocks": { tag: "einordnung", story: 4, text: "Nach dem hohen PPI-Kernwert preisen Terminmärkte laut einem Bericht rund 83 % für eine Fed-Erhöhung im Januar ein; Marktbeobachter sehen Wachstums- und KI-Werte als zinsempfindlich." },
-    "yield-meaning": { tag: "fakt", story: 3, text: "Die Rendite zehnjähriger US-Staatsanleihen lag am Dienstag bei 4,84 % (-2 Basispunkte); für Bundesanleihen liegt nur der Freitagswert von rund 3,12 % vor." },
-    "gold-why": { tag: "unbestaetigt", story: 3, text: "Gold wird am Dienstag uneinheitlich gemeldet: Kassa-Bid 3.694,90 Dollar (-0,21 %), Februar-Future rund 3.730 Dollar (+1,1 %)." },
-    "eurusd-meaning": { tag: "fakt", story: 3, text: "Für den Euro liegt nur der Freitagswert von rund 1,082 Dollar vor; cash-online beschreibt einen Euro-Tiefstand seit April 2025 vor der EZB-Entscheidung." },
-    "bitcoin-what": { tag: "fakt", story: 3, text: "Bitcoin lag am Dienstag bei rund 45.300 Dollar (Spanne 43.666 bis 47.205 Dollar); der Fear & Greed Index stand bei 5 von 100." },
-    "inflation-what": { tag: "fakt", story: 6, text: "Laut cash-online liegt die Teuerung im Euroraum bei rund 3,7 %; ein anderer Absatz desselben Artikels nennt 4 %, die Angaben widersprechen sich." },
-    "ppi-what": { tag: "fakt", story: 4, text: "Der Kern-PPI stieg im November um 0,4 % zum Vormonat (erwartet 0,2 %) und um 4,9 % zum Vorjahr; der Gesamtindex sank um 0,1 %." },
-    "central-banks-why": { tag: "fakt", story: 6, text: "Am Donnerstag entscheiden EZB (erwartet: +25 Basispunkte auf 2,75 %) und Bank of England (MUFG: rund 60 % für +25 Basispunkte auf 4,25 %)." },
-    "fed-hike": { tag: "fakt", story: 4, text: "Die Fed hob den Leitzins am 9.12. einstimmig auf 4,00 bis 4,25 % an; der Dot-Plot-Median für Ende 2027 liegt bei 4,6 %." },
-    "ecb-hike": { tag: "fakt", story: 6, text: "Alle von Reuters befragten Ökonomen erwarten am 17.12. eine EZB-Erhöhung des Einlagensatzes von 2,50 % auf 2,75 %; die Zahl der Befragten wird mit 71 oder 73 angegeben." },
-    "oil-inflation": { tag: "fakt", story: 6, text: "Laut cash-online sind die Ölpreise seit Februar um rund 30 % gestiegen; Brent lag am Dienstag bei 83,17 Dollar, dem niedrigsten Schlusskurs seit August." },
-    "hormuz": { tag: "fakt", story: 9, text: "Laut IMO gab es 2026 bislang 150 Angriffe im Persischen Golf und in der Straße von Hormus; neue Angriffsmeldungen dämpften am Dienstag den Ölpreisrückgang." },
-    "why-oil-up-geo": { tag: "einordnung", story: 9, text: "Beim G20-Gipfel in Miami sind der Iran-Krieg und die Störungen in der Straße von Hormus Thema; Brent gab am Dienstag trotzdem um 1,9 % nach." },
-    "oil-stocks": { tag: "fakt", story: 2, text: "Der Energiesektor im S&P 500 verlor am Dienstag 2,3 %; Chevron fiel laut Eurasia Business News um 2,8 %." },
-    "opec-plus-why": { tag: "fakt", story: 15, text: "Die IEA nennt das Fehlen neuer OPEC+-Förderziele für 2027 als Grund für eine gesenkte Angebotsprognose; Saudi-Arabien förderte im November 9,30 Mio. Barrel pro Tag (Oktober: 10,56)." },
-    "haushalt-basics": { tag: "fakt", story: 7, text: "Der Regierungsentwurf für 2027 sieht Ausgaben von 555,4 Mrd. Euro und eine Nettokreditaufnahme von 118,7 Mrd. Euro im Kernhaushalt vor (dpa/Handelsblatt)." },
-    "debt-brake": { tag: "fakt", story: 7, text: "Laut dpa wurde eine Lücke von 21 Mrd. Euro unter anderem durch eine einprozentige Einsparvorgabe für alle Ressorts und die Rücklage geschlossen." },
-    "rente-basics": { tag: "fakt", story: 8, text: "Die Koalition verschiebt den Kabinettsbeschluss zur Rentenreform laut ZDF auf 2027; die Kapitalrente soll ab 1.1.2028 starten." },
-    "coalition-majority": { tag: "position", story: 8, text: "Miersch (SPD) und Frei (Union) betonen laut ZDF, die Reform sei nicht abgesagt, sondern werde im Gesamtpaket mit Kapitalrente beschlossen." },
-    "defence-order": { tag: "fakt", story: 11, text: "Der Haushaltsausschuss billigte am 9.12. sieben Beschaffungsvorhaben, darunter Patriot-GEM-T-Lenkflugkörper über die NSPA und ein Tiger-Upgrade über OCCAR." },
-    "defence-stocks": { tag: "fakt", story: 11, text: "Rheinmetall führte den DAX am Dienstag mit +4,1 % an; die Bundeswehr rief am 4. und 7.12. weitere Leistungen bei Rheinmetall ab." },
-    "nato-target": { tag: "fakt", story: 7, text: "Klingbeil verteidigt die Neuverschuldung im Haushalt 2027 laut ZDF vor allem mit steigenden Verteidigungsausgaben." },
-    "ma-steps": { tag: "fakt", story: 12, text: "Samsung will Modexus für rund 14,5 Mrd. Dollar kaufen; Aktionäre und US-Behörden müssen zustimmen, der Abschluss wird für Mitte 2027 erwartet." },
-    "ev-ebitda": { tag: "fakt", story: 12, text: "Bei Modexus liegen Eigenkapitalwert bei rund 14,5 Mrd. Dollar und Unternehmenswert bei rund 15 Mrd. Dollar; ein EBITDA-Multiple nennen die Quellen nicht." },
-    "private-credit-what": { tag: "fakt", story: 13, text: "Beim Blackstone-Fonds BCRED (rund 74,5 Mrd. Dollar) lagen die Rückgabeanträge im Q4 bei rund 9 % der Anteile." },
-    "redemption-limits": { tag: "fakt", story: 13, text: "BCRED will 5 % der Anteile zurückkaufen, die übliche Grenze großer Fonds; bei 9 % Anträgen wird rechnerisch gut die Hälfte erfüllt." },
-    "software-ai-loans": { tag: "unbestaetigt", story: 13, text: "Die heutigen Quellen nennen keinen neuen Beleg für KI-bedingte Kreditprobleme bei Softwareunternehmen; die Rückgabeanträge werden mit Liquiditätsfragen der Fonds beschrieben." },
-    "ai-capex": { tag: "fakt", story: 14, text: "Oracle plant im Geschäftsjahr 90 bis 95 Mrd. Dollar Investitionen; Nscale pausierte den Anthropic-Campus in West Virginia bis zur Finanzierung im ersten Quartal 2027." },
-    "circular-financing": { tag: "unbestaetigt", story: 14, text: "Berichte beschreiben bei Oracle einen hohen Finanzierungsbedarf durch Aktienverkäufe, Kredite und Lieferantenfinanzierung; zum Begriff zirkuläre Finanzierung nennen die heutigen Quellen keine eigene Bewertung." },
-    "energy-germany": { tag: "fakt", story: 15, text: "Die deutschen Gasspeicher waren laut Stuttgarter Zeitung am 9.12. zu 47,4 % gefüllt; die Bundesnetzagentur hält die Versorgung laut ms-aktuell für gesichert." }
+    "index-move": { tag: "fakt", story: 1, text: "Der DAX verlor am Mittwoch 1,27 % auf 24.823,37 Punkte; in den USA stiegen S&P 500 um 1,17 %, Nasdaq um 1,48 % und Dow um 0,43 %." },
+    "why-markets-move": { tag: "einordnung", story: 1, text: "Berichte nennen Konjunktursorgen und KI-Zweifel als Hintergrund der DAX-Verluste; für die US-Gewinne am Mittwoch nennt die Quelle keine eindeutige Ursache." },
+    "rates-stocks": { tag: "einordnung", story: 4, text: "Terminmärkte sehen laut TheStreet rund 80 % Wahrscheinlichkeit für eine weitere Fed-Erhöhung im Januar; Marktbeobachter sehen Wachstums- und KI-Werte als zinsempfindlich." },
+    "yield-meaning": { tag: "fakt", story: 3, text: "Die zehnjährige US-Rendite liegt am Donnerstagmorgen bei etwa 4,9 %, die zehnjährige Bundrendite bei 3,11 % (Momentaufnahmen)." },
+    "gold-why": { tag: "fakt", story: 3, text: "Gold notiert am Donnerstagmorgen bei rund 3.680 Dollar je Unze; Gründe für die Bewegung nennt die Quelle nicht." },
+    "eurusd-meaning": { tag: "fakt", story: 3, text: "Der Euro kostet am Donnerstagmorgen rund 1,068 Dollar, nahe seinem Tief seit 21 Monaten (aktiencheck.de)." },
+    "bitcoin-what": { tag: "fakt", story: 3, text: "Bitcoin lag am Donnerstagmorgen bei rund 45.000 Dollar (Momentaufnahme, nicht unabhängig bestätigt)." },
+    "inflation-what": { tag: "fakt", story: 5, text: "Die Inflation im Euroraum sank im November auf 3,7 % (Oktober: 4,0 %); die Kernrate liegt bei 2,4 %. Das EZB-Ziel beträgt 2 %." },
+    "ppi-what": { tag: "fakt", story: 4, text: "Der Kern-PPI stieg im November um 0,4 % zum Vormonat (erwartet 0,2 %); die Jahresrate wird in Quellen mit 4,9 % und 5,7 % unterschiedlich angegeben." },
+    "central-banks-why": { tag: "fakt", story: 6, text: "Heute entscheiden EZB (erwartet: Einlagensatz von 2,50 % auf 2,75 %) und Bank of England (erwartet: 4,00 % auf 4,25 %, aber nur 34 von 60 Ökonomen rechnen damit)." },
+    "fed-hike": { tag: "fakt", story: 4, text: "Die Fed hob den Leitzins am 9.12. auf 4,00 bis 4,25 % an; Fed-Vertreter Williams erwartet laut TheStreet wahrscheinlich weitere Erhöhungen im nächsten Jahr." },
+    "ecb-hike": { tag: "fakt", story: 6, text: "Alle 73 von Reuters befragten Ökonomen erwarten heute eine EZB-Erhöhung des Einlagensatzes auf 2,75 %; eine weitere Erhöhung im März ist laut Geldmarkt zu unter 45 % eingepreist." },
+    "oil-inflation": { tag: "einordnung", story: 5, text: "Brent liegt am Donnerstagmorgen bei rund 88 Dollar nach einem Anstieg um etwa 3,6 % am Mittwoch; Energiepreise sind für die EZB ein Faktor bei der Inflationsbeurteilung." },
+    "hormuz": { tag: "fakt", story: 9, text: "Laut AP wurden am Montagabend zwei Tanker getroffen; hunderte Schiffe sitzen in der Straße von Hormus fest, die USA haben die Marineblockade wieder eingeführt." },
+    "why-oil-up-geo": { tag: "einordnung", story: 9, text: "Aktiencheck.de nennt Tankerangriffe im Nahen Osten und einen Rückgang der US-Lagerbestände als Hintergrund des höheren Brentpreises am Donnerstag." },
+    "haushalt-basics": { tag: "fakt", story: 7, text: "Der beschlossene Haushalt 2027 hat laut Euronews ein Volumen von rund 556 Mrd. Euro und eine Neuverschuldung von rund 210,4 Mrd. Euro inklusive Sondervermögen." },
+    "debt-brake": { tag: "fakt", story: 7, text: "Von der Neuverschuldung entfallen 123 Mrd. Euro auf den Kernhaushalt, 57,8 Mrd. auf das Sondervermögen Infrastruktur und 29,6 Mrd. auf das Sondervermögen Bundeswehr." },
+    "rente-basics": { tag: "fakt", story: 8, text: "Der Kabinettsbeschluss zur Rentenreform soll laut Börsen-Zeitung 2027 folgen; die Kapitalrente ist im Entwurf von Arbeitsminister Schweitzer noch nicht enthalten." },
+    "coalition-majority": { tag: "fakt", story: 7, text: "Der Haushalt 2027 wurde mit den Stimmen von CDU/CSU und SPD beschlossen (317 Ja, 260 Nein)." },
+    "defence-order": { tag: "fakt", story: 11, text: "Die Bundeswehr rief am 4.12. 30-mm-Übungsmunition und am 7.12. 16 Sanitätssysteme bei Rheinmetall ab (laut Unternehmen)." },
+    "defence-stocks": { tag: "fakt", story: 11, text: "Rheinmetall verlor am Mittwoch laut aktiencheck.de rund 5 %, TKMS 6,7 %; eine Begründung nennt die Quelle nicht." },
+    "nato-target": { tag: "fakt", story: 7, text: "Der reguläre Verteidigungsetat steigt 2027 von 82,7 auf 109,7 Mrd. Euro; bis 2030 soll er auf 183,7 Mrd. Euro wachsen (Euronews)." },
+    "ma-steps": { tag: "fakt", story: 12, text: "AstraZeneca will Rhythm für 128 Dollar je Aktie in bar plus bis zu 14 Dollar bedingt übernehmen; Abschluss im ersten Halbjahr 2027, Aktionäre und Behörden müssen zustimmen." },
+    "ev-ebitda": { tag: "fakt", story: 13, text: "Bei Expro/Baker Hughes Subsea liegt die erwartete Nettoverschuldung beim Abschluss bei rund 1,6-fachem EBITDA; Bewertungsmultiple der Sparte nennt die Quelle nicht." },
+    "deal-risks": { tag: "fakt", story: 13, text: "Der Expro-Deal steht unter dem Vorbehalt der Zustimmung der Aktionäre und behördlicher Freigaben; Abschluss im zweiten Halbjahr 2027 erwartet." },
+    "ai-capex": { tag: "fakt", story: 14, text: "Micron meldet heute Abend Zahlen; die Prognose für das erste Geschäftsquartal lag laut SiliconANGLE bei rund 61,5 Mrd. Dollar Umsatz." },
+    "gas-ttf": { tag: "fakt", story: 15, text: "Der TTF-Januar-Kontrakt schloss am 14.12. bei 69,83 Euro je Megawattstunde, erstmals seit Ende September unter 70 Euro." },
+    "energy-germany": { tag: "fakt", story: 15, text: "Die deutschen Gasspeicher waren am 10.12. laut Bundesnetzagentur zu 45,6 % gefüllt, der niedrigste Dezemberwert seit 2011; die Versorgung gilt als gewährleistet." },
+    "verfallstag-why": { tag: "fakt", story: 1, text: "Am Freitag, 18.12., ist der große Verfallstag; am selben Tag entscheidet die Bank of Japan." }
   },
 
   /* ─────────────── QUIZ (5 Fragen) ─────────────── */
   quiz: [
     {
       topic: "Märkte", type: "Fakt", story: 1,
-      q: "Bei welchem Stand schloss der DAX laut dpa-AFX am Dienstag, 15.12.2026?",
-      options: ["25.358,32 Punkte", "25.141,77 Punkte", "24.844,90 Punkte", "25.315,60 Punkte"],
-      answer: 1,
-      explain: "Der DAX schloss 0,85 % tiefer bei 25.141,77 Punkten; 25.358,32 war der Montagsschluss, 25.315,60 der Freitagsschluss."
+      q: "Bei welchem Stand schloss der DAX am Mittwoch, 16.12.2026?",
+      options: ["25.141,77 Punkte", "25.069 Punkte", "24.823,37 Punkte", "24.844,90 Punkte"],
+      answer: 2,
+      explain: "Der DAX schloss 1,27 % tiefer bei 24.823,37 Punkten; 25.141,77 war der Dienstagsschluss, 25.069 die vorbörsliche Indikation für Donnerstag."
     },
     {
-      topic: "Wirtschaft", type: "Fakt", story: 5,
-      q: "Auf welchen Wert sank der ZEW-Index der Konjunkturerwartungen für Deutschland im Dezember 2026?",
-      options: ["35,6 Punkte", "21,6 Punkte", "31,0 Punkte", "24,0 Punkte"],
-      answer: 3,
-      explain: "Der Index sank von 35,6 auf 24,0 Punkte; 21,6 ist der Wert für die Eurozone, rund 31 war die Konsensprognose."
+      topic: "Wirtschaft", type: "Fakt", story: 6,
+      q: "Auf welchen Wert wird der EZB-Einlagensatz laut der Reuters-Umfrage heute erwartet?",
+      options: ["2,75 %", "3,00 %", "2,50 %", "4,25 %"],
+      answer: 0,
+      explain: "Alle 73 befragten Ökonomen erwarten eine Erhöhung um 0,25 Punkte von 2,50 % auf 2,75 %; 4,25 % ist der für die Bank of England erwartete Wert."
     },
     {
       topic: "Wirtschaft", type: "Zusammenhang", story: 4,
-      q: "Angenommen, die Kerninflation bei den US-Erzeugerpreisen liegt weiter über den Erwartungen. Was wird unter sonst gleichen Bedingungen wahrscheinlicher?",
-      options: ["Die Fed senkt im Januar sicher die Zinsen", "Die US-Renditen fallen zwingend unter 4 %", "Weitere Fed-Zinserhöhungen werden wahrscheinlicher", "Die EZB muss ihre Entscheidung vorziehen"],
-      answer: 2,
-      explain: "Nach dem PPI-Bericht stiegen die Erwartungen für eine weitere Fed-Erhöhung im Januar (laut Bericht rund 83 %); höhere Inflation spricht eher für weitere Straffung."
+      q: "Angenommen, die US-Inflationsdaten fallen weiter höher aus als erwartet. Was wird unter sonst gleichen Bedingungen wahrscheinlicher?",
+      options: ["Die Fed senkt im Januar sicher die Zinsen", "Die US-Renditen fallen zwingend unter 4 %", "Die EZB muss ihre Sitzung vorziehen", "Weitere Fed-Zinserhöhungen werden wahrscheinlicher"],
+      answer: 3,
+      explain: "Höhere Inflation spricht eher für weitere Straffung; laut TheStreet sehen Terminmärkte bereits rund 80 % Wahrscheinlichkeit für eine Erhöhung im Januar."
     },
     {
-      topic: "Geopolitik", type: "Fakt", story: 10,
-      q: "Welche Feuerpause kündigte das russische Verteidigungsministerium laut Al Jazeera am Montag, 14.12., zusätzlich an?",
-      options: ["24. bis 26.12.", "20. bis 22.12.", "1. bis 3.1.", "10. bis 12.1."],
-      answer: 0,
-      explain: "Neu war die Pause vom 24. bis 26.12.; die Pausen vom 31.12. bis 2.1. und vom 6. bis 8.1. waren schon bekannt."
-    },
-    {
-      topic: "Private Credit", type: "Zusammenhang", story: 13,
-      q: "Angenommen, ein Fonds erhält Rückgabeanträge über 9 % der Anteile, kauft aber nur 5 % zurück. Welcher Anteil der Anträge wird rechnerisch erfüllt?",
-      options: ["Rund ein Drittel", "Gut die Hälfte", "Fast alle", "Nur rund 10 %"],
+      topic: "Energie", type: "Fakt", story: 15,
+      q: "Zu wie viel Prozent waren die deutschen Gasspeicher laut Bundesnetzagentur am 10.12.2026 gefüllt?",
+      options: ["59 %", "45,6 %", "51,4 %", "72 %"],
       answer: 1,
-      explain: "5 von 9 Prozentpunkten sind rund 56 %; entsprechend wird bei BCRED mit 9 % Anträgen und einer 5-%-Grenze gut die Hälfte erfüllt."
+      explain: "Es waren 45,6 % (112,7 TWh), der niedrigste Dezemberwert seit 2011; 59 % ist der EU-Wert vom 9.12., 51,4 % ein früherer Stand vom 2.12."
+    },
+    {
+      topic: "Deals", type: "Fakt", story: 12,
+      q: "Wie viel zahlt AstraZeneca laut Bericht je Rhythm-Aktie in bar zum Abschluss der Vereinbarung?",
+      options: ["14 Dollar", "142 Dollar", "128 Dollar", "48 Dollar"],
+      answer: 2,
+      explain: "Es sind 128 Dollar je Aktie in bar; die bis zu 14 Dollar zusätzlich sind bedingt, 48 % ist der Aufschlag auf den Kurs vom 3.11."
     }
   ]
 };
